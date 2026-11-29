@@ -7802,7 +7802,7 @@
  },
  "https://www.wandel.nl/evenementen/lekkeruitwaaieninsamenwerkingmetivn/": {
   "date": "2027-01-03",
-  "lastmod": "2026-01-05T00:17:06.657Z",
+  "lastmod": "2026-11-28T11:51:16.357Z",
   "multi_day": false,
   "tocht": {
    "address": "Museum De Laarman, Butzelaarstraat 60, 8105AR Luttenberg",
@@ -7813,7 +7813,7 @@
    "distances": [
     6,
     13,
-    18
+    21
    ],
    "email": "j.luchtenberg@delaarman.nl",
    "id": "291028201e0b",
@@ -13313,38 +13313,6 @@
    "start_time": "07:00-10:30",
    "warning": "",
    "website": "http://www.kaloramawandeltocht.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/tweede-noorderparktocht-bilthoven/": {
-  "date": "2026-11-28",
-  "lastmod": "2026-08-25T09:17:29.46Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Hockeyclub SCHC, Kees Boekelaan 1, 3723BA Bilthoven",
-   "cancelled": false,
-   "city": "Bilthoven",
-   "date": "2026-11-28",
-   "description": "Op zoek naar een najaarswandeling langs forten, molens en verborgen geschiedenis? Wandel dan op zaterdag 28 november 2026 mee met de Tweede Noorderparkwandeling! Vanuit Bilthoven voert de route je het Noorderpark in, langs twee forten van de Nieuwe Hollandse Waterlinie en monumentale korenmolens bij Westbroek en Groenekan. Of je nu kiest voor de 20, 30 of 40 kilometer, je ontdekt een prachtige mix van natuur en lokale geschiedenis!\n\nVoor meer informatie over deze tocht, bezoek onze website: ws78.nl/Komende_tochten/2026/Bilthoven.html\n\nWil jij deze tocht langs forten, molens en verborgen geschiedenis niet missen? Schrijf je dan nu in!",
-   "distances": [
-    20,
-    30,
-    40
-   ],
-   "email": "ws78.info@gmail.com",
-   "id": "a7a1d76eff63",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "WS78 Tweede Noorderparkwandeling (Bilthoven)",
-   "organizer": "Wandelsport '78",
-   "phone1": "06 - 160 768 28",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/tweede-noorderparktocht-bilthoven/",
-   "start_time": "08:00-10:00",
-   "warning": "",
-   "website": "http://www.ws78.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/twentse-dagwandelmarathon-haaksbergen/": {
