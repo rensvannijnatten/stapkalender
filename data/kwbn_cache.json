@@ -283,6 +283,39 @@
    "website": "http://www.olat.nl/dagwandeltochten"
   }
  },
+ "https://www.wandel.nl/evenementen/14e-kootwijker-duin-en-veentocht-uddel/": {
+  "date": "2027-11-06",
+  "lastmod": "2026-11-30T10:52:23.723Z",
+  "multi_day": true,
+  "tocht": {
+   "address": "Landal Rabbit Hill, Grevenhout 21, 3888NR Nieuw Milligen (Uddel)",
+   "cancelled": false,
+   "city": "Nieuw Milligen (Uddel)",
+   "date": "2027-11-06",
+   "description": "Bij deze ééndaagse wandeltocht wandelen de deelnemers in het gebied met bossen, heiden en zandvlakten.\n\nDeelnemers kunnen zich aanmelden in de brasserie van het vakantiepark. Op beide kortste afstanden is onderweg geen rustplaats voorzien.\n\nDe routes zijn op beide wandeldagen gelijk en zijn met pijlen aangegeven. De deelnemers krijgen ter indicatie van de wandeling een routekaart mee. Nordic walkers zijn ook welkom. Honden mogen meelopen, mits aangelijnd. Er kunnen wildroosters in het parkoers aanwezig zijn.\n\nDeelnemen aan deze tocht? Schrijf je dan hier in via de groene pijl 'Inschrijven'. Online inschrijven is mogelijk vanaf 13 juli 13:00 tot en met 6 november 18:00 uur. Ook is het mogelijk je op de dag van de wandeltocht op de startlocatie in te schrijven.\n\nLET OP: Informatietekst gaat hieronder verder.",
+   "distances": [
+    5,
+    10,
+    15,
+    20
+   ],
+   "email": "wandeltochten@4daagseapeldoorn.nl",
+   "id": "f51b10133e96",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "18e Kootwijker Veen- en Zandtocht",
+   "organizer": "Stichting Internationale Vierdaagse Apeldoorn",
+   "phone1": "06-45659404",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/14e-kootwijker-duin-en-veentocht-uddel/",
+   "start_time": "09:00-13:00",
+   "warning": "Gewijzigd door de organisator, kijk op de website voor de laatste info.",
+   "website": "https://4daagseapeldoorn.nl/wandeltochten/kootwijker-veen-en-zandtocht/"
+  }
+ },
  "https://www.wandel.nl/evenementen/14e-oosterscheldewandelmarathon-st-maartensdijk/": {
   "date": "2027-06-12",
   "lastmod": "2026-10-25T13:38:00.37Z",
@@ -8244,7 +8277,7 @@
  },
  "https://www.wandel.nl/evenementen/meerdaagswandelevenementvenray/": {
   "date": "2027-06-04",
-  "lastmod": "2026-11-06T10:33:38.443Z",
+  "lastmod": "2026-11-30T07:55:42.173Z",
   "multi_day": true,
   "tocht": {
    "address": "Schouwburgplein Venray, Schouwburgplein 1, 5801BV Venray",
@@ -10191,38 +10224,6 @@
    "website": "http://www.wandelverenigingbargermarke.nl/"
   }
  },
- "https://www.wandel.nl/evenementen/orintatieloop-greenrace-soest/": {
-  "date": "2026-11-29",
-  "lastmod": "2025-12-13T02:13:00.447Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Knickerbockers, Bossttraat 151, 3766AE Soest",
-   "cancelled": false,
-   "city": "Soest",
-   "date": "2026-11-29",
-   "description": "Ben je toe aan een nieuwe uitdaging die jou zowel fysiek als mentaal prikkelt? Dan is dit echt iets voor jou! Oriëntatieloop is een uitdagende sport: een route kris-kras door een afgebakende gebied langs controleposten afleggen. Je kiest je eigen weg met behulp van een kaart en een kompas en hierbij mag je dwars door het terrein, dus van de paden af! Een sport met oog voor de veelzijdige natuur. Doe je mee op zondag 30 november? Inschrijven kan, ivm printen navigatiekaarten, tot en met 23 november.\n\nVoor beginners is voorafgaand om 10.30 uur een starters clinic (verplicht). Hierbij krijg je theoretische uitleg en praktische oefeningen. Wanneer deze clinic volgeboekt is, zal er om 11.45 uur een tweede ronde van de clinic plaatsvinden. Je wordt hiervoor ingedeeld. Na de clinic kun je vrij snel starten met de echte Oriëntatieloop.\n\nVoor de ervaren Oriënteerders zijn er naast de eenvoudige afstanden van 3, 5 en 7 km ook andere afstanden zonder clinic mogelijk.",
-   "distances": [
-    3,
-    5,
-    7
-   ],
-   "email": "info@greenrace.nl",
-   "id": "9de68b336f79",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Oriëntatieloop GreenRace",
-   "organizer": "Stichting Green Race",
-   "phone1": "06-21630023",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/orintatieloop-greenrace-soest/",
-   "start_time": "10:29-11:45",
-   "warning": "",
-   "website": "http://www.greenrace.nl/"
-  }
- },
  "https://www.wandel.nl/evenementen/paastocht/": {
   "date": "2027-03-29",
   "lastmod": "2026-07-19T19:30:27.18Z",
@@ -12112,40 +12113,6 @@
    "website": "http://www.wkdio.nl/"
   }
  },
- "https://www.wandel.nl/evenementen/sintnicolaaswandeltocht-heumen/": {
-  "date": "2026-11-29",
-  "lastmod": "2026-10-08T07:44:48.807Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Café Kanaalzicht, Dorpstraat 5, 6582AK Heumen",
-   "cancelled": false,
-   "city": "Heumen",
-   "date": "2026-11-29",
-   "description": "Een leuke wandeltocht voor jong en oud. Sint en Piet zijn enkele uren aanwezig in het startbureau tijdens de tocht.\n\nNa afloop is er een mooie \"pin\" verkrijgbaar en is er voor iedereen een kleine traktatie.\n\nOnline inschrijven is mogelijk vanaf 15 oktober 08:00 uur tot en met 28 november 18:00 uur. Ook is het mogelijk je op de dag van de wandeltocht terplekke in te schrijven op de start-locatie.",
-   "distances": [
-    5,
-    8,
-    14,
-    17,
-    21
-   ],
-   "email": "k.devries17@hotmail.com",
-   "id": "bdc77ea24868",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Sint Nicolaas Wandeltocht",
-   "organizer": "Stichting \"Malden Wandelt\"",
-   "phone1": "06-23289388",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/sintnicolaaswandeltocht-heumen/",
-   "start_time": "08:00-14:00",
-   "warning": "",
-   "website": "https://maldenwandelt.nl/"
-  }
- },
  "https://www.wandel.nl/evenementen/sintthomaskuiertocht/": {
   "date": "2026-12-19",
   "lastmod": "2026-06-09T16:31:32.923Z",
@@ -12666,41 +12633,6 @@
    "start_time": "09:00-13:00",
    "warning": "",
    "website": "http://www.hengelo-wandel.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/st-nicolaastocht-ossendrecht/": {
-  "date": "2026-11-29",
-  "lastmod": "2025-12-13T02:13:00.37Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "F. Michielsens, Het Geleg 1, 4641ST Ossendrecht",
-   "cancelled": false,
-   "city": "Ossendrecht",
-   "date": "2026-11-29",
-   "description": "28e Sint Nicolaastocht\n\nIn een mooie omgeving op de grens met België worden lussen van ca 7 km uitgezet. Dat betekent dat u na elke lus terugkeert naar de startplek en dus kan beslissen: ik doe nog een lus of het is mooi zo. De lussen zijn vrijwel allemaal in een fraai bosrijk gebied.",
-   "distances": [
-    7,
-    14,
-    21,
-    28,
-    35,
-    42
-   ],
-   "email": "wandel@dewandelendekrabben.nl",
-   "id": "12ea6049cafd",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "St. Nicolaastocht",
-   "organizer": "Wandelsportvereniging De Wandelende Krabben",
-   "phone1": "06-22227563",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/st-nicolaastocht-ossendrecht/",
-   "start_time": "08:00-13:00",
-   "warning": "",
-   "website": "http://www.dewandelendekrabben.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/stadswandeldag-leiden-leiden/": {
@@ -13343,38 +13275,6 @@
    "start_time": "05:00-07:00",
    "warning": "",
    "website": "http://www.kennedymarshaaksbergen.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/twentse-landwandeling-beckum-hengelo/": {
-  "date": "2026-11-29",
-  "lastmod": "2026-01-05T12:18:05.217Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "cafe Halfweg Beckum, Pastoor Ossestraat 40, 7554SW Hengelo",
-   "cancelled": false,
-   "city": "Hengelo",
-   "date": "2026-11-29",
-   "description": "Startlocatie is bij café Halfweg in Beckum.\nDeze wandeling voert u over het mooie Beckum en omgeving",
-   "distances": [
-    6,
-    12,
-    18
-   ],
-   "email": "hengelosewandelunie@gmail.com",
-   "id": "4d8738abb925",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Twentse Landwandeling",
-   "organizer": "Hengelose Wandelunie",
-   "phone1": "0612941753",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/twentse-landwandeling-beckum-hengelo/",
-   "start_time": "09:00-13:00",
-   "warning": "",
-   "website": "http://www.hengelo-wandel.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/twentse-nachtwandelmarathon-haaksbergen/": {
@@ -15540,38 +15440,6 @@
    "start_time": "08:00-12:00",
    "warning": "",
    "website": "http://www.wsvamicitia.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/winterserie-dieren-dieren/": {
-  "date": "2026-11-28",
-  "lastmod": "2026-10-14T12:53:31.747Z",
-  "multi_day": true,
-  "tocht": {
-   "address": "Kantine Korfbalvereniging Diderna, Kolonieweg 2, 6952GX Dieren",
-   "cancelled": false,
-   "city": "Dieren",
-   "date": "2026-11-28",
-   "description": "Deze wandeltocht wordt georganiseerd vanuit Dieren.\nDe route voert door de bossen van de Veluwezoom, landgoed Hof te Dieren en langs de IJssel.\nDe wandeling is afhankelijk van de gekozen afstand deels onverhard. Wandelroutes zijn duidelijk uitgezet met pijlen, routebeschrijving is op papier en digitaal, gpx data zijn beschikbaar.\n\nWandel je ook mee? Schrijf je dan hier online in via de groene pijl 'Inschrijven'. Online inschrijven is mogelijk. Ook is het mogelijk je op de dag van de wandeltocht terplekke in te schrijven op de startlocatie.\n\nLET OP: Informatietekst gaat hieronder verder.",
-   "distances": [
-    7,
-    11,
-    16
-   ],
-   "email": "didernawik@kpnmail.nl",
-   "id": "1c397366ff3a",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Herfsttocht Dieren",
-   "organizer": "Wsv Diderna-W.I.K.",
-   "phone1": "06-13363043",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/winterserie-dieren-dieren/",
-   "start_time": "09:00-13:00",
-   "warning": "",
-   "website": "https://diderna-wik.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/winterserie-dieren/": {
