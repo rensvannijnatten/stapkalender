@@ -3364,7 +3364,7 @@
  },
  "https://www.wandel.nl/evenementen/betuwse-bloesemtocht-geldermalsen/": {
   "date": "2027-04-10",
-  "lastmod": "2026-05-01T12:22:26.88Z",
+  "lastmod": "2026-12-01T07:56:30.577Z",
   "multi_day": false,
   "tocht": {
    "address": "Fruitmasters, Deilseweg 7, 4191NX Geldermalsen",
@@ -7930,6 +7930,69 @@
    "start_time": "08:30-10:30",
    "warning": "",
    "website": "http://www.dja-zundert.nl/"
+  }
+ },
+ "https://www.wandel.nl/evenementen/lentewandeltocht-nijmegen/": {
+  "date": "2027-03-20",
+  "lastmod": "2026-11-30T12:51:28.49Z",
+  "multi_day": true,
+  "tocht": {
+   "address": "Lentewandeltocht, Grootstalselaan 13, 6533KH Nijmegen",
+   "cancelled": false,
+   "city": "Nijmegen",
+   "date": "2027-03-20",
+   "description": "Op 20 en 21 maart 2027 staat de Lentewandeltocht op de agenda.\nHet wandelevenement brengt wandelaars door de prachtige omgeving van Het Rijk van Nijmegen.\nDeelnemers hebben de keuze uit tochten van 5 km - 10 km -15 km - 20 km - 25 km -30 km en 40 km.",
+   "distances": [
+    20,
+    30,
+    40
+   ],
+   "email": "info@lentewandeltocht.nl",
+   "id": "6645938fc36c",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Lentewandeltocht",
+   "organizer": "Wandelsportvereniging Zwanenveld",
+   "phone1": "",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/lentewandeltocht-nijmegen/",
+   "start_time": "08:00-11:00",
+   "warning": "",
+   "website": "http://www.lentewandeltocht.nl/"
+  }
+ },
+ "https://www.wandel.nl/evenementen/lichtjesloop-schagen/": {
+  "date": "2026-12-11",
+  "lastmod": "2026-12-01T15:52:02.457Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "TAS'82, Trambaan-Oost 1, 1742RZ Schagen",
+   "cancelled": false,
+   "city": "Schagen",
+   "date": "2026-12-11",
+   "description": "Op vrijdag 11 december wordt de Lichtjesloop Schagen georganiseerd.\n\nEr worden twee routes aangeboden, eentje van 3,5 kilometer en eentje van 8,5 kilometer.\n\nVoor beide afstanden zijn er 3 starttijden:\n- 18:45\n- 18:55\n- 19:05\n\nVoor de route van 3,5 kilometer geldt een deelnameprijs van € 3,50, voor de route van 10 kilometer geldt een deelnameprijs van € 10,00.\n\nDaarnaast hebben we een goed doel, het Hospice.",
+   "distances": [
+    3.5,
+    8.5
+   ],
+   "email": "eventsnk@teamsportservice.nl",
+   "id": "ec9a617007a2",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Lichtjesloop Schagen",
+   "organizer": "Team Sportservice noordkop",
+   "phone1": "",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/lichtjesloop-schagen/",
+   "start_time": "18:45-19:10",
+   "warning": "",
+   "website": "https://www.teamsportservice.nl/noordkop/lichtjesloop-schagen/"
   }
  },
  "https://www.wandel.nl/evenementen/lindaloop-sas-van-gent/": {
