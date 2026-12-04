@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-03T01:31:59+01:00",
- "from": "2026-12-03",
- "until": "2027-02-01",
+ "generated": "2026-12-04T04:13:07+01:00",
+ "from": "2026-12-04",
+ "until": "2027-02-02",
  "sources": {
   "wsvl": {
    "ok": true,
@@ -17,62 +17,6 @@
   }
  },
  "tochten": [
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/10379/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2026-12-03",
-   "name": "Euraudax Famenne-Ardenne",
-   "organizer": "Euraudax België",
-   "address": "Taverne A l'Amitié, Rue du Chalet 1, 6980 La Roche-en-Ardenne",
-   "city": "La Roche-en-Ardenne",
-   "lat": 50.1798481,
-   "lon": 5.5759508,
-   "distances": [
-    25
-   ],
-   "start_time": "10:00",
-   "description": "Groepswandeling aan 6 km/u. Marche en groupe à 6 km/h. Bevoorrading in het startgeld inbegrepen. Ravitaillement inclus dans le prix.",
-   "website": "http://www.euraudaxbelgium.be",
-   "email": "badhoudart79@outlook.com",
-   "phone1": "+32(0)495 92 84 80",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "fe34e579ec1c"
-  },
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8545/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2026-12-03",
-   "name": "Donderdagtocht",
-   "organizer": "De Lummense Dalmatiërs vzw",
-   "address": "OC De Link, Linkhoutstraat 194, 3560 Lummen",
-   "city": "Lummen",
-   "lat": 50.9659262,
-   "lon": 5.1382895,
-   "distances": [
-    2,
-    4,
-    6,
-    9,
-    12,
-    20,
-    30
-   ],
-   "start_time": "07:00-15:00",
-   "description": "Wandeling via bos- en veldwegen en langs het Schulensmeer naar de rustpost. De 2-4 km zijn verhard.",
-   "website": "https://www.delummensedalmatiers.be/",
-   "email": "kingherman55@hotmail.com",
-   "phone1": "+32(0)498 05 73 54",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-25T12:19:51+01:00",
-   "id": "e8fa543830d2"
-  },
   {
    "source_url": "https://www.wandel.be/wandelkalender/8548/",
    "promoter": "Wandelsport Vlaanderen",
@@ -5493,11 +5437,11 @@
    "description": "",
    "website": "",
    "email": "",
-   "phone1": "0494 28 74 29",
+   "phone1": "0494 287 429",
    "phone2": "",
    "warning": "",
    "cancelled": false,
-   "last_change": "2026-12-01T20:20:18+01:00",
+   "last_change": "2026-12-04T04:13:07+01:00",
    "id": "279718a30673"
   },
   {
@@ -9614,6 +9558,71 @@
    "cancelled": false,
    "last_change": "2026-12-03T01:31:59+01:00",
    "id": "0935a541f1c0"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8841/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-02-02",
+   "name": "20e Begijntjestocht",
+   "organizer": "WSC Langdorp vzw",
+   "address": "Parochiecentrum, Kerkstraat 3, 3130 Begijnendijk",
+   "city": "Begijnendijk",
+   "lat": 51.0225438,
+   "lon": 4.7876772,
+   "distances": [
+    4,
+    7,
+    12,
+    14,
+    19,
+    21,
+    28
+   ],
+   "start_time": "07:30-15:00",
+   "description": "Geniet van natuurgebieden, bossen en landwegeltjes tussen Begijnendijk en Booischot. Geniet van de Papendel, de Rogaarden, de Strooiselhoeve en de Peerdsdonken.",
+   "website": "http://www.wsc-langdorp.be",
+   "email": "fons.leys@telenet.be",
+   "phone1": "+32(0)473 97 24 34",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-04T04:13:07+01:00",
+   "id": "71af0b1c3190"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8840/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-02-02",
+   "name": "Pannenkoekentocht",
+   "organizer": "W.S.V. De Kampse Wandelaars",
+   "address": "Zaal Orbis, Nicolaylaan 77, 3970 Leopoldsburg",
+   "city": "Leopoldsburg",
+   "lat": 51.11818,
+   "lon": 5.2588354,
+   "distances": [
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    17,
+    20
+   ],
+   "start_time": "07:00-15:00",
+   "description": "Twee totaal afzonderlijke lussen van 10 km met elk een ingekorte afstand. Afstanden onderling combineerbaar.",
+   "website": "http://dekampsewandelaars.be",
+   "email": "info@dekampsewandelaars.be",
+   "phone1": "+32(0)499 74 14 61",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-04T04:13:07+01:00",
+   "id": "687813994121"
   }
  ]
 }

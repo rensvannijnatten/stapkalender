@@ -11524,38 +11524,6 @@
    "website": "http://www.bathmen.nl/"
   }
  },
- "https://www.wandel.nl/evenementen/rondje-edamvolendam-edam/": {
-  "date": "2026-12-02",
-  "lastmod": "2026-11-25T16:50:08.19Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "HR \"De Fortuna\", Spuistraat 3, 1135AV Edam",
-   "cancelled": false,
-   "city": "Edam",
-   "date": "2026-12-02",
-   "description": "Inschrijven mogelijk vanaf 09:00 uur.\nDe Groepstart is om 09:30, maar ieder loopt zijn eigen tempo.\nIndividueel starten is mogelijk tot 10:00.\n\nInschrijfgeld : € 6,00 bondsleden € 5,00 DLL leden € 4,00.\nBij voorkeur ter plekke met PIN betalen.\n\nHiervoor ontvangt men een kop koffie/thee, een routebeschrijving\nen een GPX download van de route is ook aanwezig.",
-   "distances": [
-    5,
-    10,
-    15
-   ],
-   "email": "tochtcoordinator@wsvdelaatsteloodjes.nl",
-   "id": "b1b2916ace98",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Rondje Edam-Volendam",
-   "organizer": "Wandelsportvereniging \"De Laatste Loodjes\"",
-   "phone1": "06-13555254",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/rondje-edamvolendam-edam/",
-   "start_time": "09:30-10:00",
-   "warning": "",
-   "website": "http://www.wsvdelaatsteloodjes.nl/"
-  }
- },
  "https://www.wandel.nl/evenementen/rondje-land-van-cuijk-cuijk/": {
   "date": "2027-05-08",
   "lastmod": "2026-09-06T00:56:56.19Z",
@@ -12174,6 +12142,40 @@
    "start_time": "09:00-14:00",
    "warning": "",
    "website": "http://www.wkdio.nl/"
+  }
+ },
+ "https://www.wandel.nl/evenementen/sintnicolaaswandeltocht-heumen/": {
+  "date": "2027-11-28",
+  "lastmod": "2026-12-03T13:52:50.713Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Café Kanaalzicht, Dorpsstraat 5, 6582AK Heumen",
+   "cancelled": false,
+   "city": "Heumen",
+   "date": "2027-11-28",
+   "description": "Een leuke wandeltocht voor jong en oud. Sint en Piet zijn enkele uren aanwezig in het startbureau tijdens de tocht.\n\nNa afloop is er een mooie \"pin\" verkrijgbaar en is er voor iedereen een kleine traktatie.\n\nOnline inschrijven is mogelijk vanaf 14 oktober 08:00 uur tot en met 27 november 18:00 uur. Ook is het mogelijk je op de dag van de wandeltocht terplekke in te schrijven op de start-locatie.",
+   "distances": [
+    5,
+    8.7,
+    14,
+    17,
+    21
+   ],
+   "email": "k.devries17@hotmail.com",
+   "id": "bdc77ea24868",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Sint Nicolaas Wandeltocht",
+   "organizer": "Stichting \"Malden Wandelt\"",
+   "phone1": "06-23289388",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/sintnicolaaswandeltocht-heumen/",
+   "start_time": "08:00-13:00",
+   "warning": "",
+   "website": "https://maldenwandelt.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/sintthomaskuiertocht/": {
