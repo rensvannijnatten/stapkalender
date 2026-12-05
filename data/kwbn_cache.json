@@ -5369,6 +5369,40 @@
    "website": "http://www.wsv-hartvanbrabant.nl/"
   }
  },
+ "https://www.wandel.nl/evenementen/goudse-krimpenerwaardse-wandeltocht-gouda/": {
+  "date": "2027-05-29",
+  "lastmod": "2026-12-04T12:51:20.253Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Vires et Celeritas, Calslaan 91, 2804RT Gouda",
+   "cancelled": false,
+   "city": "Gouda",
+   "date": "2027-05-29",
+   "description": "De Goudse & Krimpenerwaardse wandeltocht gaan we weer organiseren.\n\nDe kortere routes, 10 en 15 km, blijven bij Gouda en lopen rond de Reeuwijkse Plassen. Deze afstanden zijn prima te combineren met de stadstocht naar het centrum van Gouda. Eerst rond de Plassen, terug naar startlokaal en dan naar de stad. Deze stadsroute is 10 km en bij een combinatie van Plassen en stad hoef je maar 1x in te schrijven.\nAlleen de stadsroute lopen is natuurlijk ook mogelijk.\nDe stadsroute is niet gepijld maar via GPX of routebeschrijving te volgen.\n\nDe Krimpenerwaard wordt bezocht door de langere afstanden: 30, 42 of 50 km. De kortste route vanaf startlokaal naar de Krimpenerwaard, dan heerlijk de polder rond en weer terug naar Gouda! De 30 km is gepijld, de lussen van de 42 en 50 km zijn via GPX te volgen.\n\nOm 17.00 uur sluit het startbureau.",
+   "distances": [
+    10,
+    15,
+    30,
+    42,
+    55
+   ],
+   "email": "info@st-wandelsportdordrecht.nl",
+   "id": "58ac2f58ad47",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Goudse & Krimpenerwaardse wandeltocht",
+   "organizer": "Stichting Wandelsport Dordrecht e.o.",
+   "phone1": "0627001014",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/goudse-krimpenerwaardse-wandeltocht-gouda/",
+   "start_time": "07:00-11:00",
+   "warning": "",
+   "website": "http://www.stichting-wandelsport-dordrecht.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/graafstroomtocht/": {
   "date": "2027-06-19",
   "lastmod": "2026-10-13T10:39:57.81Z",
@@ -8476,6 +8510,39 @@
    "start_time": "08:30-12:00",
    "warning": "",
    "website": "http://www.dvt-vlissingen.nl/"
+  }
+ },
+ "https://www.wandel.nl/evenementen/menzis-montferland-winterhike-sheerenberg/": {
+  "date": "2027-01-16",
+  "lastmod": "2026-12-04T11:51:47.867Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "kasteel Huis Bergh, Hof van Bergh 8, 7041AC ’s-Heerenberg",
+   "cancelled": false,
+   "city": "’s-Heerenberg",
+   "date": "2027-01-16",
+   "description": "De Menzis Montferland Winterhike vindt in 2027 voor de tweede keer plaats in de Achterhoek. Deze hike wordt georganiseerd in samenwerking met Natuurmonumenten en Stichting Huis Bergh. Het is een sportief weekend in de Achterhoek, want deze hike wordt een dag later opgevolgd door de halve marathon.\n\nTijdens deze hike ervaar je het beste van de regio: uitgestrekte bossen, glooiende heuvels en stille paden die zich kronkelen door het winterse Bergherbos. De routes lopen grotendeels over onverharde paden en doorkruisen natuurgebieden die normaal slechts beperkt toegankelijk zijn, een unieke kans om dit bijzondere stukje Nederland in volle rust te ontdekken.\n\nLET OP: Informatietekst gaat hieronder verder.",
+   "distances": [
+    5,
+    10,
+    15,
+    20
+   ],
+   "email": "info@montferlandhalvemarathon.nl",
+   "id": "cc17e42cffb2",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Menzis Montferland Winterhike",
+   "organizer": "Stichting Zevenheuvelenloop",
+   "phone1": "024-3792397",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/menzis-montferland-winterhike-sheerenberg/",
+   "start_time": "09:30-11:40",
+   "warning": "",
+   "website": "https://montferlandhalvemarathon.nl/montferland-winterhike"
   }
  },
  "https://www.wandel.nl/evenementen/metro-wandeltocht-rhoon/": {

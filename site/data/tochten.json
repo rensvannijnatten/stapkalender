@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-04T04:13:07+01:00",
- "from": "2026-12-04",
- "until": "2027-02-02",
+ "generated": "2026-12-05T11:43:52+01:00",
+ "from": "2026-12-05",
+ "until": "2027-02-03",
  "sources": {
   "wsvl": {
    "ok": true,
-   "count": 167
+   "count": 168
   },
   "kwbn": {
    "ok": true,
-   "count": 91
+   "count": 93
   },
   "adeps": {
    "ok": true,
@@ -4467,10 +4467,10 @@
    "date": "2027-01-03",
    "name": "Wintertocht",
    "organizer": "Koninklijke Wandelsportvereniging De Leeuwerik Landen",
-   "address": "Sportcomplex Sparta Landen, Karel de Goedelaan 8, 3400 Landen",
+   "address": "Sportcomplex Sparta Landen, Karel de Grotelaan 8, 3400 Landen",
    "city": "Landen",
-   "lat": 50.7628602,
-   "lon": 5.042102,
+   "lat": 50.7522662,
+   "lon": 5.0915855,
    "distances": [
     4,
     9,
@@ -4485,7 +4485,7 @@
    "phone2": "",
    "warning": "",
    "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
+   "last_change": "2026-12-05T11:43:52+01:00",
    "id": "e24fea8ba5d6"
   },
   {
@@ -6533,6 +6533,34 @@
    "id": "bdf8833bc945"
   },
   {
+   "source_url": "https://www.wandel.nl/evenementen/menzis-montferland-winterhike-sheerenberg/",
+   "promoter": "KWbN",
+   "land": "NL",
+   "date": "2027-01-16",
+   "name": "Menzis Montferland Winterhike",
+   "organizer": "Stichting Zevenheuvelenloop",
+   "address": "kasteel Huis Bergh, Hof van Bergh 8, 7041AC ’s-Heerenberg",
+   "city": "’s-Heerenberg",
+   "lat": 51.874087,
+   "lon": 6.241557,
+   "distances": [
+    5,
+    10,
+    15,
+    20
+   ],
+   "start_time": "09:30-11:40",
+   "description": "De Menzis Montferland Winterhike vindt in 2027 voor de tweede keer plaats in de Achterhoek. Deze hike wordt georganiseerd in samenwerking met Natuurmonumenten en Stichting Huis Bergh. Het is een sportief weekend in de Achterhoek, want deze hike wordt een dag later opgevolgd door de halve marathon.\n\nTijdens deze hike ervaar je het beste van de regio: uitgestrekte bossen, glooiende heuvels en stille paden die zich kronkelen door het winterse Bergherbos. De routes lopen grotendeels over onverharde paden en doorkruisen natuurgebieden die normaal slechts beperkt toegankelijk zijn, een unieke kans om dit bijzondere stukje Nederland in volle rust te ontdekken.\n\nLET OP: Informatietekst gaat hieronder verder.",
+   "website": "https://montferlandhalvemarathon.nl/montferland-winterhike",
+   "email": "info@montferlandhalvemarathon.nl",
+   "phone1": "024-3792397",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-05T11:43:52+01:00",
+   "id": "cc17e42cffb2"
+  },
+  {
    "source_url": "https://www.wandel.be/wandelkalender/10380/",
    "promoter": "Wandelsport Vlaanderen",
    "land": "BE",
@@ -6888,7 +6916,7 @@
     20,
     25
    ],
-   "start_time": "08:00-15:00",
+   "start_time": "07:30-15:00",
    "description": "Wandeling langs landelijke wegen en (on)verharde paadjes door Landegem en Merendree, deelgemeenten van Deinze.",
    "website": "https://www.facebook.com/people/De-Beiaardstappers/100054593028057/",
    "email": "beiaardstappers@gmail.com",
@@ -6896,7 +6924,7 @@
    "phone2": "",
    "warning": "",
    "cancelled": false,
-   "last_change": "2026-11-18T11:12:28+01:00",
+   "last_change": "2026-12-05T11:43:52+01:00",
    "id": "1f0d4a02772d"
   },
   {
@@ -9623,6 +9651,63 @@
    "cancelled": false,
    "last_change": "2026-12-04T04:13:07+01:00",
    "id": "687813994121"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8895/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-02-03",
+   "name": "2e Woensdagtocht",
+   "organizer": "Wandel Mee Brueghel vzw",
+   "address": "Leemskuil, Hamonterweg 138, 3950 Bocholt",
+   "city": "Bocholt",
+   "lat": 51.2029849,
+   "lon": 5.5604477,
+   "distances": [
+    4,
+    7,
+    10,
+    14,
+    17,
+    21
+   ],
+   "start_time": "07:00-14:00",
+   "description": "Wandelen over rustige, landelijke wegen en genieten van de mooie natuur. Ideale wandeling om de nodige zuurstof op te doen.",
+   "website": "http://www.wandelmeebrueghel.be",
+   "email": "zjang.brouwers@gmail.com",
+   "phone1": "+32(0)473 64 30 06",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-05T11:43:52+01:00",
+   "id": "3046d5f759e4"
+  },
+  {
+   "source_url": "https://www.wandel.nl/evenementen/recreatietocht-vlissingen-feb1/",
+   "promoter": "KWbN",
+   "land": "NL",
+   "date": "2027-02-03",
+   "name": "Recreatietocht 1e woensdag februari",
+   "organizer": "W.S.V. Willen Is Kunnen",
+   "address": "De Lammerenburg, Zuidbeekseweg 22, 4386ND Vlissingen",
+   "city": "Vlissingen",
+   "lat": 51.465049,
+   "lon": 3.560072,
+   "distances": [
+    5,
+    7.5,
+    10
+   ],
+   "start_time": "08:30-09:30",
+   "description": "Recreatietocht van 5, 7,5 of 10 km met duidelijke routebeschrijving.\nInschrijfgeld € 2,50 inclusief koffie/thee.",
+   "website": "http://www.wikvlissingen.nl/",
+   "email": "klankex2@zeelandnet.nl",
+   "phone1": "06-16712373",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-05T11:43:52+01:00",
+   "id": "b8d3b501152a"
   }
  ]
 }
