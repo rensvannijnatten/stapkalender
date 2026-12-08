@@ -15,6 +15,10 @@
   51.987208,
   4.263033
  ],
+ "nl|2e Lageveldsweg 3, 7641 PC Wierden": [
+  52.370745,
+  6.587947
+ ],
  "nl|3766 AE": [
   52.158783,
   5.287206
@@ -31,9 +35,17 @@
   50.859598,
   5.808321
  ],
+ "nl|6814 CM": [
+  51.985854,
+  5.898306
+ ],
  "nl|7481 VP": [
   52.142243,
   6.722636
+ ],
+ "nl|8384 EE": [
+  52.855524,
+  6.166097
  ],
  "nl|9045 PS": [
   53.235908,
@@ -43,6 +55,7 @@
   51.892402,
   6.38437
  ],
+ "nl|Amsterdamsweg 13, 6814 CM Arnhem": null,
  "nl|Baarsjesstraat 42, 4335 HL Middelburg": [
   51.492283,
   3.602702
@@ -64,6 +77,10 @@
   3.935021
  ],
  "nl|Bossttraat 151, 3766 AE Soest": null,
+ "nl|Bosweg 7, 4383 TV Vlissingen": [
+  51.459043,
+  3.576207
+ ],
  "nl|Bou Kooijmanstraat 48, 4698 AM Oud-Vossemeer": [
   51.569756,
   4.196894
@@ -197,6 +214,10 @@
   51.479747,
   4.655931
  ],
+ "nl|Kleine Krocht 1, 2042 JN Zandvoort": [
+  52.372259,
+  4.529489
+ ],
  "nl|Koemarkt 58, 1441 DD Purmerend": [
   52.508248,
   4.950715
@@ -218,6 +239,7 @@
   51.934934,
   4.50364
  ],
+ "nl|Linthorst Homastraat 14, 8384 EE Wilhelminaoord": null,
  "nl|Lohuizerweg 18, 8162 EX Epe": [
   52.353314,
   5.982445

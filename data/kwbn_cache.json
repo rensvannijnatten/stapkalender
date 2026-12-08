@@ -3366,14 +3366,14 @@
  },
  "https://www.wandel.nl/evenementen/betuwse-bloesemtocht-geldermalsen/": {
   "date": "2027-04-10",
-  "lastmod": "2026-12-01T07:56:30.577Z",
+  "lastmod": "2026-12-08T09:24:46.047Z",
   "multi_day": false,
   "tocht": {
    "address": "Fruitmasters, Deilseweg 7, 4191NX Geldermalsen",
    "cancelled": false,
    "city": "Geldermalsen",
    "date": "2027-04-10",
-   "description": "De Betuwse Bloesemtocht is hét wandelevenement van het voorjaar. Op zaterdag 10 april 2027 wandel je dwars door de bloeiende boomgaarden van de Betuwe op plaatsen waar je normaliter niet kan komen. Over dijken, langs de Linge en door gastvrije dorpen vol sfeer, muziek en foodtrucks. Kies je afstand: 9, 15, 27 of 40 kilometer en beleef de Betuwe op z’n mooist!\n\nDeelnemen aan deze tocht? Schrijf je dan hier in via de groene pijl 'Inschrijven'. Online inschrijven is mogelijk vanaf 10 december 10:00 uur tot en met 9 april 16:00 uur.",
+   "description": "Veel wandelaars luiden de lente jaarlijks in met de Betuwse Bloesemtocht. Wandel ook in 2027 weer mee, op zaterdag 10 april. Boven op de dijk kijk je uit over de Linge, even later loop je tussen de witte en roze bloesem. In de verte is de gezelligheid van het volgende dorp alweer te horen. Maak er een ontspannen rondje van 9 of 15 kilometer van, of trek de hele dag uit voor 27 of 40 kilometer.\n\nWanneer je de dijk verlaat, loop je ineens tussen de rijen fruitbomen. Tijdens de Bloesemtocht gaan er paden door boomgaarden open waar je normaal gesproken niet kunt wandelen. Ook op de Linge ziet het er die zaterdag anders uit. Speciaal voor de tocht ligt er een pontonbrug. Vanaf het water heb je mooi zicht op de dijken waar je even daarvoor nog overheen liep. Loop jij ook mee?\nMeer informatie over deze wandeltocht staat onderaan deze pagina.",
    "distances": [
     9,
     15,
@@ -3864,6 +3864,36 @@
    "start_time": "08:00-13:00",
    "warning": "",
    "website": "https://zwolle-wandel.nl/"
+  }
+ },
+ "https://www.wandel.nl/evenementen/bosrijk-arnhem-arnhem/": {
+  "date": "2026-12-13",
+  "lastmod": "2026-12-07T19:52:46.397Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "station Arnhem achterzijde, Amsterdamsweg 13, 6814CM Arnhem",
+   "cancelled": false,
+   "city": "Arnhem",
+   "date": "2026-12-13",
+   "description": "We verzamelen vanaf 10:00 uur bij Station Arnhem Centraal (achterzijde/Sonsbeekzijde) Amsterdamseweg 13 6814DP Arnhem.\n\nWe vertrekken om 10:30 uur richting het Sonsbeekpark.\nDaarna bezoeken we het prachtige park Zypendeal om vervolgens via de Gulden Bodem naar landgoed Warnsborn gaan.\n\nNa de pauze (langs de route) gaan we over dit Landgoed het glooiende Landgoed Mariëndaal bezoeken en lopen we door de \"Groene Bedstee\". De langste en mooiste Beukenhaag van Nederland.\nVia \"Het voormalige Dorp\" van Mies Bouwman gaan we door de burgemeestersbuurt weer richting het station.\nLengte: 18 Kilometer.\n\nVerzamelen vanaf 10:00 uur. Arnhem-Centraal Sonsbeekzijde. (achterkant van het station.)\nVertrek: 10:30 uur.\ncat. II.\nDe wegen zijn deels verhard/onverhard. Wandeltempo 4,5 km p/u\nPauze is onderweg ZONDER horeca.\nEigenbijdrage €5,50\nLeden KWbN €4,50\nMax. deelnemers 30\nHonden zijn niet toegestaan.",
+   "distances": [
+    18
+   ],
+   "email": "info@wandelmetopstap.nl",
+   "id": "b113f1d3869e",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Bosrijk Arnhem",
+   "organizer": "Stichting Wandel met Op Stap",
+   "phone1": "0616539160",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/bosrijk-arnhem-arnhem/",
+   "start_time": "10:00-10:30",
+   "warning": "",
+   "website": "http://www.wandelmetopstap.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/bossenwandeltocht/": {
@@ -7707,7 +7737,7 @@
  },
  "https://www.wandel.nl/evenementen/lammetjestocht-texel-den-burg-texel/": {
   "date": "2027-03-29",
-  "lastmod": "2026-11-27T06:51:45.963Z",
+  "lastmod": "2026-12-08T11:54:05.033Z",
   "multi_day": false,
   "tocht": {
    "address": "Odysseus, Emmalaan 65, 1791AT Den Burg Texel",
@@ -7716,6 +7746,7 @@
    "date": "2027-03-29",
    "description": "Lammetjes in de wei, kronkelende paadjes en volop frisse voorjaarslucht. Op Tweede Paasdag nodigt Wandelsportvereniging Het Gouden Boltje je uit voor de Lammetjeswandeltocht, een Texelse voorjaarstraditie die teruggaat tot 1991.\n\nKies uit 5, 10, 15 of 25 kilometer en wandel op je eigen tempo langs weilanden, karakteristieke schapenboeten en tuinwallen. De korte route is leuk voor het hele gezin en met 25 kilometer kun je er een flinke wandeldag van maken. Kinderen tot en met 12 jaar wandelen gratis mee.\n\nTrek je wandelschoenen aan, neem iemand mee en kom op Tweede Paasdag de lente op Texel ontdekken!",
    "distances": [
+    5,
     10,
     15,
     25
@@ -8129,6 +8160,38 @@
    "start_time": "08:00-13:00",
    "warning": "Gewijzigd door de organisator, kijk op de website voor de laatste info.",
    "website": "http://www.wsvkinderdijk.nl/"
+  }
+ },
+ "https://www.wandel.nl/evenementen/loopleeuwarden/": {
+  "date": "2027-04-11",
+  "lastmod": "2026-12-08T12:53:22.143Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Prinsentuin Leeuwarden, Prinsentuin 1, 8911DE Leeuwarden",
+   "cancelled": false,
+   "city": "Leeuwarden",
+   "date": "2027-04-11",
+   "description": "LOOP Leeuwarden is hét hardloop- en wandelevenement van Fryslân! Op zondag 11 april 2027 vindt de 20e editie plaats met traditiegetrouw duizenden mensen aan de start. De routes gaan dwars door het sfeervolle Leeuwarden en omgeving. Doe je mee?",
+   "distances": [
+    6,
+    12,
+    18
+   ],
+   "email": "info@loopleeuwarden.frl",
+   "id": "95741e3e361f",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "LOOP Leeuwarden 2027",
+   "organizer": "Stichting Gezonde Stad Leeuwarden",
+   "phone1": "",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/loopleeuwarden/",
+   "start_time": "08:45-10:45",
+   "warning": "",
+   "website": "https://www.loopleeuwarden.frl/"
   }
  },
  "https://www.wandel.nl/evenementen/lopend-vuurtje-made/": {
@@ -9603,7 +9666,7 @@
  },
  "https://www.wandel.nl/evenementen/nieuwjaarsloop-den-hoorn-texel/": {
   "date": "2027-01-10",
-  "lastmod": "2026-11-27T06:51:45.823Z",
+  "lastmod": "2026-12-08T11:54:04.893Z",
   "multi_day": false,
   "tocht": {
    "address": "Strandpaviljoen Paal 9, Hoornderslag 8, 1797RT Den Hoorn Texel",
@@ -9612,7 +9675,8 @@
    "date": "2027-01-10",
    "description": "Begin het nieuwe jaar met frisse zeelucht en een wandeling door de Texelse duinen! Op zondag 10 januari nodigt Wandelsportvereniging Het Gouden Boltje je uit voor de Nieuwjaarsloop. Strandpaviljoen Paal 9 in Den Hoorn is het start- en eindpunt van deze eerste tocht van de Winterwandelserie Texel 2027.\n\nVanaf Paal 9 wandel je 5 of 10 kilometer op je eigen tempo. Bij de finish krijg je een Nieuwjaarsloopbutton als aandenken. Houd je een wandelboekje bij? Dan ligt er ook een speciale sticker voor je klaar.\n\nWandel mee en praat na afloop gezellig na bij Paal 9, met uitzicht op zee.",
    "distances": [
-    5
+    5,
+    10
    ],
    "email": "info@hetgoudenboltje.nl",
    "id": "62f495c2ab32",
@@ -13440,7 +13504,7 @@
  },
  "https://www.wandel.nl/evenementen/valentijnsloop-texel-den-burg-texel/": {
   "date": "2027-02-14",
-  "lastmod": "2026-11-27T06:51:45.9Z",
+  "lastmod": "2026-12-08T11:54:04.987Z",
   "multi_day": false,
   "tocht": {
    "address": "Restaurant Pineta-Vakantiepark Dennenoord, Grensweg 114, 1791NK Den Burg Texel",
@@ -13449,6 +13513,7 @@
    "date": "2027-02-14",
    "description": "Hart voor wandelen? Vier Valentijnsdag met een frisse wandeling op Texel! Wandelsportvereniging Het Gouden Boltje nodigt je uit voor de Valentijnsloop, de laatste tocht van de Winterwandelserie Texel 2027. Restaurant Pineta op Vakantiepark Dennenoord is het start- en eindpunt.\n\nKies voor 5 of 10 kilometer en wandel op je eigen tempo. Neem je Valentijn, een vriend of vriendin mee, of kom gewoon lekker zelf. Bij de finish krijg je een Valentijnsloopbutton als aandenken. Houd je een wandelboekje bij? Dan ligt er ook een speciale sticker voor je klaar.\n\nWandel mee en sluit de winterserie gezellig af bij Pineta!",
    "distances": [
+    5,
     10
    ],
    "email": "info@hetgoudenboltje.nl",
@@ -14349,6 +14414,39 @@
    "start_time": "09:00-09:15",
    "warning": "",
    "website": "https://www.sportwandelschool.nl/"
+  }
+ },
+ "https://www.wandel.nl/evenementen/wandel4daagse-schoorlse-duinen-1edag/": {
+  "date": "2027-09-28",
+  "lastmod": "2026-12-07T21:52:25.21Z",
+  "multi_day": true,
+  "tocht": {
+   "address": "Dorpscentrum de Blinkerd, Heereweg 150, 1871EM Schoorl",
+   "cancelled": false,
+   "city": "Schoorl",
+   "date": "2027-09-28",
+   "description": "Op de eerste dag voeren de routes u naar Bergen en Bergen aan Zee.",
+   "distances": [
+    10,
+    15,
+    20,
+    25
+   ],
+   "email": "j.tonneman@quicknet.nl",
+   "id": "8fe5798f0b57",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Wandel4daagse Schoorlse Duinen",
+   "organizer": "Stichting Sportwandelschool Hoorn/Westfriesland",
+   "phone1": "0655937535",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/wandel4daagse-schoorlse-duinen-1edag/",
+   "start_time": "08:30-11:00",
+   "warning": "",
+   "website": "http://www.sportwandelschool.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/wandel4daagsealkmaar/": {
@@ -16031,7 +16129,7 @@
  },
  "https://www.wandel.nl/evenementen/winterwandeling-texel-de-koog-texel/": {
   "date": "2027-01-24",
-  "lastmod": "2026-11-27T06:51:45.853Z",
+  "lastmod": "2026-12-08T11:54:04.94Z",
   "multi_day": false,
   "tocht": {
    "address": "SV de Koog, Boodtlaan 39, 1796BD De Koog Texel",
@@ -16040,6 +16138,7 @@
    "date": "2027-01-24",
    "description": "Trek je wandelschoenen aan en ontdek het Texelse winterlandschap rond De Koog! Op zondag 24 januari nodigt Wandelsportvereniging Het Gouden Boltje je uit voor de tweede tocht van de Winterwandelserie Texel 2027. We starten en finishen bij de kantine van SV De Koog. De club staat ook wel bekend als De Blauwe Trein.\n\nBij De Blauwe Trein bepaal je zelf je dienstregeling. Je kiest voor 5 of 10 kilometer en wandelt op je eigen tempo. Bij de finish krijg je een Winterwandelingbutton als aandenken. Houd je een wandelboekje bij? Dan ligt er ook een speciale sticker voor je klaar.\n\nWandel gezellig mee en neem gerust iemand mee om samen van winters Texel te genieten!",
    "distances": [
+    5,
     10
    ],
    "email": "info@hetgoudenboltje.nl",
