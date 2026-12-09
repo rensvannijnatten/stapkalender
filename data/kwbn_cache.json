@@ -609,6 +609,40 @@
    "website": "https://adventurestore.nl/"
   }
  },
+ "https://www.wandel.nl/evenementen/22e-herfstwandelweekend-aalten/": {
+  "date": "2027-10-09",
+  "lastmod": "2026-12-09T09:53:48.837Z",
+  "multi_day": true,
+  "tocht": {
+   "address": "Kulturhus Lintelo, Schooldijk 23, 7122LX Aalten",
+   "cancelled": false,
+   "city": "Aalten",
+   "date": "2027-10-09",
+   "description": "Deelnamekosten\nInschrijfgeld € 5,00. Met medaille € 7,00.\nInschrijfgeld kinderen t/m 12 jaar € 1,00 incl medaille.\nKWbN wandelpas korting is van toepassing ( € 1,00)Geniet van de prachtige herfstkleuren en het najaars zonnetje bij deze wandeltocht door de omgeving van Aalten in de Achterhoek.",
+   "distances": [
+    5,
+    10,
+    15,
+    20,
+    30
+   ],
+   "email": "info@dewandelvriendaalten.nl",
+   "id": "5805ec9cc236",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "22e Herfstwandelweekend",
+   "organizer": "Wandelsportvereniging De Wandelvriend",
+   "phone1": "06-19346692",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/22e-herfstwandelweekend-aalten/",
+   "start_time": "08:00-14:00",
+   "warning": "",
+   "website": "http://www.dewandelvriendaalten.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/24-uur-oostburg/": {
   "date": "2027-04-23",
   "lastmod": "2026-09-02T19:56:30.513Z",
@@ -16481,14 +16515,14 @@
  },
  "https://www.wandel.nl/evenementen/zandvoortlightwalk/": {
   "date": "2027-02-06",
-  "lastmod": "2026-06-08T22:46:09.747Z",
+  "lastmod": "2026-12-08T13:33:17.807Z",
   "multi_day": false,
   "tocht": {
    "address": "Kleine Krocht Zandvoort, Kleine Krocht 1, 2042JN Zandvoort",
    "cancelled": false,
    "city": "Zandvoort",
    "date": "2027-02-06",
-   "description": "",
+   "description": "Een dagje Zandvoort ken je misschien wel, maar heb je deze badplaats al eens ná zonsondergang ontdekt? De zesde editie van de Zandvoort Light walk krijgt met Where winter glows een extra winters tintje. Onderweg kom je nieuwe lichtkunst en winterse projecties tegen, van grote blikvangers tot kleine details waardoor je even stil blijft staan.\n\nBij de start krijg je een pet met een lampje. Zet ‘m aan, en kijk eens hoeveel lichtjes er voor je door de straten trekken! Een echte stoet van lampjes, waar ook jij onderdeel van bent. Ga je samen met je kinderen op pad? Dan is er de Family Walk, die ook een stukje over het strand voert.\n\nMeer informatie over deze wandeltocht staat onderaan deze pagina.",
    "distances": [
     6,
     10,
