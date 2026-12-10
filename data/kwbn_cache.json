@@ -3602,7 +3602,7 @@
  },
  "https://www.wandel.nl/evenementen/bloesem2daagse-mystery-walk-gulpen/": {
   "date": "2027-04-10",
-  "lastmod": "2026-06-18T21:46:40.773Z",
+  "lastmod": "2026-12-10T13:55:45.54Z",
   "multi_day": true,
   "tocht": {
    "address": "Harmoniezaal Diligentia, Dorpsstraat 37, 6251NB Eckelrade (Gemeente Eijsden-Margraten)",
@@ -3633,7 +3633,7 @@
  },
  "https://www.wandel.nl/evenementen/bloesem2daagse/": {
   "date": "2027-04-10",
-  "lastmod": "2026-06-18T21:46:40.74Z",
+  "lastmod": "2026-12-10T13:55:45.477Z",
   "multi_day": true,
   "tocht": {
    "address": "Harmoniezaal Diligentia, Dorpsstraat 37, 6251NB Eckelrade (Gemeente Eijsden-Margraten)",
@@ -7901,6 +7901,42 @@
    "website": "http://www.leekstermeerwandeltocht.nl/"
   }
  },
+ "https://www.wandel.nl/evenementen/leeuwenmars/": {
+  "date": "2027-04-24",
+  "lastmod": "2026-12-10T14:54:59.947Z",
+  "multi_day": true,
+  "tocht": {
+   "address": "Clubhuis sv DSZ, Trambaan 1, 6657CE Boven-Leeuwen",
+   "cancelled": false,
+   "city": "Boven-Leeuwen",
+   "date": "2027-04-24",
+   "description": "Deelnemers hebben de keuze uit: 5, 10, 15, 20, 25, 30 en 40 km. Voor de afstanden 20, 25 en 30 km zijn er op zaterdag en zondag verschillende routes.\n\nWandelend in het rivierengebied kunt u genieten van schillende vergezichten vanaf de dijken, als ook van het fraaie polderlandschap waar in deze periode van het jaar de verschillende fruitbomen in bloei staan.\nWandel je mee door het mooie land van Maas en Waal?",
+   "distances": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    40
+   ],
+   "email": "info@leeuwenmars.nl",
+   "id": "fee52cfc0cd1",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "64e Leeuwenmars",
+   "organizer": "Wandelsportvereniging De Vrolijke Tippelaars Boven-Leeuwen",
+   "phone1": "06-21182011",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/leeuwenmars/",
+   "start_time": "07:00-15:00",
+   "warning": "",
+   "website": "http://www.leeuwenmars.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/leidenwalk-leiden/": {
   "date": "2027-04-11",
   "lastmod": "2026-11-25T16:50:08.393Z",
@@ -9731,7 +9767,7 @@
  },
  "https://www.wandel.nl/evenementen/nieuwjaarstocht-wsv-nh-zaandam/": {
   "date": "2027-01-10",
-  "lastmod": "2026-06-09T16:31:33Z",
+  "lastmod": "2026-12-10T13:24:57.973Z",
   "multi_day": false,
   "tocht": {
    "address": "Restaurant De Kraai, Kraaienpad 1, 1509AX Zaandam",
@@ -9764,14 +9800,14 @@
  },
  "https://www.wandel.nl/evenementen/nieuwjaarswandeltocht-roosendaal/": {
   "date": "2027-01-01",
-  "lastmod": "2026-06-28T23:30:34.09Z",
+  "lastmod": "2026-12-10T14:54:59.027Z",
   "multi_day": false,
   "tocht": {
    "address": "Sportpark Vierhoeven THOR-honk, Nispenseweg 5, 4707RA Roosendaal",
    "cancelled": false,
    "city": "Roosendaal",
    "date": "2027-01-01",
-   "description": "Fris het nieuwe jaar in! Wandel samen het jaar tegemoet, omringd door de winterse natuur.\n\nToe aan een frisse start? Begin het nieuwe jaar op een sportieve en gezellige manier tijdens de Nieuwjaarstocht van THOR Roosendaal.\n\nWe hebben een klaverblad van drie prachtige wandelroutes uitgezet. Na elke lus keer je terug bij het vertrouwde THOR-honk, waar je kunt besluiten nog een lus te wandelen of gezellig na te praten met andere deelnemers. De lussen zijn 6, 8 en 10 kilometer lang en voeren je door bos en park. Ga je voor de uitdaging? Combineer dan alle lussen tot een wandeling van maximaal 24 kilometer.\n\nNa afloop ben je van harte welkom in het THOR-honk om samen met andere wandelaars na te genieten en te proosten op het nieuwe jaar.\n\n✔️ Bij de start ontvang je een consumptiebon.\n✔️ Afmelden is mogelijk tot 14.00 uur in het THOR-honk.\n\nInschrijven\n\n✅ Online inschrijven: van 17 december 2026 om 10.00 uur tot en met 30 december 2026 om 20.00 uur.\n✅ Inschrijven op de dag zelf is ook mogelijk op de startlocatie.\n\nInschrijfgeld: €5,-\nVoorinschrijving: € 4,-\nLeden van KWbN ontvangen € 1,- korting.\n\nWe hopen je op 1 januari 2027 te mogen verwelkomen. Samen wandelen, samen het nieuwe jaar fris beginnen!",
+   "description": "🥂 Proost op 2027, al wandelend!\n\nBegin het nieuwe jaar niet op de bank, maar buiten: frisse lucht, goed gezelschap en een drankje om samen op te proosten. Doet u mee?\n\nNieuwjaarswandeltocht THOR Roosendaal\n📅 Vrijdag 1 januari 2027, vanaf 09.00 uur\n📍 THOR-honk, Sportpark Vierhoeven, Nispenseweg 5, 4709 RA Roosendaal\n\n🚶 Kies uw eigen afstand\nDrie routes door bos en park, in een klaverblad:\n\n6 km: lekker ontspannen\n8 km: iets meer uitdaging\n10 km: de sportieve voornemens meteen waarmaken\nLoop één lus of combineer er twee, tot 13.30 uur. Tussen de lussen door warmt u op bij het gezellige THOR-honk.\n\n🥂 12.30 uur: Nieuwjaarsreceptie\nIedere deelnemer krijgt een consumptiebon voor een drankje, zodat we samen proosten op het nieuwe jaar. Een welverdiend moment van trots!\n\n💶 Inschrijfgeld (niet-THOR-leden)\n\nInschrijfgeld: € 5,-\nVoorinschrijving: € 4,- (www.wandel.nl)\nLeden van KWbN ontvangen € 1,- korting\nTHOR-leden lopen deze keer gratis mee en hoeven zich niet in te schrijven.\n\nAfmelden: tot 13.30 uur\n\nWij zien u graag op 1 januari! 🚶‍♀️",
    "distances": [
     6,
     8,
