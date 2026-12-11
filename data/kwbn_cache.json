@@ -4062,6 +4062,39 @@
    "website": "http://www.wandelgroepdeeekhof.nl/"
   }
  },
+ "https://www.wandel.nl/evenementen/bruinebonensoeptocht/": {
+  "date": "2027-10-16",
+  "lastmod": "2026-12-11T10:55:25.883Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "GVV Unitas, Bataafsekade 6, 4204AX Gorinchem",
+   "cancelled": false,
+   "city": "Gorinchem",
+   "date": "2027-10-16",
+   "description": "Onze eerste tocht in de Winterserie! Doe mee met onze mooie herfstwandeltocht met onderweg een heerlijke kom Bruine Bonensoep. Er zijn routes van 5, 10, 15 en 25 kilometer uitgezet.\n\nDeelnemen aan deze tocht? Schrijf je dan hier online in via de groene pijl 'Inschrijven'. Online inschrijven is mogelijk vanaf 2 oktober 00:00 uur tot en met 16 oktober 11:00 uur. Ook is het mogelijk je op de dag van de wandeltocht in te schrijven op de startlocatie.",
+   "distances": [
+    5,
+    10,
+    15,
+    25
+   ],
+   "email": "info@st-wandelsportdordrecht.nl",
+   "id": "b71cc0ec81e8",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Bruinebonensoeptocht",
+   "organizer": "Stichting Wandelsport Dordrecht e.o.",
+   "phone1": "06-27001014",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/bruinebonensoeptocht/",
+   "start_time": "08:30-11:00",
+   "warning": "",
+   "website": "http://www.stichting-wandelsport-dordrecht.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/capelsetweedaagserwv/": {
   "date": "2026-12-19",
   "lastmod": "2026-06-03T03:15:37.923Z",
@@ -4508,6 +4541,38 @@
    "website": "http://www.beweegdorpnorg.nl/"
   }
  },
+ "https://www.wandel.nl/evenementen/dordrecht-monumentaal-museum-dordrecht/": {
+  "date": "2027-09-11",
+  "lastmod": "2026-12-11T10:55:25.82Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Nationaal Onderwijsmuseum, Burgemeester de Raadtsingel 97, 3311GJ Dordrecht",
+   "cancelled": false,
+   "city": "Dordrecht",
+   "date": "2027-09-11",
+   "description": "Op Open Monumentendag 11 september 2027 organiseren wij in deze mooie stad de wandeltocht Dordrecht Monumentaal. Er zijn drie afstanden die het bij uitstek mogelijk maken om de vele (gratis) te bezoeken monumenten te combineren met een mooie wandeltocht.\n\nDeelnemen aan deze wandeltocht? Schrijf je dan hier online in via de groene pijl 'Inschrijven'. Online inschrijven is mogelijk vanaf 28 augustus 00:00 tot en met 11 september 11:00 uur. Ook is het mogelijk je op de dag van de wandeltocht in te schrijven op de startlocatie.",
+   "distances": [
+    5,
+    8,
+    21
+   ],
+   "email": "info@st-wandelsportdordrecht.nl",
+   "id": "79334b6f93da",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Dordrecht Monumentaal",
+   "organizer": "Stichting Wandelsport Dordrecht e.o.",
+   "phone1": "06-27001014",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/dordrecht-monumentaal-museum-dordrecht/",
+   "start_time": "09:15-14:00",
+   "warning": "",
+   "website": "http://www.stichting-wandelsport-dordrecht.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/dr-verdeniuswandeltocht/": {
   "date": "2027-04-10",
   "lastmod": "2026-08-20T14:35:44.91Z",
@@ -4572,6 +4637,38 @@
    "start_time": "07:00-11:00",
    "warning": "",
    "website": "http://www.wsc-de-solberg.nl/"
+  }
+ },
+ "https://www.wandel.nl/evenementen/drentse-wandel-4daagse/": {
+  "date": "2027-05-06",
+  "lastmod": "2026-12-10T20:54:05.047Z",
+  "multi_day": true,
+  "tocht": {
+   "address": "Bebingheplein/Hallenhoes, Zuiderhoofdstraat 8, 7875BX Exloo",
+   "cancelled": false,
+   "city": "Exloo",
+   "date": "2027-05-06",
+   "description": "Bij de Drentse Wandel 4-daagse bepaal jij het doel: één, twee, drie of alle vier de dagen wandelen. Ook kies je zelf je afstand; 10, 20,30 of 40 km. Je mag per dag wisselen van afstand. Ga je solo op avontuur, neem je vrienden mee of maak je er een gezinsuitje van? En voor wie de Vierdaagse van Nijmegen of Apeldoorn op de planning heeft: die langere afstanden zijn een prima oefening. “Of ie nou 10 of 40 kilometer loopt, as ’t maor gezellig is!”\n\nHet is vanaf heden mogelijk om je online in te schrijven, net als de betaling, via de inschrijf button op onze website.",
+   "distances": [
+    20,
+    30,
+    40
+   ],
+   "email": "info@dw4d.nl",
+   "id": "69848104beff",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "36e Drentse Wandel 4-daagse",
+   "organizer": "Stichting Drentse Wandelvierdaagse",
+   "phone1": "0621861416",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/drentse-wandel-4daagse/",
+   "start_time": "07:00-10:00",
+   "warning": "",
+   "website": "http://www.dw4d.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/drieprovincienwandeltocht/": {
@@ -14454,6 +14551,38 @@
    "start_time": "13:00-17:00",
    "warning": "",
    "website": "https://venloop.nl/wandelen/walk-wheels/"
+  }
+ },
+ "https://www.wandel.nl/evenementen/walk-with-me-2024-4e-editie-mierlo/": {
+  "date": "2027-09-11",
+  "lastmod": "2026-12-11T17:05:20.303Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Strabrechtse Hoeve, Aardborstweg 19, 5731PS Mierlo",
+   "cancelled": false,
+   "city": "Mierlo",
+   "date": "2027-09-11",
+   "description": "10, 30 of 50 km wandelen in het prachtige Brabantse landschap voor een mooi goed doel met Brabantse gezelligheid.\n\nJe wandelt over verharde paden en rustige landwegen.",
+   "distances": [
+    10,
+    30,
+    50
+   ],
+   "email": "info@itsme-foundation.com",
+   "id": "cfa2ff9cfbca",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Walk with ME 2027 (7e editie)",
+   "organizer": "Stichting ItsME",
+   "phone1": "020-7993949",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/walk-with-me-2024-4e-editie-mierlo/",
+   "start_time": "07:00-14:15",
+   "warning": "",
+   "website": "http://www.itsme-foundation.com/walk-with-me-2026/"
   }
  },
  "https://www.wandel.nl/evenementen/wandel4daagse-eisleck-trail-belgie/": {

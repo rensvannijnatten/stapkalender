@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-10T17:54:11+01:00",
- "from": "2026-12-10",
- "until": "2027-02-08",
+ "generated": "2026-12-11T19:13:29+01:00",
+ "from": "2026-12-11",
+ "until": "2027-02-09",
  "sources": {
   "wsvl": {
    "ok": true,
-   "count": 164
+   "count": 166
   },
   "kwbn": {
    "ok": true,
@@ -844,10 +844,10 @@
    "date": "2026-12-13",
    "name": "8e Sijseelse Winterfeestentocht",
    "organizer": "Feestcomité De Marollen Sijsele",
-   "address": "Feesttent, Lindeplein, 8340 Sijsele",
+   "address": "Zaal De Kring, Vredesplein 1, 8340 Sijsele",
    "city": "Sijsele",
-   "lat": 51.2015342,
-   "lon": 3.3222123000000465,
+   "lat": 51.2009426,
+   "lon": 3.3220379,
    "distances": [
     5,
     10,
@@ -860,9 +860,9 @@
    "email": "geert.cherlet@telenet.be",
    "phone1": "+32(0)50 37 27 50",
    "phone2": "+32(0)465 08 32 77",
-   "warning": "",
+   "warning": "Gewijzigd door de organisator, kijk op de website voor de laatste info.",
    "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
+   "last_change": "2026-12-11T19:13:29+01:00",
    "id": "64f88b30149d"
   },
   {
@@ -9994,6 +9994,62 @@
    "cancelled": false,
    "last_change": "2026-12-10T17:54:11+01:00",
    "id": "d32315d5bb64"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8865/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-02-09",
+   "name": "Aviflorawandeltocht - Voorjaarstocht",
+   "organizer": "Aviflorastappers Ingelmunster",
+   "address": "Voetbalkantine SV Ingelmunster, Bollewerpstraat 92a, 8770 Ingelmunster",
+   "city": "Ingelmunster",
+   "lat": 50.921463,
+   "lon": 3.2638206,
+   "distances": [
+    6,
+    9,
+    12,
+    18
+   ],
+   "start_time": "06:30-15:00",
+   "description": "Start 18 km tot 13.00u. Apart 6 km-parcours. Ontdek de vele bezienswaardigheden in en rond Ingelmunster. Aangename rustposten. Na deelname aan 7 tochten ontvang je een fles wijn.",
+   "website": "https://aviflorastappersingelmunster.com",
+   "email": "heuberdebie@hotmail.com",
+   "phone1": "+32(0)51 48 91 09",
+   "phone2": "+32(0)473 30 26 43",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-11T19:13:29+01:00",
+   "id": "6416c7b1c0ca"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8890/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-02-09",
+   "name": "19e Sneeuwklokjestocht",
+   "organizer": "WSV Wetteren",
+   "address": "Parochiale Werken Sint-Martinus, Massemsesteenweg 242, 9230 Massemen",
+   "city": "Massemen",
+   "lat": 50.9803429,
+   "lon": 3.8730267,
+   "distances": [
+    5,
+    10,
+    15,
+    20
+   ],
+   "start_time": "07:30-15:00",
+   "description": "Ontdek de mooiste plekjes in de winterse natuur van Massemen en Westrem ten zuiden van Wetteren. Verzorgde, ruime startzaal die tevens rustpost is. Afstanden onderling combineerbaar tot langere afstanden",
+   "website": "http://www.wsvwetteren.be",
+   "email": "rudy.vanderheyden1@skynet.be",
+   "phone1": "+32(0)9 252 33 33",
+   "phone2": "+32(0)478 47 79 54",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-11T19:13:29+01:00",
+   "id": "8c8ba256c3aa"
   }
  ]
 }
