@@ -2645,6 +2645,41 @@
    "website": "http://www.wsvret.nl/"
   }
  },
+ "https://www.wandel.nl/evenementen/70e-marijketocht-barendrecht-barendrecht/": {
+  "date": "2027-05-29",
+  "lastmod": "2026-12-11T23:04:45.52Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "sporthal Waterpoort, Middeldijkerplein 9, 2993DL BARENDRECHT",
+   "cancelled": false,
+   "city": "BARENDRECHT",
+   "date": "2027-05-29",
+   "description": "Jubileum Marijketocht\nHoudt u van wandelen? Dan is de Marijketocht een mooie gelegenheid om de omgeving van Barendrecht te ontdekken. De leden van CWSV Marijke hebben aantrekkelijke wandelroutes uitgezet door en langs de mooiste groengebieden van het eiland IJsselmonde.\nOnderweg kunt u gebruikmaken van diverse horecagelegenheden. Daarnaast zijn er op de routes eigen verzorgingsposten aanwezig waar u even kunt uitrusten en iets kunt eten of drinken.\nDe Marijketocht is ook een uitstekende training voor wandelaars die zich voorbereiden op de Vierdaagse of een andere langeafstandswandeltocht. Dankzij de verschillende afstanden is er voor zowel beginnende als ervaren wandelaars een passende route.\nWij hopen u te mogen verwelkomen bij de Marijketocht en wensen u alvast veel wandelplezier.\n\nLET OP: Informatietekst gaat hieronder verder.",
+   "distances": [
+    8,
+    15,
+    20,
+    30,
+    40,
+    50
+   ],
+   "email": "bestuur@wandelsportmarijke.nl",
+   "id": "359b8157894d",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "70e Marijketocht Barendrecht",
+   "organizer": "Christelijke Wandelsportvereniging \"Marijke\"",
+   "phone1": "06-25520712",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/70e-marijketocht-barendrecht-barendrecht/",
+   "start_time": "07:00-12:00",
+   "warning": "",
+   "website": "http://www.wandelsportmarijke.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/71e-cantharel-internationale-vierdaagse-apeldoorn-apeldoorn/": {
   "date": "2027-07-13",
   "lastmod": "2026-11-19T12:50:42.01Z",
@@ -8197,37 +8232,6 @@
    "website": "http://www.lentewandeltocht.nl/"
   }
  },
- "https://www.wandel.nl/evenementen/lichtjesloop-schagen/": {
-  "date": "2026-12-11",
-  "lastmod": "2026-12-01T15:52:02.457Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "TAS'82, Trambaan-Oost 1, 1742RZ Schagen",
-   "cancelled": false,
-   "city": "Schagen",
-   "date": "2026-12-11",
-   "description": "Op vrijdag 11 december wordt de Lichtjesloop Schagen georganiseerd.\n\nEr worden twee routes aangeboden, eentje van 3,5 kilometer en eentje van 8,5 kilometer.\n\nVoor beide afstanden zijn er 3 starttijden:\n- 18:45\n- 18:55\n- 19:05\n\nVoor de route van 3,5 kilometer geldt een deelnameprijs van € 3,50, voor de route van 10 kilometer geldt een deelnameprijs van € 10,00.\n\nDaarnaast hebben we een goed doel, het Hospice.",
-   "distances": [
-    3.5,
-    8.5
-   ],
-   "email": "eventsnk@teamsportservice.nl",
-   "id": "ec9a617007a2",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Lichtjesloop Schagen",
-   "organizer": "Team Sportservice noordkop",
-   "phone1": "",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/lichtjesloop-schagen/",
-   "start_time": "18:45-19:10",
-   "warning": "",
-   "website": "https://www.teamsportservice.nl/noordkop/lichtjesloop-schagen/"
-  }
- },
  "https://www.wandel.nl/evenementen/lindaloop-sas-van-gent/": {
   "date": "2027-04-18",
   "lastmod": "2026-09-25T13:38:10.48Z",
@@ -9193,36 +9197,6 @@
    "start_time": "09:00-12:00",
    "warning": "",
    "website": "http://www.greenshoes.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/midwinterwandeling-schutrups-exloo/": {
-  "date": "2026-12-11",
-  "lastmod": "2026-10-30T12:09:59.047Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Schutrups Exloo, Zuiderhoofdstraat 13, 7875BW Exloo",
-   "cancelled": false,
-   "city": "Exloo",
-   "date": "2026-12-11",
-   "description": "Trek je wandelschoenen aan, pak je lekker warm in en laat de dagelijkse drukte even achter je. Tijdens deze wandeling geniet je van de frisse buitenlucht, winterse gezelligheid en tijd voor elkaar. Neem je vrienden, familie of vaste wandelmaatje mee en maak er samen een fijn avondje uit van. Onderweg is er alle ruimte om bij te praten en de sfeer van december te beleven.\nWandel je met ons mee?\nBekijk meer informatie en bestel je tickets via www.schutrups.nl.",
-   "distances": [
-    5
-   ],
-   "email": "info@schutrups.nl",
-   "id": "91c7d32cf89a",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Midwinterwandeling Schutrups",
-   "organizer": "Stichting Schutrups Exloo",
-   "phone1": "0591549093",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/midwinterwandeling-schutrups-exloo/",
-   "start_time": "17:00-19:00",
-   "warning": "",
-   "website": "http://www.schutrups.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/mini-kennedymars-haaksbergen/": {
@@ -12864,6 +12838,40 @@
    "start_time": "09:00-13:00",
    "warning": "",
    "website": "http://www.hengelo-wandel.nl/"
+  }
+ },
+ "https://www.wandel.nl/evenementen/st-maartentocht/": {
+  "date": "2027-11-06",
+  "lastmod": "2026-12-12T16:05:01.937Z",
+  "multi_day": true,
+  "tocht": {
+   "address": "Voetbal vereniging Sporting Adrichem, Adrichemlaan 1, 1947KX Beverwijk",
+   "cancelled": false,
+   "city": "Beverwijk",
+   "date": "2027-11-06",
+   "description": "De routes gaan van de start bij Sporting Adrichem naar de Broekpolder. De 5 km gaat vanuit de Broekpolder via Oosterwijk, het Willem Alexanderplantsoen en Overbos terug naar de startlocatie. De andere afstanden zullen via Zuidbroek en Hartenheem naar het centrum van Heemskerk gaan. Alle afstanden, buiten de 5 km, zullen een aantal banken uit de Bankjesroute van Heemskerk passeren. De 15 km zal een stukje Steenstra park doen terwijl dan de 20 en 25 km het buitengebied richting Castricum ingaan. De 25 km zal het verste punt van de wandeling in Castricum vinden.",
+   "distances": [
+    5,
+    10,
+    15,
+    20,
+    25
+   ],
+   "email": "joopbremer52@gmail.com",
+   "id": "368202cd6d55",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "56e St. Maartentocht",
+   "organizer": "Wandelsport Vereniging De Zwervers",
+   "phone1": "0251-226892",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/st-maartentocht/",
+   "start_time": "09:00-13:00",
+   "warning": "",
+   "website": "http://www.wsvdezwervers.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/stadswandeldag-leiden-leiden/": {

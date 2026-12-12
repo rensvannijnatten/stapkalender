@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T19:13:29+01:00",
- "from": "2026-12-11",
- "until": "2027-02-09",
+ "generated": "2026-12-12T17:55:43+01:00",
+ "from": "2026-12-12",
+ "until": "2027-02-10",
  "sources": {
   "wsvl": {
    "ok": true,
-   "count": 166
+   "count": 165
   },
   "kwbn": {
    "ok": true,
-   "count": 95
+   "count": 93
   },
   "adeps": {
    "ok": true,
@@ -17,116 +17,6 @@
   }
  },
  "tochten": [
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8570/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2026-12-11",
-   "name": "Pannenkoekentocht",
-   "organizer": "De Kasseistappers Eernegem",
-   "address": "Sportzaal De Klokkenput, Bruggestraat 104, 8480 Eernegem",
-   "city": "Eernegem",
-   "lat": 51.131425,
-   "lon": 3.0356258,
-   "distances": [
-    5,
-    8,
-    11,
-    13,
-    16,
-    19,
-    24
-   ],
-   "start_time": "07:00-15:00",
-   "description": "Wandelen in en rond Eernegem en genieten van de natuur in rust. Iedere deelnemer ontvangt 2 gratis pannenkoeken.",
-   "website": "https://de-kasseistappers-eernegem.com",
-   "email": "dirk.ilegems@skynet.be",
-   "phone1": "+32(0)478 36 04 44",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-19T11:23:07+01:00",
-   "id": "9e7bb159ae3c"
-  },
-  {
-   "source_url": "https://www.wandel.nl/evenementen/midwinterwandeling-schutrups-exloo/",
-   "promoter": "KWbN",
-   "land": "NL",
-   "date": "2026-12-11",
-   "name": "Midwinterwandeling Schutrups",
-   "organizer": "Stichting Schutrups Exloo",
-   "address": "Schutrups Exloo, Zuiderhoofdstraat 13, 7875BW Exloo",
-   "city": "Exloo",
-   "lat": 52.881378,
-   "lon": 6.864755,
-   "distances": [
-    5
-   ],
-   "start_time": "17:00-19:00",
-   "description": "Trek je wandelschoenen aan, pak je lekker warm in en laat de dagelijkse drukte even achter je. Tijdens deze wandeling geniet je van de frisse buitenlucht, winterse gezelligheid en tijd voor elkaar. Neem je vrienden, familie of vaste wandelmaatje mee en maak er samen een fijn avondje uit van. Onderweg is er alle ruimte om bij te praten en de sfeer van december te beleven.\nWandel je met ons mee?\nBekijk meer informatie en bestel je tickets via www.schutrups.nl.",
-   "website": "http://www.schutrups.nl/",
-   "email": "info@schutrups.nl",
-   "phone1": "0591549093",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "91c7d32cf89a"
-  },
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8569/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2026-12-11",
-   "name": "Bello Gallico (GEEN CLUBKAMPIOENSCHAP)",
-   "organizer": "Legends Trails",
-   "address": "Ontmoetingscentrum Roosenberg, Maurits Noëstraat 15, 3050 Oud-Heverlee",
-   "city": "Oud-Heverlee",
-   "lat": 50.8232478,
-   "lon": 4.658074400000032,
-   "distances": [
-    80,
-    100,
-    160,
-    200
-   ],
-   "start_time": "20:00",
-   "description": "Start 160-200 km op vrijdag 11/12/2026 om 20.00u, 80-100 km op zaterdag 12/12/2026 om 18.00u. Bossen, velden, natuurgebied, veel onverhard. Lus door de Brabantse Wouden (80-100 km). 160-200 km keren in omgekeerde richting terug. Aankomst 13/12/2026.",
-   "website": "http://www.bellogallico.be",
-   "email": "tim@legendstrails.com",
-   "phone1": "+32(0)494 89 49 64",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "2ecf9aa2a425"
-  },
-  {
-   "source_url": "https://www.wandel.nl/evenementen/lichtjesloop-schagen/",
-   "promoter": "KWbN",
-   "land": "NL",
-   "date": "2026-12-11",
-   "name": "Lichtjesloop Schagen",
-   "organizer": "Team Sportservice noordkop",
-   "address": "TAS'82, Trambaan-Oost 1, 1742RZ Schagen",
-   "city": "Schagen",
-   "lat": 52.78018,
-   "lon": 4.80429,
-   "distances": [
-    3.5,
-    8.5
-   ],
-   "start_time": "18:45-19:10",
-   "description": "Op vrijdag 11 december wordt de Lichtjesloop Schagen georganiseerd.\n\nEr worden twee routes aangeboden, eentje van 3,5 kilometer en eentje van 8,5 kilometer.\n\nVoor beide afstanden zijn er 3 starttijden:\n- 18:45\n- 18:55\n- 19:05\n\nVoor de route van 3,5 kilometer geldt een deelnameprijs van € 3,50, voor de route van 10 kilometer geldt een deelnameprijs van € 10,00.\n\nDaarnaast hebben we een goed doel, het Hospice.",
-   "website": "https://www.teamsportservice.nl/noordkop/lichtjesloop-schagen/",
-   "email": "eventsnk@teamsportservice.nl",
-   "phone1": "",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-12-01T20:20:18+01:00",
-   "id": "ec9a617007a2"
-  },
   {
    "source_url": "https://www.wandel.nl/evenementen/oliebollenwandeltocht-dec/",
    "promoter": "KWbN",
@@ -10050,6 +9940,34 @@
    "cancelled": false,
    "last_change": "2026-12-11T19:13:29+01:00",
    "id": "8c8ba256c3aa"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8894/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-02-10",
+   "name": "16e Krokustocht",
+   "organizer": "Levenslijnteam Damme vzw",
+   "address": "Sportcomplex 't Veld Sijsele, Eikelberg 3, 8340 Sijsele",
+   "city": "Sijsele",
+   "lat": 51.2144384,
+   "lon": 3.3101854,
+   "distances": [
+    6,
+    12,
+    18,
+    24
+   ],
+   "start_time": "07:30-15:00",
+   "description": "Een bewegwijzerde rustige landelijke wandeltocht. Vanuit nieuwe startplaats wandelen tussen Sijsele en Donk-Maldegem. Rustmomenten op alle afstanden.",
+   "website": "http://www.levenslijndamme.be",
+   "email": "roger.snauwaert@skynet.be",
+   "phone1": "+32(0)478 28 17 87",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-12T17:55:43+01:00",
+   "id": "8d8a157cb0ba"
   }
  ]
 }
