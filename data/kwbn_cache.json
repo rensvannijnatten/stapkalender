@@ -10073,39 +10073,6 @@
    "website": "https://www.olat.nl/olat-wandeldagen"
   }
  },
- "https://www.wandel.nl/evenementen/oliebollentocht-crooswijk-1/": {
-  "date": "2026-12-12",
-  "lastmod": "2025-12-26T23:15:05.653Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Speeltuin Crooswijk, Schuttersweg 74, 3034RN Rotterdam",
-   "cancelled": false,
-   "city": "Rotterdam",
-   "date": "2026-12-12",
-   "description": "LET OP: De startlocatie van de Oliebollentocht is niet gelegen aan de Zeilmakersstraat 59 in Rotterdam maar aan de Schuttersweg 74 in Rotterdam.\n\nDit jaar alweer de 58e editie van deze wintertocht, met als startlocatie Crooswijk. Wandelsportvereniging Crooswijk heeft deze tocht ruim 40 jaar georganiseerd. Tegenwoordig wordt deze tocht door BoTu Wandelen Rotterdam georganiseerd",
-   "distances": [
-    5,
-    10,
-    15,
-    25
-   ],
-   "email": "voorzitter@botuwandelen.nl",
-   "id": "d37376fdc250",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "58e Oliebollentocht",
-   "organizer": "Stichting BoTu wandelen Rotterdam",
-   "phone1": "06-24463617",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/oliebollentocht-crooswijk-1/",
-   "start_time": "09:30-13:00",
-   "warning": "",
-   "website": "https://botuwandelen.nl/"
-  }
- },
  "https://www.wandel.nl/evenementen/oliebollentocht-dordrecht-dordrecht/": {
   "date": "2027-01-09",
   "lastmod": "2026-04-24T14:16:53.897Z",
@@ -12842,7 +12809,7 @@
  },
  "https://www.wandel.nl/evenementen/st-maartentocht/": {
   "date": "2027-11-06",
-  "lastmod": "2026-12-12T16:05:01.937Z",
+  "lastmod": "2026-12-12T17:05:00.94Z",
   "multi_day": true,
   "tocht": {
    "address": "Voetbal vereniging Sporting Adrichem, Adrichemlaan 1, 1947KX Beverwijk",
@@ -16524,38 +16491,6 @@
    "start_time": "08:00-13:00",
    "warning": "",
    "website": "https://watersnoodmuseum.nl/krekentochten/"
-  }
- },
- "https://www.wandel.nl/evenementen/ws78-de-brummense-trage-wandeling-brummen/": {
-  "date": "2026-12-12",
-  "lastmod": "2026-08-25T09:23:22.613Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Dorpslokaal Concordia, Engelenburgerlaan 1, 6971BT Brummen",
-   "cancelled": false,
-   "city": "Brummen",
-   "date": "2026-12-12",
-   "description": "Ben je op zoek naar een sfeervolle winterwandeling waarin de ruige Veluwe en het idyllische IJsseldal elkaar ontmoeten? Wandel dan op zaterdag 12 december 2026 mee met ‘De Brummense trage wandeling’! Of je nu kiest voor de 20, 30 of 40 kilometer, je ontdekt gegarandeerd de mooiste, onverharde paden van dit charmante Gelderse dorp. Een perfecte winterse uitdaging vol rust, natuur en historie!\n\nVoor meer informatie over deze tocht, bezoek onze website: ws78.nl/Komende_tochten/2026/Brummen.html\n\nWil jij deze tocht langs landgoed en kanalen zelf ervaren? Schrijf je dan nu in!",
-   "distances": [
-    20,
-    30,
-    40
-   ],
-   "email": "ws78.info@gmail.com",
-   "id": "f7063fa79887",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "WS78 De Brummense trage wandeling (Brummen)",
-   "organizer": "Wandelsport '78",
-   "phone1": "06 - 160 768 28",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/ws78-de-brummense-trage-wandeling-brummen/",
-   "start_time": "08:00-10:00",
-   "warning": "",
-   "website": "http://www.ws78.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/ws78-de-drie-bergen-wandeling-lochem/": {
