@@ -1038,6 +1038,39 @@
    "website": "http://www.wandeltocht-stramproy.nl/"
   }
  },
+ "https://www.wandel.nl/evenementen/36e-drentse-wandel-4daagse-exloo/": {
+  "date": "2027-05-06",
+  "lastmod": "2026-12-14T15:05:43.567Z",
+  "multi_day": true,
+  "tocht": {
+   "address": "Bebingheplein/Hallenhoes, Zuiderhoofdstraat 8, 7875BX Exloo",
+   "cancelled": false,
+   "city": "Exloo",
+   "date": "2027-05-06",
+   "description": "Bij de Drentse Wandel 4-daagse bepaal jij het doel: één, twee, drie of alle vier de dagen wandelen. Ook kies je zelf je afstand; 10, 20,30 of 40 km. Je mag per dag wisselen van afstand. Ga je solo op avontuur, neem je vrienden mee of maak je er een gezinsuitje van? En voor wie de Vierdaagse van Nijmegen of Apeldoorn op de planning heeft: die langere afstanden zijn een prima oefening. “Of ie nou 10 of 40 kilometer loopt, as ’t maor gezellig is!”\n\nHet is vanaf heden mogelijk om je online in te schrijven, net als de betaling, via de inschrijf button op onze website.",
+   "distances": [
+    10,
+    20,
+    30,
+    40
+   ],
+   "email": "info@dw4d.nl",
+   "id": "e844b4971044",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "36e Drentse Wandel 4-daagse",
+   "organizer": "Stichting Drentse Wandelvierdaagse",
+   "phone1": "0621861416",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/36e-drentse-wandel-4daagse-exloo/",
+   "start_time": "07:00-11:00",
+   "warning": "",
+   "website": "http://www.dw4d.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/37e-heuvelland4daagse-berg-en-terblijt/": {
   "date": "2027-08-05",
   "lastmod": "2026-08-10T00:32:57.54Z",
@@ -2409,40 +2442,6 @@
    "start_time": "07:00-13:00",
    "warning": "",
    "website": "http://www.olat.nl/dagwandeltochten.nl"
-  }
- },
- "https://www.wandel.nl/evenementen/60e-olat-winterserie-vanuit-heeze-heeze/": {
-  "date": "2026-12-13",
-  "lastmod": "2026-11-26T11:08:43.047Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Manege Meulendijks, Strabrechtseheideweg 6, 5591TZ Heeze",
-   "cancelled": false,
-   "city": "Heeze",
-   "date": "2026-12-13",
-   "description": "Muts op, veters strikken en de Strabrechtse Heide op! Op zondag 13 december 2026 wandel je tijdens de 60e OLAT Winterserie vanuit Heeze langs stille vennen en over brede zandpaden. Misschien ligt er rijp op het gras, misschien hangt er nog wat mist boven de heide. Welke afstand je ook kiest, van 10 tot 40 kilometer, onderweg wacht een warme beker soep.",
-   "distances": [
-    10,
-    15,
-    20,
-    30,
-    40
-   ],
-   "email": "dagtochten@olat.nl",
-   "id": "b188246d028b",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "60e OLAT Winterserie vanuit Heeze",
-   "organizer": "Wandelsportvereniging OLAT",
-   "phone1": "",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/60e-olat-winterserie-vanuit-heeze-heeze/",
-   "start_time": "08:00-13:00",
-   "warning": "",
-   "website": "https://www.olat.nl/winterserie"
   }
  },
  "https://www.wandel.nl/evenementen/60e-olat-winterserie-vanuit-riethoven-60-km-riethoven/": {
@@ -3935,36 +3934,6 @@
    "website": "https://zwolle-wandel.nl/"
   }
  },
- "https://www.wandel.nl/evenementen/bosrijk-arnhem-arnhem/": {
-  "date": "2026-12-13",
-  "lastmod": "2026-12-07T19:52:46.397Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "station Arnhem achterzijde, Amsterdamsweg 13, 6814CM Arnhem",
-   "cancelled": false,
-   "city": "Arnhem",
-   "date": "2026-12-13",
-   "description": "We verzamelen vanaf 10:00 uur bij Station Arnhem Centraal (achterzijde/Sonsbeekzijde) Amsterdamseweg 13 6814DP Arnhem.\n\nWe vertrekken om 10:30 uur richting het Sonsbeekpark.\nDaarna bezoeken we het prachtige park Zypendeal om vervolgens via de Gulden Bodem naar landgoed Warnsborn gaan.\n\nNa de pauze (langs de route) gaan we over dit Landgoed het glooiende Landgoed Mariëndaal bezoeken en lopen we door de \"Groene Bedstee\". De langste en mooiste Beukenhaag van Nederland.\nVia \"Het voormalige Dorp\" van Mies Bouwman gaan we door de burgemeestersbuurt weer richting het station.\nLengte: 18 Kilometer.\n\nVerzamelen vanaf 10:00 uur. Arnhem-Centraal Sonsbeekzijde. (achterkant van het station.)\nVertrek: 10:30 uur.\ncat. II.\nDe wegen zijn deels verhard/onverhard. Wandeltempo 4,5 km p/u\nPauze is onderweg ZONDER horeca.\nEigenbijdrage €5,50\nLeden KWbN €4,50\nMax. deelnemers 30\nHonden zijn niet toegestaan.",
-   "distances": [
-    18
-   ],
-   "email": "info@wandelmetopstap.nl",
-   "id": "b113f1d3869e",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Bosrijk Arnhem",
-   "organizer": "Stichting Wandel met Op Stap",
-   "phone1": "0616539160",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/bosrijk-arnhem-arnhem/",
-   "start_time": "10:00-10:30",
-   "warning": "",
-   "website": "http://www.wandelmetopstap.nl/"
-  }
- },
  "https://www.wandel.nl/evenementen/bossenwandeltocht/": {
   "date": "2027-06-27",
   "lastmod": "2026-10-22T10:12:47.36Z",
@@ -4672,38 +4641,6 @@
    "start_time": "07:00-11:00",
    "warning": "",
    "website": "http://www.wsc-de-solberg.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/drentse-wandel-4daagse/": {
-  "date": "2027-05-06",
-  "lastmod": "2026-12-10T20:54:05.047Z",
-  "multi_day": true,
-  "tocht": {
-   "address": "Bebingheplein/Hallenhoes, Zuiderhoofdstraat 8, 7875BX Exloo",
-   "cancelled": false,
-   "city": "Exloo",
-   "date": "2027-05-06",
-   "description": "Bij de Drentse Wandel 4-daagse bepaal jij het doel: één, twee, drie of alle vier de dagen wandelen. Ook kies je zelf je afstand; 10, 20,30 of 40 km. Je mag per dag wisselen van afstand. Ga je solo op avontuur, neem je vrienden mee of maak je er een gezinsuitje van? En voor wie de Vierdaagse van Nijmegen of Apeldoorn op de planning heeft: die langere afstanden zijn een prima oefening. “Of ie nou 10 of 40 kilometer loopt, as ’t maor gezellig is!”\n\nHet is vanaf heden mogelijk om je online in te schrijven, net als de betaling, via de inschrijf button op onze website.",
-   "distances": [
-    20,
-    30,
-    40
-   ],
-   "email": "info@dw4d.nl",
-   "id": "69848104beff",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "36e Drentse Wandel 4-daagse",
-   "organizer": "Stichting Drentse Wandelvierdaagse",
-   "phone1": "0621861416",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/drentse-wandel-4daagse/",
-   "start_time": "07:00-10:00",
-   "warning": "",
-   "website": "http://www.dw4d.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/drieprovincienwandeltocht/": {
@@ -8749,14 +8686,14 @@
  },
  "https://www.wandel.nl/evenementen/menzis-montferland-winterhike-sheerenberg/": {
   "date": "2027-01-16",
-  "lastmod": "2026-12-04T11:51:47.867Z",
+  "lastmod": "2026-12-14T13:28:35.79Z",
   "multi_day": false,
   "tocht": {
    "address": "kasteel Huis Bergh, Hof van Bergh 8, 7041AC ’s-Heerenberg",
    "cancelled": false,
    "city": "’s-Heerenberg",
    "date": "2027-01-16",
-   "description": "De Menzis Montferland Winterhike vindt in 2027 voor de tweede keer plaats in de Achterhoek. Deze hike wordt georganiseerd in samenwerking met Natuurmonumenten en Stichting Huis Bergh. Het is een sportief weekend in de Achterhoek, want deze hike wordt een dag later opgevolgd door de halve marathon.\n\nTijdens deze hike ervaar je het beste van de regio: uitgestrekte bossen, glooiende heuvels en stille paden die zich kronkelen door het winterse Bergherbos. De routes lopen grotendeels over onverharde paden en doorkruisen natuurgebieden die normaal slechts beperkt toegankelijk zijn, een unieke kans om dit bijzondere stukje Nederland in volle rust te ontdekken.\n\nLET OP: Informatietekst gaat hieronder verder.",
+   "description": "Wanneer de ochtendmist nog tussen de bomen hangt en de eerste zonnestralen het Bergherbos in een zacht gouden gloed zetten, komt Montferland tot leven. Op zaterdag 16 januari 2027 vindt hier de tweede editie van de Menzis Montferland Winterhike plaats. Een relatief nieuwe winterklassieker voor natuurliefhebbers én sportieve wandelaars. Een dag vol frisse lucht, glooiende paden en adembenemende vergezichten, precies zoals wandelen in de winter bedoeld is.\n\nEen nieuwe wintertraditie: de Menzis Montferland Winterhike\nDe Menzis Montferland Winterhike vindt in 2027 voor de tweede keer plaats in de Achterhoek. Deze hike wordt georganiseerd in samenwerking met Natuurmonumenten en Stichting Huis Bergh. Het is een sportief weekend in de Achterhoek, want deze hike wordt een dag later opgevolgd door de halve marathon.\nMeer informatie over deze wandeltocht staat onderaan deze pagina.",
    "distances": [
     5,
     10,
@@ -8777,7 +8714,7 @@
    "source_url": "https://www.wandel.nl/evenementen/menzis-montferland-winterhike-sheerenberg/",
    "start_time": "09:30-11:40",
    "warning": "",
-   "website": "https://montferlandhalvemarathon.nl/montferland-winterhike"
+   "website": "https://atleta.cc/e/qPULhPyHfZ8g/tickets"
   }
  },
  "https://www.wandel.nl/evenementen/metro-wandeltocht-rhoon/": {
@@ -10136,38 +10073,6 @@
    "start_time": "09:00-11:00",
    "warning": "",
    "website": "http://www.dewandeltocht.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/oliebollentocht-rotterdam/": {
-  "date": "2026-12-13",
-  "lastmod": "2025-12-26T23:15:05.7Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Speeltuin Crooswijk, Schuttersweg 74, 3034RN Rotterdam",
-   "cancelled": false,
-   "city": "Rotterdam",
-   "date": "2026-12-13",
-   "description": "LET OP: De startlocatie van de Oliebollentocht is niet gelegen aan de Zeilmakersstraat 59 in Rotterdam maar aan de Schuttersweg 74 in Rotterdam.\n\nDit jaar alweer de 58e editie van deze wintertocht, met als startlocatie Crooswijk. Wandelsportvereniging Crooswijk heeft deze tocht ruim 40 jaar georganiseerd.Tegenwoordig wordt deze tocht door BoTu Wandelen Rotterdam georganiseerd",
-   "distances": [
-    10,
-    15,
-    25
-   ],
-   "email": "voorzitter@botuwandelen.nl",
-   "id": "3f5da3f6d2f1",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "58e Oliebollentocht",
-   "organizer": "Stichting BoTu wandelen Rotterdam",
-   "phone1": "06-24463617",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/oliebollentocht-rotterdam/",
-   "start_time": "09:30-13:00",
-   "warning": "",
-   "website": "https://botuwandelen.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/oliebollentocht/": {
@@ -15449,39 +15354,6 @@
    "website": "http://wsvdosbarchem.nl/"
   }
  },
- "https://www.wandel.nl/evenementen/winter5maandse-december-barchem/": {
-  "date": "2026-12-13",
-  "lastmod": "2026-06-19T15:49:12.137Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Recreatiecentrum De Heksenlaak, Zwiepseweg 32, 7344NA Barchem",
-   "cancelled": false,
-   "city": "Barchem",
-   "date": "2026-12-13",
-   "description": "Onze decembertocht staat in het teken van de midwinter. Met midwinterhoornblazers zodat u kan geniet en van de sonore tonen die op grote afstand nog duidelijk te horen zijn.\nHet is een oud gebruik wat in Oost Nederland gebruikt werd om de donker dagen te verjagen en het nieuwejaar aan te kondigen.\nIVV stempel aanwezig.\n\nWe hopen dat u er een blijvende herinnering aan over houd en dat we dit jaar ook weer eens sneeuw hebben.",
-   "distances": [
-    6,
-    10,
-    15,
-    25
-   ],
-   "email": "wandelver@wsvdosbarchem.nl",
-   "id": "20bf1b06f02e",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Winter5maandse",
-   "organizer": "Wandelsportvereniging DOS Barchem",
-   "phone1": "06-45339655",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/winter5maandse-december-barchem/",
-   "start_time": "09:00-12:00",
-   "warning": "",
-   "website": "http://wsvdosbarchem.nl/"
-  }
- },
  "https://www.wandel.nl/evenementen/winterse-wandeling-enschede/": {
   "date": "2027-11-21",
   "lastmod": "2026-09-16T14:39:53.61Z",
@@ -16428,36 +16300,6 @@
    "start_time": "08:00-14:00",
    "warning": "",
    "website": "http://www.av-lgd.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/winterwonderwandeling-leiden/": {
-  "date": "2026-12-13",
-  "lastmod": "2025-12-30T15:16:50.22Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "nabij het Waaghoofd, ter hoogte van de Waag, Aalmarkt 21, 2311EC Leiden",
-   "cancelled": false,
-   "city": "Leiden",
-   "date": "2026-12-13",
-   "description": "Decemberbetovering tijdens de Winter Wonder Wandeling Leiden! Een wandeling door de historische binnenstad vol lichtjes, muziek en gezelligheid. Onderweg kom je langs verschillende locaties waar je verrassingen wachten – van vrolijke winterklanken tot dans tot een glaasje warme chocolademelk of glühwein. De route voert je dwars door het centrum van Leiden, waar tijdens de Winter Wonder Weken de stad schittert van lichtjes, sfeervolle etalages en gezellige Winter Wonder activiteiten.\n\nStruin langs de leuke winkels, geniet van de versierde straatjes en proef de warme sfeer van de feestmaand. Natuurlijk kun je onderweg ook zelf iets lekkers halen bij de vele uitnodigende cafés en restaurants die Leiden rijk is.",
-   "distances": [
-    5
-   ],
-   "email": "info@groepswijzer.nl",
-   "id": "98ae124497ff",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Winterwonderwandeling",
-   "organizer": "Prokwadraat",
-   "phone1": "071-5233485",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/winterwonderwandeling-leiden/",
-   "start_time": "13:00-14:00",
-   "warning": "",
-   "website": "http://www.winterwonderwandeling.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/wnm-krekentochten-20-ouwerkerk/": {
