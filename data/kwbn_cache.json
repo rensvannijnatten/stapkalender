@@ -9333,6 +9333,40 @@
    "website": "https://www.sdsdenhaag.nl/"
   }
  },
+ "https://www.wandel.nl/evenementen/mooi-noordholland-alkmaar/": {
+  "date": "2027-02-13",
+  "lastmod": "2026-12-16T14:50:00.73Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Sportcity, Kees Boekestraat 2, 1817EZ Alkmaar",
+   "cancelled": false,
+   "city": "Alkmaar",
+   "date": "2027-02-13",
+   "description": "",
+   "distances": [
+    5,
+    10,
+    15,
+    20,
+    25
+   ],
+   "email": "wsvnoordholland@gmail.com",
+   "id": "699f806ef4f2",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Mooi Noord-Holland",
+   "organizer": "WsV Noord-Holland",
+   "phone1": "06-44281570",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/mooi-noordholland-alkmaar/",
+   "start_time": "08:30-12:00",
+   "warning": "",
+   "website": "http://www.wsvnoordholland.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/mystery-walk-eindejaar-gronsveld/": {
   "date": "2026-12-30",
   "lastmod": "2026-09-23T19:38:28.207Z",

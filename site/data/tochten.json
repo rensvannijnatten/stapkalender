@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T14:29:27+01:00",
- "from": "2026-12-16",
- "until": "2027-02-14",
+ "generated": "2026-12-17T09:28:45+01:00",
+ "from": "2026-12-17",
+ "until": "2027-02-15",
  "sources": {
   "wsvl": {
    "ok": true,
-   "count": 169
+   "count": 168
   },
   "kwbn": {
    "ok": true,
@@ -17,63 +17,6 @@
   }
  },
  "tochten": [
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8592/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2026-12-16",
-   "name": "Jenevertocht",
-   "organizer": "WSV Egmont Zottegem vzw",
-   "address": "OC Leeuwergem, Gentse Steenweg 307, 9620 Leeuwergem",
-   "city": "Leeuwergem",
-   "lat": 50.8879949,
-   "lon": 3.8305938,
-   "distances": [
-    7,
-    10,
-    14,
-    18,
-    21
-   ],
-   "start_time": "07:00-15:00",
-   "description": "Langs dreven en kasteel Leeuwergem, rond Oombergen. Bezoek aan distillateur Mertens met gratis jenever, aankoop mogelijk (flessen worden naar startzaal gebracht). Inschrijving ook mogelijk in Liberale mutualiteit, Paardenmarkt 8, Sint-Lievens-Houtem.",
-   "website": "http://www.wandelclubegmont.be",
-   "email": "info@wandelclubegmont.be",
-   "phone1": "+32(0)9 324 67 46",
-   "phone2": "+32(0)497 46 37 97",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "e2a3370cdb5a"
-  },
-  {
-   "source_url": "https://www.wandel.nl/evenementen/recreatietocht-vlissingen-dec2/",
-   "promoter": "KWbN",
-   "land": "NL",
-   "date": "2026-12-16",
-   "name": "Recreatietocht 3e woensdag december",
-   "organizer": "W.S.V. Willen Is Kunnen",
-   "address": "VCB Lammerenburg, Zuidbeekseweg 22, 4386ND Vlissingen",
-   "city": "Vlissingen",
-   "lat": 51.465049,
-   "lon": 3.560072,
-   "distances": [
-    5,
-    7.5,
-    8,
-    10
-   ],
-   "start_time": "08:30-09:30",
-   "description": "Recreatietocht van 5, 7,5 of 10 km met duidelijke routebeschrijving.\nInschrijfgeld € 2,50 inclusief koffie/thee.",
-   "website": "http://www.wikvlissingen.nl/",
-   "email": "klankex2@zeelandnet.nl",
-   "phone1": "06-16712373",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "8dfcbed480d3"
-  },
   {
    "source_url": "https://www.wandel.be/wandelkalender/8593/",
    "promoter": "Wandelsport Vlaanderen",
@@ -5234,6 +5177,7 @@
    "lon": 5.4472323,
    "distances": [
     6,
+    8,
     10
    ],
    "start_time": "12:30-15:00",
@@ -5244,7 +5188,7 @@
    "phone2": "",
    "warning": "",
    "cancelled": false,
-   "last_change": "2026-11-18T11:12:28+01:00",
+   "last_change": "2026-12-17T09:28:45+01:00",
    "id": "e98ebeb77bd3"
   },
   {
@@ -9144,6 +9088,35 @@
    "cancelled": false,
    "last_change": "2026-12-14T18:28:40+01:00",
    "id": "253380439d1b"
+  },
+  {
+   "source_url": "https://www.wandel.nl/evenementen/mooi-noordholland-alkmaar/",
+   "promoter": "KWbN",
+   "land": "NL",
+   "date": "2027-02-13",
+   "name": "Mooi Noord-Holland",
+   "organizer": "WsV Noord-Holland",
+   "address": "Sportcity, Kees Boekestraat 2, 1817EZ Alkmaar",
+   "city": "Alkmaar",
+   "lat": 52.646467,
+   "lon": 4.727456,
+   "distances": [
+    5,
+    10,
+    15,
+    20,
+    25
+   ],
+   "start_time": "08:30-12:00",
+   "description": "",
+   "website": "http://www.wsvnoordholland.nl/",
+   "email": "wsvnoordholland@gmail.com",
+   "phone1": "06-44281570",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-17T09:28:45+01:00",
+   "id": "699f806ef4f2"
   },
   {
    "source_url": "https://www.wandel.be/wandelkalender/8868/",
