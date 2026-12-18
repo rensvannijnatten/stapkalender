@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T09:28:45+01:00",
- "from": "2026-12-17",
- "until": "2027-02-15",
+ "generated": "2026-12-18T09:18:37+01:00",
+ "from": "2026-12-18",
+ "until": "2027-02-16",
  "sources": {
   "wsvl": {
    "ok": true,
@@ -17,63 +17,6 @@
   }
  },
  "tochten": [
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8593/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2026-12-17",
-   "name": "Eindejaarstocht",
-   "organizer": "Torenvrienden Oostham",
-   "address": "Kristoffelheem, Schoolstraat 10, 3945 Oostham",
-   "city": "Oostham",
-   "lat": 51.102511,
-   "lon": 5.176384,
-   "distances": [
-    4,
-    6,
-    10,
-    16
-   ],
-   "start_time": "07:00-15:00",
-   "description": "Genieten van de winterse natuur in de bossen en langs de vijvers in natuurgebied Het Eygen. Het 4 km-parcours enkel over verharde wegen.",
-   "website": "http://www.torenvriendenoostham.be",
-   "email": "vangeel.albert58@gmail.com",
-   "phone1": "+32(0)479 49 06 51",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "e75a19516563"
-  },
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8594/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2026-12-17",
-   "name": "Wintertocht",
-   "organizer": "Wandelclub St.Pieters-Leeuw vzw",
-   "address": "OC De Merselborre, Schaliestraat 12, 1600 Vlezenbeek",
-   "city": "Vlezenbeek",
-   "lat": 50.8074274,
-   "lon": 4.2313674,
-   "distances": [
-    5,
-    10,
-    15,
-    20,
-    25
-   ],
-   "start_time": "09:00-14:00",
-   "description": "Winterse wandeling door het land van Bruegel met weidse zichten op Brussel, de Zennevallei en het Pajottenland.",
-   "website": "http://www.wandelclubspl.be",
-   "email": "wandelclubspl@gmail.com",
-   "phone1": "+32(0)495 59 23 15",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "b60d934b8dea"
-  },
   {
    "source_url": "https://www.wandel.be/wandelkalender/10364/",
    "promoter": "Wandelsport Vlaanderen",
@@ -216,10 +159,10 @@
    "date": "2026-12-19",
    "name": "Kerstwandeling",
    "organizer": "De Lummense Dalmatiërs vzw",
-   "address": "Zaal Biekaar, Sint-Jozefsplein 8, 3510 Kuringen",
+   "address": "Zaal Biekaar, Sint-Jozefsplein 8, 3511 Kuringen",
    "city": "Kuringen",
-   "lat": 50.94530229999999,
-   "lon": 5.256280800000001,
+   "lat": 50.9489877,
+   "lon": 5.272779,
    "distances": [
     3,
     5,
@@ -236,7 +179,7 @@
    "phone2": "+32(0)498 05 73 54",
    "warning": "",
    "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
+   "last_change": "2026-12-18T09:18:37+01:00",
    "id": "b5be2cfd0c58"
   },
   {
@@ -3211,30 +3154,31 @@
    "id": "fa1d43370a38"
   },
   {
-   "source_url": "https://www.wandel.nl/evenementen/snertwandeltocht/",
+   "source_url": "https://www.wandel.nl/evenementen/snertwandeltocht-wik-middelburg/",
    "promoter": "KWbN",
    "land": "NL",
    "date": "2027-01-09",
    "name": "Snertwandeltocht",
    "organizer": "W.S.V. Willen Is Kunnen",
-   "address": "Wijkgebouw \"De Vergulde Baars\", Baarsjesstraat 42, 4335HL Middelburg",
+   "address": "Wijkgebouw De Vergulde Baars, Baarsjesstraat 42, 4335HL Middelburg",
    "city": "Middelburg",
    "lat": 51.492283,
    "lon": 3.602702,
    "distances": [
+    5,
     10,
     15
    ],
    "start_time": "13:00-14:00",
-   "description": "Betreft: Snerttocht Middelburg op 9 januari 2027 a.s.\n\nBeste wandelaar,\n\nAllereerst namens Wandel Sport Vereniging Willen is Kunnen (wsv WIK) uit Vlissingen de beste wensen voor het nieuwe jaar, een goede gezondheid en veel wandelplezier.\n\nOok in 2027 willen wij graag bijdragen aan jouw wandelplezier.\n\nOnze eerste tocht in 2027 is op zaterdag 9 januari a.s. namelijk de traditionele Snerttocht. Een tocht van diverse afstanden door het historische Middelburg.\n\nVanwege het historische karakter van Middelburg is markering binnen de stad niet toegestaan maar je krijgt een duidelijke routebeschrijving.\n\nNa afloop kun je genieten van een gratis \"kop snert”!\n\nJe kunt kiezen uit 3 afstanden t.w. 5, 10 en 15 kilometer en de kosten zijn € 4,00. Leden van de KWbN krijgen € 1,- korting.\nKinderen t/m 12 jaar betalen € 1,00 inschrijfgeld.\n\nVoorinschrijving is mogelijk via www.wandel.nl via de groene pijl 'Inschrijven' of met onderstaande link:\nhttps://kwbn.tixxy.nl/nl/snertwandeltocht-2026\n\nOnline inschrijven is mogelijk tot en met 8 januari 20:00 uur. Het is ook mogelijk om op de dag zelf, op de startlocatie, nog in te schrijven voor deze tocht.\n\nWe zien er naar uit om je te mogen begroeten op zaterdag 9 januari a.s. Let op: de starttijd is pas in de middag!\n\nStarttijd: 13.00u – 14.00u\nStartplaats: Wijkgebouw De Vergulde Baars,\nBaarsjesstraat 42, 4335 HL Middelburg\n\nMet vriendelijke groet namens het bestuur van wsv Willen is Kunnen,\n\nTheo Klanke\nCoördinator wsv Willen is Kunnen\n06-16712373\n\nklankex2@zeelandnet.nl\n\nZie voor meer informatie: www.wikvlissingen.nl",
+   "description": "Allereerst namens Wandel Sport Vereniging Willen is Kunnen (wsv WIK) uit Vlissingen de beste wensen voor het nieuwe jaar, een goede gezondheid en veel wandelplezier.\n\nOok in 2027 wil Wsv Willen Is Kunnen (wsv WIK) uit Vlissingen graag bijdragen aan jouw wandelplezier. Onze eerste tocht van dit jaar is op zaterdag 9 januari; de traditionele Snerttocht. Een tocht van diverse afstanden door het historische Middelburg.\n\nVanwege het historische karakter van Middelburg is markering binnen de stad niet toegestaan maar je krijgt een duidelijke routebeschrijving.\n\nNa afloop kun je genieten van een gratis \"kop snert”!\n\nJe kunt kiezen uit 3 afstanden: 5, 10 en 15 kilometer. Kosten: € 4,-. Leden van KWbN krijgen € 1,- korting.\nKinderen t/m 12 jaar betalen € 1,- inschrijfgeld.\n\nVoorinschrijving is mogelijk via de groene pijl 'Inschrijven' hieronder.\n\nOnline inschrijven is mogelijk tot en met 8 januari 20:00 uur. Het is ook mogelijk om op de dag zelf, op de startlocatie, nog in te schrijven voor deze tocht.\n\nWe zien er naar uit om je te mogen begroeten op zaterdag 9 januari a.s. Let op: de starttijd is pas in de middag!\n\nStarttijd: 13.00 uur–14.00 uur\nStartplaats: Wijkgebouw De Vergulde Baars,\nBaarsjesstraat 42, 4335 HL Middelburg\n\nLET OP: Informatietekst gaat hieronder verder.",
    "website": "http://www.wikvlissingen.nl/",
    "email": "klankex2@zeelandnet.nl",
    "phone1": "06-16712373",
    "phone2": "",
    "warning": "",
    "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "ec3ba291abfa"
+   "last_change": "2026-12-18T09:18:37+01:00",
+   "id": "81973e732695"
   },
   {
    "source_url": "https://www.wandel.be/wandelkalender/8746/",
@@ -4317,6 +4261,29 @@
    "cancelled": false,
    "last_change": "2026-11-17T11:45:04+01:00",
    "id": "ea39b4deb5b2"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/10390/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-01-16",
+   "name": "Coalminers Winter Walk",
+   "organizer": "Go Dare Events",
+   "address": "Kantine De Schans, Schansbroekstraat 21, 3600 Genk",
+   "city": "Genk",
+   "lat": 50.9910346,
+   "lon": 5.5389073,
+   "distances": [],
+   "start_time": "08:00-11:00",
+   "description": "Een winterse ontdekkingstocht langs de Genkse mijnterrils en door de omliggende bossen. Elke afstand volgt een eigen lus met een beklimming van de mijnterril.",
+   "website": "https://vandersanden-limburgruns.be/coalminers-walk-winter-2027/",
+   "email": "stijn@godare.events",
+   "phone1": "+32(0)498 11 95 36",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-18T09:18:37+01:00",
+   "id": "fec46ee87db8"
   },
   {
    "source_url": "https://www.wandel.be/wandelkalender/8776/",
@@ -10253,6 +10220,35 @@
    "cancelled": false,
    "last_change": "2026-12-16T14:29:27+01:00",
    "id": "ebf17544e3ec"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8891/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-02-16",
+   "name": "10e Haringleurderswandeltocht",
+   "organizer": "WSV IVAS Itegem vzw",
+   "address": "Parochiezaal Sint-Guibertus, Schoolstraat 28, 2222 Itegem",
+   "city": "Itegem",
+   "lat": 51.1037654,
+   "lon": 4.7257558,
+   "distances": [
+    4,
+    6,
+    9,
+    15,
+    20
+   ],
+   "start_time": "07:00-15:00",
+   "description": "Op deze wandeling verken je via onverharde wegen de omgeving van Itegem. Uiteraard volg je ook gedeeltelijk de meanderende Grote Nete en bezoek je het Provinciaal Domein De Averegten.",
+   "website": "https://ivas.be",
+   "email": "wsv.ivas@gmail.com",
+   "phone1": "+32(0)496 26 21 94",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-18T09:18:37+01:00",
+   "id": "45eaf6a1760d"
   }
  ]
 }

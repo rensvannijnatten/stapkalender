@@ -4482,6 +4482,38 @@
    "website": "http://www.wikvlissingen.nl/"
   }
  },
+ "https://www.wandel.nl/evenementen/devierwindstrekentocht/": {
+  "date": "2027-06-26",
+  "lastmod": "2026-12-18T05:48:28.477Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Oliveo Handbal, Zilverreigerdreef 111, 2643MC Pijnacker",
+   "cancelled": false,
+   "city": "Pijnacker",
+   "date": "2027-06-26",
+   "description": "De naam Vierwindstrekentocht verwijst naar het wandelen in alle windrichtingen rondom Pijnacker. Tijdens deze tocht maak je kennis met de verschillende gezichten van het landschap en geniet je van sportiviteit, gezelligheid en de prachtige natuur in en rondom Pijnacker, Nootdorp en Delft.",
+   "distances": [
+    15,
+    25,
+    40
+   ],
+   "email": "info@wandeleninpijnacker.nl",
+   "id": "3456151f6a75",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Vierwindstrekentocht",
+   "organizer": "Stichting Wandelevenementen Pijnacker",
+   "phone1": "06-26048615",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/devierwindstrekentocht/",
+   "start_time": "08:00-12:30",
+   "warning": "",
+   "website": "https://vierwindstrekentocht.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/dialectentocht/": {
   "date": "2027-03-21",
   "lastmod": "2026-07-02T22:30:33.613Z",
@@ -9581,6 +9613,36 @@
    "website": "http://www.wsv-hartvanbrabant.nl/"
   }
  },
+ "https://www.wandel.nl/evenementen/nachtvanpijnacker/": {
+  "date": "2027-05-01",
+  "lastmod": "2026-12-18T05:48:28.43Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Oliveo Handbal, Zilverreigerdreef 111, 2643MC Pijnacker",
+   "cancelled": false,
+   "city": "Pijnacker",
+   "date": "2027-05-01",
+   "description": "De traditionele Nacht van Pijnacker vindt in 2027 voor de 52e keer plaats. Er is één route van 30 km. Deze nachttocht start op 1 mei, precies om 0.00 uur. Het startbureau opent op 30 april om 23.00 uur.",
+   "distances": [
+    30
+   ],
+   "email": "info@wandeleninpijnacker.nl",
+   "id": "1861b6b16489",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Nacht van Pijnacker",
+   "organizer": "Stichting Wandelevenementen Pijnacker",
+   "phone1": "06-26048615",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/nachtvanpijnacker/",
+   "start_time": "00:00-00:10",
+   "warning": "",
+   "website": "https://nachtvanpijnacker.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/najaarswandeling-noorbeek/": {
   "date": "2027-09-12",
   "lastmod": "2026-09-14T00:35:41.077Z",
@@ -12587,6 +12649,38 @@
    "website": "http://www.wiego.nl/"
   }
  },
+ "https://www.wandel.nl/evenementen/snertwandeltocht-wik-middelburg/": {
+  "date": "2027-01-09",
+  "lastmod": "2026-12-17T14:48:31.537Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Wijkgebouw De Vergulde Baars, Baarsjesstraat 42, 4335HL Middelburg",
+   "cancelled": false,
+   "city": "Middelburg",
+   "date": "2027-01-09",
+   "description": "Allereerst namens Wandel Sport Vereniging Willen is Kunnen (wsv WIK) uit Vlissingen de beste wensen voor het nieuwe jaar, een goede gezondheid en veel wandelplezier.\n\nOok in 2027 wil Wsv Willen Is Kunnen (wsv WIK) uit Vlissingen graag bijdragen aan jouw wandelplezier. Onze eerste tocht van dit jaar is op zaterdag 9 januari; de traditionele Snerttocht. Een tocht van diverse afstanden door het historische Middelburg.\n\nVanwege het historische karakter van Middelburg is markering binnen de stad niet toegestaan maar je krijgt een duidelijke routebeschrijving.\n\nNa afloop kun je genieten van een gratis \"kop snert”!\n\nJe kunt kiezen uit 3 afstanden: 5, 10 en 15 kilometer. Kosten: € 4,-. Leden van KWbN krijgen € 1,- korting.\nKinderen t/m 12 jaar betalen € 1,- inschrijfgeld.\n\nVoorinschrijving is mogelijk via de groene pijl 'Inschrijven' hieronder.\n\nOnline inschrijven is mogelijk tot en met 8 januari 20:00 uur. Het is ook mogelijk om op de dag zelf, op de startlocatie, nog in te schrijven voor deze tocht.\n\nWe zien er naar uit om je te mogen begroeten op zaterdag 9 januari a.s. Let op: de starttijd is pas in de middag!\n\nStarttijd: 13.00 uur–14.00 uur\nStartplaats: Wijkgebouw De Vergulde Baars,\nBaarsjesstraat 42, 4335 HL Middelburg\n\nLET OP: Informatietekst gaat hieronder verder.",
+   "distances": [
+    5,
+    10,
+    15
+   ],
+   "email": "klankex2@zeelandnet.nl",
+   "id": "81973e732695",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Snertwandeltocht",
+   "organizer": "W.S.V. Willen Is Kunnen",
+   "phone1": "06-16712373",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/snertwandeltocht-wik-middelburg/",
+   "start_time": "13:00-14:00",
+   "warning": "",
+   "website": "http://www.wikvlissingen.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/snertwandeltocht-zevenhuizen/": {
   "date": "2027-01-09",
   "lastmod": "2026-10-09T08:40:10.007Z",
@@ -12617,37 +12711,6 @@
    "start_time": "09:00-14:00",
    "warning": "",
    "website": "http://www.snertwandeltocht.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/snertwandeltocht/": {
-  "date": "2027-01-09",
-  "lastmod": "2026-07-01T13:08:48.497Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Wijkgebouw \"De Vergulde Baars\", Baarsjesstraat 42, 4335HL Middelburg",
-   "cancelled": false,
-   "city": "Middelburg",
-   "date": "2027-01-09",
-   "description": "Betreft: Snerttocht Middelburg op 9 januari 2027 a.s.\n\nBeste wandelaar,\n\nAllereerst namens Wandel Sport Vereniging Willen is Kunnen (wsv WIK) uit Vlissingen de beste wensen voor het nieuwe jaar, een goede gezondheid en veel wandelplezier.\n\nOok in 2027 willen wij graag bijdragen aan jouw wandelplezier.\n\nOnze eerste tocht in 2027 is op zaterdag 9 januari a.s. namelijk de traditionele Snerttocht. Een tocht van diverse afstanden door het historische Middelburg.\n\nVanwege het historische karakter van Middelburg is markering binnen de stad niet toegestaan maar je krijgt een duidelijke routebeschrijving.\n\nNa afloop kun je genieten van een gratis \"kop snert”!\n\nJe kunt kiezen uit 3 afstanden t.w. 5, 10 en 15 kilometer en de kosten zijn € 4,00. Leden van de KWbN krijgen € 1,- korting.\nKinderen t/m 12 jaar betalen € 1,00 inschrijfgeld.\n\nVoorinschrijving is mogelijk via www.wandel.nl via de groene pijl 'Inschrijven' of met onderstaande link:\nhttps://kwbn.tixxy.nl/nl/snertwandeltocht-2026\n\nOnline inschrijven is mogelijk tot en met 8 januari 20:00 uur. Het is ook mogelijk om op de dag zelf, op de startlocatie, nog in te schrijven voor deze tocht.\n\nWe zien er naar uit om je te mogen begroeten op zaterdag 9 januari a.s. Let op: de starttijd is pas in de middag!\n\nStarttijd: 13.00u – 14.00u\nStartplaats: Wijkgebouw De Vergulde Baars,\nBaarsjesstraat 42, 4335 HL Middelburg\n\nMet vriendelijke groet namens het bestuur van wsv Willen is Kunnen,\n\nTheo Klanke\nCoördinator wsv Willen is Kunnen\n06-16712373\n\nklankex2@zeelandnet.nl\n\nZie voor meer informatie: www.wikvlissingen.nl",
-   "distances": [
-    10,
-    15
-   ],
-   "email": "klankex2@zeelandnet.nl",
-   "id": "ec3ba291abfa",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Snertwandeltocht",
-   "organizer": "W.S.V. Willen Is Kunnen",
-   "phone1": "06-16712373",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/snertwandeltocht/",
-   "start_time": "13:00-14:00",
-   "warning": "",
-   "website": "http://www.wikvlissingen.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/soesterwandelweekend/": {
@@ -16397,6 +16460,40 @@
    "start_time": "08:00-14:00",
    "warning": "",
    "website": "http://www.veldlopersgulpen.nl/"
+  }
+ },
+ "https://www.wandel.nl/evenementen/winterwandeltocht-roosendaal/": {
+  "date": "2027-02-20",
+  "lastmod": "2026-12-18T05:48:28.383Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "THOR-honk (sportpark Vierhoeven), Nispenseweg 5, 4707RA Roosendaal",
+   "cancelled": false,
+   "city": "Roosendaal",
+   "date": "2027-02-20",
+   "description": "Winterwandeltocht Outdoor-Roosendaal – Zaterdag 20 februari 2027\nWinterstilte beleven. Ontspan op rustige bospaden in de omgeving van Rucphen.\n\nHet is weer tijd voor onze jaarlijkse winterwandeltocht! Op zaterdag 20 februari nodigen wij je van harte uit om samen met ons de prachtige natuur rondom de Rucphense Heide en bossen te ontdekken. De routes voeren je deels over verharde en onverharde paden en volgen het wandelknooppuntennetwerk.\n\nWat kun je verwachten?\n✔️ Afstanden van 6, 10, 20, 25 en 30 kilometer – geschikt voor zowel recreatieve wandelaars als doorgewinterde liefhebbers.\n✔️ Routebeschrijving bij de start en de mogelijkheid om de route via GPX te wandelen (GPX-bestanden zijn na inschrijving op te vragen via josspooren@thor-roosendaal.nl).\n✔️ Rustplaatsen onderweg voor de afstanden van 20, 25 en 30 kilometer.\n✔️ Bij terugkomst in het gezellige THOR-honk wacht er een heerlijke kop erwtensoep op je!\n\nInschrijven\n✅ Online inschrijven: vanaf 1 februari 10:00 uur tot en met 18 februari 23:59 uur via de groene pijl ‘Inschrijven’.\n✅ Daginschrijving: ook mogelijk bij de startlocatie op 20 februari.\n\nGrijp je wandelschoenen en doe mee aan deze sfeervolle tocht door een schitterende omgeving. Alleen, samen met vrienden of met het hele gezin – iedereen is welkom!\n\nWe kijken ernaar uit je te zien op zaterdag 20 februari. Tot dan! 😊\n\nTeam THOR Roosendaal",
+   "distances": [
+    6,
+    10,
+    20,
+    25,
+    30
+   ],
+   "email": "wandelen@thor-roosendaal.nl",
+   "id": "b6dbd58a525d",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Winterwandeltocht",
+   "organizer": "Atletiek- en Recreatiesportvereniging Thor",
+   "phone1": "0165-552100",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/winterwandeltocht-roosendaal/",
+   "start_time": "08:00-11:00",
+   "warning": "",
+   "website": "http://thor-roosendaal.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/winterwandeltochtav-lgd/": {
