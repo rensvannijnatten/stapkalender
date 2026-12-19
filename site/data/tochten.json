@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-18T09:18:37+01:00",
- "from": "2026-12-18",
- "until": "2027-02-16",
+ "generated": "2026-12-19T08:56:36+01:00",
+ "from": "2026-12-19",
+ "until": "2027-02-17",
  "sources": {
   "wsvl": {
    "ok": true,
-   "count": 168
+   "count": 170
   },
   "kwbn": {
    "ok": true,
-   "count": 90
+   "count": 91
   },
   "adeps": {
    "ok": true,
@@ -17,57 +17,6 @@
   }
  },
  "tochten": [
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/10364/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2026-12-18",
-   "name": "De Kerstmars -110km",
-   "organizer": "De Warme Kerstmars vzw",
-   "address": "x, Zebrastraat, 9000 Gent",
-   "city": "Gent",
-   "lat": 51.0402366,
-   "lon": 3.733651,
-   "distances": [
-    30,
-    110
-   ],
-   "start_time": "19:30",
-   "description": "max. 250 deelnemers die 110km wandelen. Elk van deze deelnemers kan 2 buddies registreren die de laatste km's mee wandelen (+-30km). Lijntocht, vervoer terug niet inbegrepen.",
-   "website": "http://www.dewarmekerstmars.com",
-   "email": "Tim.lapiere@dekerstmars.com",
-   "phone1": "+32 473 41 59 72",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "c68bf898af21"
-  },
-  {
-   "source_url": "https://www.wandel.nl/evenementen/kerstlichtjestocht-koog-ad-zaan/",
-   "promoter": "KWbN",
-   "land": "NL",
-   "date": "2026-12-18",
-   "name": "Kerstlichtjestocht",
-   "organizer": "Wandelsportvereniging \"De Laatste Loodjes\"",
-   "address": "Buurtcentrum De Vuister, Molenwerf 158 158, 1541WR Koog aan de Zaan",
-   "city": "Koog aan de Zaan",
-   "lat": 52.457747,
-   "lon": 4.79889,
-   "distances": [
-    8
-   ],
-   "start_time": "19:00-19:01",
-   "description": "",
-   "website": "http://www.wsvdelaatsteloodjes.nl/",
-   "email": "tochtcoordinator@wsvdelaatsteloodjes.nl",
-   "phone1": "06-13555254",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-27T11:53:23+01:00",
-   "id": "a461d7fc7fc6"
-  },
   {
    "source_url": "https://www.wandel.nl/evenementen/465e-wandeltocht-rs80-nr-5-bleiswijk/",
    "promoter": "KWbN",
@@ -1567,13 +1516,13 @@
    "organizer": "WSK Marke vzw",
    "address": "Howest - The Penta, Sint-Martens-Latemlaan 1B, 8500 Kortrijk",
    "city": "Kortrijk",
-   "lat": 50.8244209,
-   "lon": 3.2510813,
+   "lat": 50.8242596,
+   "lon": 3.251202,
    "distances": [
     7,
     13
    ],
-   "start_time": "11:00-19:00",
+   "start_time": "12:00-19:00",
    "description": "Langs de historische gebouwen van het feeëriek kerstverlichte Kortrijk. Reflecterende kledij én zaklamp aanbevolen. Verzorgde rustpost. Leie-Scheldevriendentrofee. 4e tocht van de 4 Kunststeden.",
    "website": "http://www.wsk-marke.be",
    "email": "info@wsk-marke.be",
@@ -1581,7 +1530,7 @@
    "phone2": "",
    "warning": "",
    "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
+   "last_change": "2026-12-19T08:56:36+01:00",
    "id": "cd41de1d0738"
   },
   {
@@ -4148,6 +4097,32 @@
    "cancelled": false,
    "last_change": "2026-11-14T20:22:25+01:00",
    "id": "5712d348e0ff"
+  },
+  {
+   "source_url": "https://www.wandel.nl/evenementen/nieuwjaars-wandeltocht-koog-aan-de-zaan/",
+   "promoter": "KWbN",
+   "land": "NL",
+   "date": "2027-01-12",
+   "name": "Nieuwjaars Wandeltocht",
+   "organizer": "Wandelsportvereniging \"De Laatste Loodjes\"",
+   "address": "Tennisvereniging KZTV, Wezelstraat , 2A, 1541LZ Koog aan de Zaan",
+   "city": "Koog aan de Zaan",
+   "lat": 52.466297,
+   "lon": 4.804637,
+   "distances": [
+    10,
+    15
+   ],
+   "start_time": "09:30-10:00",
+   "description": "",
+   "website": "http://www.wsvdelaatsteloodjes.nl/",
+   "email": "tochtcoordinatoe@wsvdelaatsteloodjes.nl",
+   "phone1": "06-13555254",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-19T08:56:36+01:00",
+   "id": "4a8219b33546"
   },
   {
    "source_url": "https://www.wandel.be/wandelkalender/8750/",
@@ -10249,6 +10224,121 @@
    "cancelled": false,
    "last_change": "2026-12-18T09:18:37+01:00",
    "id": "45eaf6a1760d"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8842/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-02-17",
+   "name": "Westerntocht",
+   "organizer": "Wandel Mee Brueghel vzw",
+   "address": "Pony Express, Aardstraat, 3990 Grote-Brogel",
+   "city": "Grote-Brogel",
+   "lat": 51.1579578,
+   "lon": 5.524451,
+   "distances": [
+    4,
+    7,
+    10,
+    14,
+    17,
+    21
+   ],
+   "start_time": "07:00-14:00",
+   "description": "Wandelen in een bosrijke omgeving en genieten van de natuur. De startplaats is een westerncafé omgeven door een manege.",
+   "website": "http://www.wandelmeebrueghel.be",
+   "email": "zjang.brouwers@gmail.com",
+   "phone1": "+32(0)473 64 30 06",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-19T08:56:36+01:00",
+   "id": "b1dfb61d5788"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8892/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-02-17",
+   "name": "Verwenkoffie midweekwandeling",
+   "organizer": "WSV Egmont Zottegem vzw",
+   "address": "OC Leeuwergem, Gentse Steenweg 307, 9620 Leeuwergem",
+   "city": "Leeuwergem",
+   "lat": 50.8879949,
+   "lon": 3.8305938,
+   "distances": [
+    7,
+    10,
+    14,
+    18,
+    21
+   ],
+   "start_time": "07:00-15:00",
+   "description": "Winterse wandeling vanuit Leeuwergem, via Cotthem naar Sint-Lievens-Houtem. Inschrijving ook mogelijk tot 14.00u in de rustpost: Zaal Liberale Mutualiteit, Paardenmarkt 17 in Sint-Lievens-Houtem. Rustpost sluit om 17.00u.",
+   "website": "http://www.wandelclubegmont.be",
+   "email": "info@wandelclubegmont.be",
+   "phone1": "+32(0)9 324 67 46",
+   "phone2": "+32(0)497 46 37 97",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-19T08:56:36+01:00",
+   "id": "88b18da79c26"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8893/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-02-17",
+   "name": "21e ROOKOP-wandeling",
+   "organizer": "Witsoonestappers Krombeke vzw",
+   "address": "OC Rookop, Heuvellandseweg 1, 8970 Reningelst",
+   "city": "Reningelst",
+   "lat": 50.8159536,
+   "lon": 2.7634953,
+   "distances": [
+    5,
+    10,
+    15,
+    20,
+    24
+   ],
+   "start_time": "08:00-15:00",
+   "description": "Telkens een hertekende rustige wandeltocht in en om Reningelst en naar gehucht De Brabant. Licht golvend parcours tussen Poperinge en Heuvelland met ommetje over de Franse grens. Ruime verzorgde rustpost.",
+   "website": "http://www.witsoonestappers-vzw.be",
+   "email": "luc.seynaeve@telenet.be",
+   "phone1": "+32(0)57 33 67 13",
+   "phone2": "+32(0)496 69 10 12",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-19T08:56:36+01:00",
+   "id": "46d13f169459"
+  },
+  {
+   "source_url": "https://www.wandel.nl/evenementen/recreatietocht-vlissingen-feb2/",
+   "promoter": "KWbN",
+   "land": "NL",
+   "date": "2027-02-17",
+   "name": "Recreatietocht 3e woensdag februari",
+   "organizer": "W.S.V. Willen Is Kunnen",
+   "address": "De Lammerenburg, Zuidbeekseweg 22, 4386ND Vlissingen",
+   "city": "Vlissingen",
+   "lat": 51.465049,
+   "lon": 3.560072,
+   "distances": [
+    5,
+    7.5,
+    10
+   ],
+   "start_time": "08:30-09:30",
+   "description": "Recreatietocht van 5, 7,5 of 10 km met duidelijke routebeschrijving.\nInschrijfgeld € 2,50 inclusief koffie/thee.",
+   "website": "http://www.wikvlissingen.nl/",
+   "email": "klankex2@zeelandnet.nl",
+   "phone1": "06-16712373",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-19T08:56:36+01:00",
+   "id": "f95b9820ac00"
   }
  ]
 }

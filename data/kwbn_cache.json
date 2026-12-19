@@ -6430,6 +6430,38 @@
    "website": "http://www.hunzeloopwandeltocht.nl/"
   }
  },
+ "https://www.wandel.nl/evenementen/in-rond-beemster-zuidoostbeemster/": {
+  "date": "2027-06-06",
+  "lastmod": "2026-12-18T11:51:05.54Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Buurthuis Zuidoost, Middenpad 2, 1461BW Zuidoostbeemster",
+   "cancelled": false,
+   "city": "Zuidoostbeemster",
+   "date": "2027-06-06",
+   "description": "Een wandeltocht van WsV Noord-Holland voorheen van de Stichting Beemster's Welvaart.",
+   "distances": [
+    5,
+    10,
+    15
+   ],
+   "email": "wsvnoordholland@gmail.com",
+   "id": "33058ec8ee4b",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "In en Rond de Beemster",
+   "organizer": "WsV Noord-Holland",
+   "phone1": "06-44281570",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/in-rond-beemster-zuidoostbeemster/",
+   "start_time": "09:00-12:00",
+   "warning": "",
+   "website": "https://www.wsvnoordholland.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/int-vierdaagsewandeltochtenapeldoorn-dagtochtdag1/": {
   "date": "2027-07-15",
   "lastmod": "2026-11-19T12:50:42.057Z",
@@ -7238,36 +7270,6 @@
    "start_time": "07:00-12:30",
    "warning": "",
    "website": "http://www.posthoorn-wijchen.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/kerstlichtjestocht-koog-ad-zaan/": {
-  "date": "2026-12-18",
-  "lastmod": "2026-11-27T09:51:04.78Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Buurtcentrum De Vuister, Molenwerf 158 158, 1541WR Koog aan de Zaan",
-   "cancelled": false,
-   "city": "Koog aan de Zaan",
-   "date": "2026-12-18",
-   "description": "",
-   "distances": [
-    8
-   ],
-   "email": "tochtcoordinator@wsvdelaatsteloodjes.nl",
-   "id": "a461d7fc7fc6",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Kerstlichtjestocht",
-   "organizer": "Wandelsportvereniging \"De Laatste Loodjes\"",
-   "phone1": "06-13555254",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/kerstlichtjestocht-koog-ad-zaan/",
-   "start_time": "19:00-19:01",
-   "warning": "",
-   "website": "http://www.wsvdelaatsteloodjes.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/kersttocht/": {
@@ -9838,6 +9840,37 @@
    "website": "http://www.nachtvangulpen.nl/"
   }
  },
+ "https://www.wandel.nl/evenementen/nieuwjaars-wandeltocht-koog-aan-de-zaan/": {
+  "date": "2027-01-12",
+  "lastmod": "2026-12-18T19:49:52.253Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Tennisvereniging KZTV, Wezelstraat , 2A, 1541LZ Koog aan de Zaan",
+   "cancelled": false,
+   "city": "Koog aan de Zaan",
+   "date": "2027-01-12",
+   "description": "",
+   "distances": [
+    10,
+    15
+   ],
+   "email": "tochtcoordinatoe@wsvdelaatsteloodjes.nl",
+   "id": "4a8219b33546",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Nieuwjaars Wandeltocht",
+   "organizer": "Wandelsportvereniging \"De Laatste Loodjes\"",
+   "phone1": "06-13555254",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/nieuwjaars-wandeltocht-koog-aan-de-zaan/",
+   "start_time": "09:30-10:00",
+   "warning": "",
+   "website": "http://www.wsvdelaatsteloodjes.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/nieuwjaarsloop-den-hoorn-texel/": {
   "date": "2027-01-10",
   "lastmod": "2026-12-08T11:54:04.893Z",
@@ -10268,6 +10301,39 @@
    "start_time": "09:00-14:00",
    "warning": "",
    "website": "http://www.wiego.nl/"
+  }
+ },
+ "https://www.wandel.nl/evenementen/omloop-van-het-groene-hart-benthuizen/": {
+  "date": "2027-05-17",
+  "lastmod": "2026-12-18T11:51:05.493Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Dorpshuis De Tas, De Dam 3, 2731CE Benthuizen",
+   "cancelled": false,
+   "city": "Benthuizen",
+   "date": "2027-05-17",
+   "description": "In het mooie Groene Hart zijn tijdens De Omloop van het Groene Hart weer diverse mooie routes uitgezet met voor elk wat wils. Wandelen of fietsen van korte of lange routes; er is veel mogelijk. Onderweg zijn er voldoende plekken om te stoppen en te genieten van de omgeving of een lekkere versnapering. De opbrengst van deze Omloop bestaande uit de startgelden en sponsorgeld stelt de Lions Club Rijnwoude beschikbaar aan een goed doel. Ook dit jaar zal dat weer de Zonnebloem zijn, met de plaatselijke afdelingen van Rijnwoude Noord- en Zuid zal er gezocht worden naar een leuke dagbesteding waarbij zoveel mogelijk Zonnebloem leden mee kunnen doen en een leuke dag kunnen hebben.\nDeelname is op eigen risico.\n\nLet op: Informatietekst gaat hieronder verder.",
+   "distances": [
+    10,
+    15,
+    25,
+    40
+   ],
+   "email": "omloopgroenehart@gmail.com",
+   "id": "80ee91fbd67e",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Omloop van het Groene Hart - Benthuizen",
+   "organizer": "Lionsclub Rijnwoude",
+   "phone1": "06-12345678",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/omloop-van-het-groene-hart-benthuizen/",
+   "start_time": "07:00-12:30",
+   "warning": "",
+   "website": "https://rijnwoude.lions.nl/Omloop"
   }
  },
  "https://www.wandel.nl/evenementen/omloopgoeree-overflakkeewandeltocht/": {
@@ -13779,7 +13845,7 @@
  },
  "https://www.wandel.nl/evenementen/veenweide-en-polderbos-wandeling-purmerend/": {
   "date": "2027-01-30",
-  "lastmod": "2026-06-21T15:47:21.61Z",
+  "lastmod": "2026-12-18T11:51:04.367Z",
   "multi_day": false,
   "tocht": {
    "address": "Thomson Party Place, Koemarkt 58, 1441DD Purmerend",
@@ -15183,6 +15249,36 @@
    "website": ""
   }
  },
+ "https://www.wandel.nl/evenementen/weerter-water-wandeling-weert/": {
+  "date": "2027-03-21",
+  "lastmod": "2026-12-18T18:52:24.897Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Het College, Parklaan 1A, 6006MZ Weert",
+   "cancelled": false,
+   "city": "Weert",
+   "date": "2027-03-21",
+   "description": "Op zondag 21 maart 2027 staat de Weerter Water Wandeling op de wandelagenda.\n\nDeze gezellige en bijzondere wandeltocht voor jong en oud voert je door de prachtige waterrijke en bosrijke omgeving van Weert.\nGeniet van de natuur, de rust en de afwisselende landschap en draag tegelijkertijd bij aan een goed doel.\n\nJe hebt de keuze uit afstanden van 5 en 10 kilometer.\n\nWandel je mee voor schoon drinkwater in Madagaskar?",
+   "distances": [
+    10
+   ],
+   "email": "info@weerterwaterwandeling.nl",
+   "id": "05859ce3f915",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Weerter Water Wandeling",
+   "organizer": "Stichting Dienstverlening Rotaryclub Weert-Land van Horne",
+   "phone1": "06-50616837",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/weerter-water-wandeling-weert/",
+   "start_time": "10:00-11:30",
+   "warning": "",
+   "website": "http://www.weerterwaterwandeling.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/weideblikwandeltocht/": {
   "date": "2027-03-13",
   "lastmod": "2026-08-03T08:52:51.353Z",
@@ -16564,7 +16660,7 @@
  },
  "https://www.wandel.nl/evenementen/ws78-de-drie-bergen-wandeling-lochem/": {
   "date": "2027-02-27",
-  "lastmod": "2026-06-21T15:47:21.687Z",
+  "lastmod": "2026-12-18T11:19:31.717Z",
   "multi_day": false,
   "tocht": {
    "address": "Stadshuus, Markt 3, 7241AA Lochem",
@@ -16596,7 +16692,7 @@
  },
  "https://www.wandel.nl/evenementen/ws78-het-wijds-duivens-en-zevenaars-broek-westervoort/": {
   "date": "2027-01-16",
-  "lastmod": "2026-10-26T02:11:23.513Z",
+  "lastmod": "2026-12-18T11:51:05.32Z",
   "multi_day": false,
   "tocht": {
    "address": "AVW´66 Sportpark Hamerden, Brouwerslaan 4, 6931AC Westervoort",
@@ -16628,7 +16724,7 @@
  },
  "https://www.wandel.nl/evenementen/ws78-weg-van-wijchen-wijchen/": {
   "date": "2027-03-13",
-  "lastmod": "2026-06-21T15:47:21.72Z",
+  "lastmod": "2026-12-18T11:55:57.123Z",
   "multi_day": false,
   "tocht": {
    "address": "Sportcentrum Arcus, Campuslaan 14, 6602HX Wijchen",
@@ -16660,7 +16756,7 @@
  },
  "https://www.wandel.nl/evenementen/ws78-wezep-door-de-jaren-heen-wezep/": {
   "date": "2027-02-13",
-  "lastmod": "2026-06-21T15:47:21.657Z",
+  "lastmod": "2026-12-18T11:17:58.037Z",
   "multi_day": false,
   "tocht": {
    "address": "MFC de Brinkhof, Marienrade 3, 8091XS Wezep",
