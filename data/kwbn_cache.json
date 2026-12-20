@@ -1370,38 +1370,6 @@
    "website": "http://www.rs80.nl/"
   }
  },
- "https://www.wandel.nl/evenementen/465e-wandeltocht-rs80-nr-5-bleiswijk/": {
-  "date": "2026-12-19",
-  "lastmod": "2025-06-05T14:28:58.53Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "SV Soccerboys, Götzenhainsingel 14, 2665KP Bleiswijk",
-   "cancelled": false,
-   "city": "Bleiswijk",
-   "date": "2026-12-19",
-   "description": "Nog even lopen voor de kerstdagen? Dat kan door voor een 25, 15 of 10 km route te kiezen in dit mooie gebied. Het is er heerlijk wandelen.\n\nDeze route gaat langs de Rottemeren, de Zevenhuizerplas en door het Lage en Hoge Bergse Bos.\n\nIn de middeleeuwen werd het gebied rond de Rotte steeds verder ontgonnen. Het veen werd afgegraven en het land geschikt gemaakt voor landbouw. Rond de rivier ontstonden verschillende nederzettingen. Op een plek waar de Rotte werd afgedamd, ontstond uiteindelijk de nederzetting Rotterdam.\n\nDe Rottemeren vormden een belangrijk natuur- en recreatiegebied waar je heerlijk kunt wandelen.\n\nJe gaat op pad vanuit het gebied rond de Rottemeren en gaat bij de Markante Pekhuisbrug naar de andere zijde van de Rotte.\n\nJe wandelt door en gaat rond de Zevenhuizerplas en bekijkt er zelfs een eilandje. Rond deze plas is natuur te vinden. Je loopt door tot de 1e horecarust bij Lake 7, waar de koffie/thee en de gebakjes al klaar staan.\n\nUitgerust ga je weer verder in de richting van het Lage en Hoge Bergse Bos. Ook een fantastisch gebied om doorheen te gaan.\n\nLoop je mee? Schrijf je dan in bij de start of online via de groene pijl 'Inschrijven'. Online inschrijven is mogelijk vanaf 20 november 08:00 uur tot en met 19 december 2026 9:30 uur. Vergeet niet om je E-ticket mee te nemen!\n\nOnder de foto's gaat de tekst verder.",
-   "distances": [
-    10,
-    15,
-    25
-   ],
-   "email": "coordinator@rs80.nl",
-   "id": "b4f0001ca578",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "465e Wandeltocht RS80 nr. 5",
-   "organizer": "Stichting Randstad Serie '80",
-   "phone1": "06 23842661",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/465e-wandeltocht-rs80-nr-5-bleiswijk/",
-   "start_time": "08:30-10:30",
-   "warning": "Gewijzigd door de organisator, kijk op de website voor de laatste info.",
-   "website": "http://www.rs80.nl/"
-  }
- },
  "https://www.wandel.nl/evenementen/466e-individuele-wandeltocht-rs80-nr-6-scheveningen/": {
   "date": "2027-01-10",
   "lastmod": "2026-06-25T10:13:15.257Z",
@@ -4290,37 +4258,6 @@
    "website": "http://www.wsvdelaatsteloodjes.nl/"
   }
  },
- "https://www.wandel.nl/evenementen/de-ontwijkwandeltocht-donkerbroek/": {
-  "date": "2026-12-19",
-  "lastmod": "2026-03-18T22:17:12.427Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Sportpark Ontwijk, Vaart Westzijde 1, 8435WB Donkerbroek",
-   "cancelled": false,
-   "city": "Donkerbroek",
-   "date": "2026-12-19",
-   "description": "Voor de laatste tocht van dit jaar gaan we naar Donkerbroek. Donkerbroek is één van de dertien dorpen in de gemeente Ooststellingwerf. De oorspronkelijke lintbebouwing is nog duidelijk waar te nemen. Pas na WO II verrezen er, binnen de bebouwde kom, enige wijken met nieuwbouw.\nOnder Donkerbroek vallen de buurtschappen Petersburg, Moskou, ’t Hoogezand, Bovenveld en De Koelanden. Langs Donkerbroek loopt de toeristische route De Friese Wouden. Door het dorp loopt ook de Opsterlandse Compagnonsvaart die deel uitmaakt van de Turfroute.\n\nLet op: Tekst gaat hieronder verder!",
-   "distances": [
-    25,
-    35
-   ],
-   "email": "routecommissie@flal.nl",
-   "id": "82c908dbb190",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "De Ontwijk-wandeltocht",
-   "organizer": "Friese Lange Afstand Lopers",
-   "phone1": "06-58840528",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/de-ontwijkwandeltocht-donkerbroek/",
-   "start_time": "08:30-09:30",
-   "warning": "",
-   "website": "http://www.flal.nl/"
-  }
- },
  "https://www.wandel.nl/evenementen/de-polderputtenwandeltocht-ter-apel/": {
   "date": "2027-02-20",
   "lastmod": "2026-06-23T17:35:48.793Z",
@@ -5609,6 +5546,135 @@
    "website": "https://www.gramsbergen.nl/evenementen"
   }
  },
+ "https://www.wandel.nl/evenementen/grensparkwandeling-bladel-bladel/": {
+  "date": "2027-08-03",
+  "lastmod": "2026-12-19T20:51:30.977Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Hotel de Tipmast, Tipmast 48a, 5531NG Bladel",
+   "cancelled": false,
+   "city": "Bladel",
+   "date": "2027-08-03",
+   "description": "",
+   "distances": [
+    6,
+    12,
+    18
+   ],
+   "email": "bertnouwens@upcmail.nl",
+   "id": "0ebed9a77bc0",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Grensparkwandeling - Bladel",
+   "organizer": "Wandelsportvereniging \"De Grenslopers\"",
+   "phone1": "0616284586",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/grensparkwandeling-bladel-bladel/",
+   "start_time": "08:00-14:00",
+   "warning": "",
+   "website": "http://no-limitsbladel.nl/"
+  }
+ },
+ "https://www.wandel.nl/evenementen/grensparkwandeling-eersel-steensel/": {
+  "date": "2027-08-17",
+  "lastmod": "2026-12-19T20:51:31.053Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Gildekamer St Lucia, Sportcomplex Steensel, Knegselseweg 30, 5524AA Steensel",
+   "cancelled": false,
+   "city": "Steensel",
+   "date": "2027-08-17",
+   "description": "",
+   "distances": [
+    6,
+    12,
+    18
+   ],
+   "email": "gpw-eersel@kpnmail.nl",
+   "id": "c071c1500204",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Grensparkwandeling - Eersel",
+   "organizer": "Wandelsportvereniging \"De Grenslopers\"",
+   "phone1": "0657336960",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/grensparkwandeling-eersel-steensel/",
+   "start_time": "08:00-13:30",
+   "warning": "",
+   "website": ""
+  }
+ },
+ "https://www.wandel.nl/evenementen/grensparkwandeling-luyksgestel-luyksgestel/": {
+  "date": "2027-07-13",
+  "lastmod": "2026-12-19T20:51:30.93Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Gemeenschapscentrum Den Eijkholt, Kapellerweg 3, 5575BG Luyksgestel",
+   "cancelled": false,
+   "city": "Luyksgestel",
+   "date": "2027-07-13",
+   "description": "",
+   "distances": [
+    7,
+    13,
+    17,
+    24
+   ],
+   "email": "publicrelations@degrenslopers.nl",
+   "id": "a692f0ed3af4",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Grensparkwandeling - Luyksgestel",
+   "organizer": "Wandelsportvereniging \"De Grenslopers\"",
+   "phone1": "0640685859",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/grensparkwandeling-luyksgestel-luyksgestel/",
+   "start_time": "08:00-14:00",
+   "warning": "",
+   "website": "http://degrenslopers.nl/"
+  }
+ },
+ "https://www.wandel.nl/evenementen/grensparkwandeling-reuselde-mierden-reusel/": {
+  "date": "2027-08-10",
+  "lastmod": "2026-12-19T20:51:31.007Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Clubgebouw D’n Aanlóóp, Sportpark 7, 5541PC Reusel",
+   "cancelled": false,
+   "city": "Reusel",
+   "date": "2027-08-10",
+   "description": "",
+   "distances": [
+    7,
+    13,
+    17
+   ],
+   "email": "info@avr69.nl",
+   "id": "8d90fe3c9723",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Grensparkwandeling - Reusel-de Mierden",
+   "organizer": "Wandelsportvereniging \"De Grenslopers\"",
+   "phone1": "",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/grensparkwandeling-reuselde-mierden-reusel/",
+   "start_time": "08:00-14:00",
+   "warning": "",
+   "website": "http://www.avr69.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/groene-stappentocht-made/": {
   "date": "2027-09-25",
   "lastmod": "2026-11-05T11:50:22.633Z",
@@ -5859,6 +5925,40 @@
    "start_time": "09:00-13:30",
    "warning": "",
    "website": "http://www.wsvwaalwijk82.nl/"
+  }
+ },
+ "https://www.wandel.nl/evenementen/heksenboomwandeling-bladel/": {
+  "date": "2027-06-13",
+  "lastmod": "2026-12-19T16:30:22.58Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Hotel de Tipmast, Tipmast 48a, 5531NG Bladel",
+   "cancelled": false,
+   "city": "Bladel",
+   "date": "2027-06-13",
+   "description": "",
+   "distances": [
+    7,
+    12,
+    15,
+    18,
+    26
+   ],
+   "email": "publicrelations@degrenslopers.nl",
+   "id": "68b13006f459",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Heksenboomwandeling",
+   "organizer": "Wandelsportvereniging \"De Grenslopers\"",
+   "phone1": "0640685859",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/heksenboomwandeling-bladel/",
+   "start_time": "08:00-14:00",
+   "warning": "",
+   "website": "http://degrenslopers.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/herfst-muggen-wandeltocht-haarlem/": {
@@ -7372,36 +7472,6 @@
    "website": "http://degrenslopers.nl/"
   }
  },
- "https://www.wandel.nl/evenementen/kerstwandeling-rijnsaterwoude/": {
-  "date": "2026-12-19",
-  "lastmod": "2026-01-30T21:27:26.987Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Woudsedom, Herenweg 26, 2465AC Rijnsaterwoude",
-   "cancelled": false,
-   "city": "Rijnsaterwoude",
-   "date": "2026-12-19",
-   "description": "Gezellig wandelen in het Groene Hart, in en rondom het dorp Rijnsaterwoude, in het donker met lichtjes die je langs de route begeleiden, leuks en lekkers onderweg. Over verharde en onverharde wegen en paden.",
-   "distances": [
-    7
-   ],
-   "email": "heelrijnsaterwoudewandelt@gmail.com",
-   "id": "c0a3bcbdcb19",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Kerstwandeling",
-   "organizer": "Sportvereniging Rijnsaterwoude",
-   "phone1": "06 10484338",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/kerstwandeling-rijnsaterwoude/",
-   "start_time": "19:00-20:00",
-   "warning": "",
-   "website": "http://www.facebook.com/heelrijnsaterwoudewandelt"
-  }
- },
  "https://www.wandel.nl/evenementen/kerstwandelingbakkeveen/": {
   "date": "2026-12-26",
   "lastmod": "2025-12-27T00:15:27.07Z",
@@ -7498,6 +7568,38 @@
    "start_time": "07:30-11:00",
    "warning": "",
    "website": "http://www.kiwanis.nl/hilversum-baarn"
+  }
+ },
+ "https://www.wandel.nl/evenementen/klaproostocht/": {
+  "date": "2027-05-08",
+  "lastmod": "2026-12-19T09:47:54.353Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Markt Steenbergen, Markt 0, 4651BC Steenbergen NB",
+   "cancelled": false,
+   "city": "Steenbergen NB",
+   "date": "2027-05-08",
+   "description": "De klaproostocht wordt georganiseerd om meer dan 80 jaar vrijheid te vieren en te herdenken. Wandel mee en ontdek de belangrijkste locaties in en om Steenbergen waar de strijd gestreden werd en waar herdenkingsmonumenten te zien zijn van de Tweede Wereldoorlog. Onderweg zult u het nodige beleven!\n\nOok vandaag is wandelen in vrijheid niet vanzelfsprekend!",
+   "distances": [
+    5,
+    11,
+    23
+   ],
+   "email": "info@klaproostocht.nl",
+   "id": "6ea9950b395b",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Klaproostocht Steenbergen 2027",
+   "organizer": "Stichting Klaproostocht",
+   "phone1": "",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/klaproostocht/",
+   "start_time": "08:30-14:30",
+   "warning": "",
+   "website": "https://klaproostocht.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/klaverblad-van-noordenveld-roden/": {
@@ -12385,39 +12487,6 @@
    "start_time": "08:00-13:00",
    "warning": "",
    "website": "https://maldenwandelt.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/sintthomaskuiertocht/": {
-  "date": "2026-12-19",
-  "lastmod": "2026-06-09T16:31:32.923Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Kiekenhof, Molenweg 29, 8414LJ Nieuwehorne",
-   "cancelled": false,
-   "city": "Nieuwehorne",
-   "date": "2026-12-19",
-   "description": "Het wandelevenement brengt wandelaars in de prachtige omgeving van Oude-en Nieuwehorne.\nDe afstanden die de men kan afleggen zijn 7,5 , 10, 15 en 25 km\nSpeciaal aan de tocht is dat de deelnemers de Sint Thomasklokken uit Oudehorne kunnen horen en ook een bezoek kunnen brengen.",
-   "distances": [
-    7.5,
-    10,
-    15,
-    25
-   ],
-   "email": "zwanet.heida@chello.nl",
-   "id": "098601a4d4b4",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Sint Thomaskuiertocht",
-   "organizer": "Stichting Volksvermaak Oude-Nieuwehorne",
-   "phone1": "0513-543163",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/sintthomaskuiertocht/",
-   "start_time": "08:30-13:00",
-   "warning": "",
-   "website": "http://facebook.com/Sint-Thomas-Kuier-Oudehorne"
   }
  },
  "https://www.wandel.nl/evenementen/sionsberg-wandeltocht-dokkum/": {
