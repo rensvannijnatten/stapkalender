@@ -1306,38 +1306,6 @@
    "website": "https://www.olat.nl/olat-wandeldagen"
   }
  },
- "https://www.wandel.nl/evenementen/464e-individuele-wandeltocht-rs80-nr-4-wassenaar/": {
-  "date": "2026-11-22",
-  "lastmod": "2025-06-05T14:28:27.597Z",
-  "multi_day": true,
-  "tocht": {
-   "address": "Rksv Blauw Zwart Sportpark Schulpwei, Dr. Mansveltkade 7, 2242TZ Wassenaar",
-   "cancelled": false,
-   "city": "Wassenaar",
-   "date": "2026-11-22",
-   "description": "Wil je deze wandeltocht op eigen gelegenheid wandelen? Dat kan door op de groene pijl naast ‘Inschrijven!’ te klikken. De inschrijving is van 21 november vanaf 16.00 uur t/m zondag 20 december 2026 23.00 uur. De wandeltocht loop je wanneer je maar wilt al is het in de zomer. Dit doe je aan de hand van een routebeschrijving of GPS-bestand die door RS80 via een link ter beschikking wordt gesteld.\n\nLet op: Dit is geen georganiseerde wandeltocht.\n\nWassenaar - Landgoederen, duinen en strand\n\nKies 10, 15 of 25 km en wandel deze mooie route.\nJe loopt door het centrum van Wassenaar.\n\nIn het centrum krijg je de Gietijzeren dorpspomp uit 1869 op het mooie plein te zien. We lopen langs Korenmolen Windlust uit de 17de eeuw.\n\nDaarna krijg je een aantal landgoederen te zien. We lichten er een paar uit. Het voorgaande gebouw voor Raadhuis De Paauw werd Te Pau genoemd. Na 1747 kwam er een classicistisch landhuis voor in de plaats.\n\nVervolgens ga je langs Villa Beukenhage en door Landgoed Backershagen.\nDaar komt het hertenhuisje in zicht, altijd leuk om te zien. Landgoed Rust en Vreugd staat altijd voor een mooi natuurlijk stukje groen.\n\nOnder de foto's gaat de tekst verder",
-   "distances": [
-    10,
-    15,
-    25
-   ],
-   "email": "coordinator@rs80.nl",
-   "id": "97c8d9ad6106",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "464e Individuele Wandeltocht RS80 nr. 4",
-   "organizer": "Stichting Randstad Serie '80",
-   "phone1": "06 - 2384 2661",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/464e-individuele-wandeltocht-rs80-nr-4-wassenaar/",
-   "start_time": "08:00-17:00",
-   "warning": "",
-   "website": "http://www.rs80.nl/"
-  }
- },
  "https://www.wandel.nl/evenementen/465e-individuele-wandeltocht-rs80-nr-5-bleiswijk/": {
   "date": "2026-12-20",
   "lastmod": "2026-10-28T13:12:25.737Z",
@@ -4065,40 +4033,6 @@
    "start_time": "08:30-11:00",
    "warning": "",
    "website": "http://www.stichting-wandelsport-dordrecht.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/capelsetweedaagserwv/": {
-  "date": "2026-12-19",
-  "lastmod": "2026-06-03T03:15:37.923Z",
-  "multi_day": true,
-  "tocht": {
-   "address": "Kantine korfbalvereniging KCC, Sportpark Schenkel, Capelseweg 39A, 2907XA Capelle aan den IJssel",
-   "cancelled": false,
-   "city": "Capelle aan den IJssel",
-   "date": "2026-12-19",
-   "description": "De Rotterdamse Wandelsportvereniging organiseert al vanaf 1996 de Capelse Tweedaagse.\nDeze tocht met een traditie wordt altijd 'in het laatste hele weekend zonder feestdagen' gehouden.\nIn 2026 dus in het weekend voor kerst.\nDe wandelroutes van 5 tot 35 km zijn afwisselend en gaan door parken, buitengebied, rivierdijken, bossen en door leuke dorpjes.\nVanzelfsprekend is de route optimaal gemarkeerd en ontvangt u een duidelijke routebeschrijving (met daarop QR codes voor Google.maps en Komoot.\nIedereen die vooraf via internet inschrijft ontvangt vooraf een mail met alle gegevens inclusief GPX bestanden.\n- De Capelse Tweedaagse is een 'echte' tweedaagse met verschillende routes per wandeldag.\n- U kunt ook voor één van de dagen inschrijven.",
-   "distances": [
-    5,
-    10,
-    15,
-    25,
-    35
-   ],
-   "email": "info@rotterdamsewandelsportvereniging.nl",
-   "id": "ea9814e37b09",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Capelse Tweedaagse RWV",
-   "organizer": "Rotterdamse Wandelsport Vereniging (RWV)",
-   "phone1": "010-5010211",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/capelsetweedaagserwv/",
-   "start_time": "09:00-13:00",
-   "warning": "",
-   "website": "http://www.rotterdamsewandelsportvereniging.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/chocolatewalk/": {
@@ -7436,40 +7370,6 @@
    "start_time": "10:00-14:00",
    "warning": "",
    "website": "http://www.wkdio.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/kerstwandeling-luyksgestel/": {
-  "date": "2026-12-20",
-  "lastmod": "2026-06-17T16:46:36.36Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "De Drie Linden, Rijt 2, 5575CD Luyksgestel",
-   "cancelled": false,
-   "city": "Luyksgestel",
-   "date": "2026-12-20",
-   "description": "De Kerstwandeling is dit jaar op zondag 20 december en we gaan wederom van start in de mooi versierde startlocatie\nde Drie Linden. Er kan ingeschreven worden van 08.00 uur tot 14.00 uur.\n\nWe hebben voor deze wandeling 5 afstanden, 7, 13, 17, 22 en 26 km.\n\nTijdens de aanloop, die voor alle afstanden hetzelfde is, naar onze sfeervol aangeklede rustlocatie in de blokhut van de scouting, kom je langs de mooie kerststal met levende dieren van buurtvereniging Boscheind.\n\nBij de 7 km loop je vanaf de rustlocatie terug naar het startpunt.\nDe 13 km en 17 km routes gaan over de Stevensbergen en leuke bospaadjes.\nLoop je de 22 km of 26 km dan kom je ook langs het Zwartven.\n\nNatuurlijk komen we de Kerstman met z’n nic- nacs wel weer ergens tegen en het zou voor de sfeer helemaal geweldig zijn als we er een winters weertje bij zouden hebben, ofwel volop zonneschijn over een witte deken van sneeuw.\n\nLet op: pinnen is niet mogelijk.\n\nDeelname aan deze tocht is geheel op eigen risico.\n\nDe startlocatie is tot op 500 meter bereikbaar per bus lijn 318, halte Molenstraat.\n\nInfo:\n0640685859\ndegrenslopers.nl\ninfo@degrenslopers.nl",
-   "distances": [
-    7,
-    13,
-    17,
-    22,
-    26
-   ],
-   "email": "publicrelations@degrenslopers.nl",
-   "id": "f5707e7708c3",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Kerstwandeling",
-   "organizer": "Wandelsportvereniging \"De Grenslopers\"",
-   "phone1": "0640685859",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/kerstwandeling-luyksgestel/",
-   "start_time": "08:00-14:00",
-   "warning": "",
-   "website": "http://degrenslopers.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/kerstwandelingbakkeveen/": {
