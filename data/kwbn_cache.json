@@ -4131,6 +4131,37 @@
    "website": "http://www.deossemaaskant.nl/"
   }
  },
+ "https://www.wandel.nl/evenementen/de-loodjesloop-krommenie/": {
+  "date": "2027-01-07",
+  "lastmod": "2026-12-22T12:51:27.467Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "De Remise, Provincialeweg 60, 1561KN Krommenie",
+   "cancelled": false,
+   "city": "Krommenie",
+   "date": "2027-01-07",
+   "description": "",
+   "distances": [
+    10,
+    15
+   ],
+   "email": "tochtcoordinator@wsvdelaatsteloodjes.nl",
+   "id": "4b295a9b11bb",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "De Loodjesloop",
+   "organizer": "Wandelsportvereniging \"De Laatste Loodjes\"",
+   "phone1": "06-13555254",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/de-loodjesloop-krommenie/",
+   "start_time": "10:00-10:01",
+   "warning": "",
+   "website": "http://www.wsvdelaatsteloodjes.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/de-nieuwjaarstocht-made/": {
   "date": "2027-01-09",
   "lastmod": "2026-07-14T11:36:09.323Z",
