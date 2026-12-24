@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-23T09:49:20+01:00",
- "from": "2026-12-23",
- "until": "2027-02-21",
+ "generated": "2026-12-24T09:53:23+01:00",
+ "from": "2026-12-24",
+ "until": "2027-02-22",
  "sources": {
   "wsvl": {
    "ok": true,
-   "count": 172
+   "count": 171
   },
   "kwbn": {
    "ok": true,
@@ -17,35 +17,6 @@
   }
  },
  "tochten": [
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8611/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2026-12-23",
-   "name": "Eindejaarstocht",
-   "organizer": "Wandelclub Diksmuide",
-   "address": "Boterhalle, Grote Markt 29, 8600 Diksmuide",
-   "city": "Diksmuide",
-   "lat": 51.0328538,
-   "lon": 2.8646115,
-   "distances": [
-    4,
-    6,
-    12,
-    18,
-    24
-   ],
-   "start_time": "08:00-15:00",
-   "description": "Via 4 lussen ga je op verkenning in boterstad Diksmuide, met uiteraard de IJzertoren, de IJzerboomgaard, begijnhof. Alle info op de clubwebsite.",
-   "website": "http://www.wandelclubdiksmuide.be",
-   "email": "wandelclubdiksmude@gmail.com",
-   "phone1": "+32(0)473 92 78 16",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "242ea85342ab"
-  },
   {
    "source_url": "https://www.wandel.be/wandelkalender/8612/",
    "promoter": "Wandelsport Vlaanderen",
@@ -7624,10 +7595,10 @@
    "date": "2027-02-07",
    "name": "Point Vert Adeps",
    "organizer": "Les Tortues meslinoises (Benoit Delem)",
-   "address": "École communale Meslin-L'Évêque, rue centrale 13, Meslin-L'évêque",
+   "address": "Chemin du Preuscamp 18, Meslin-L'évêque",
    "city": "Meslin-L'évêque",
-   "lat": 50.6493189,
-   "lon": 3.8489866,
+   "lat": 50.65386909999999,
+   "lon": 3.8549246,
    "distances": [
     5,
     10,
@@ -7642,7 +7613,7 @@
    "phone2": "",
    "warning": "",
    "cancelled": false,
-   "last_change": "2026-12-09T15:54:09+01:00",
+   "last_change": "2026-12-24T09:53:23+01:00",
    "id": "b976ad8fda77"
   },
   {
