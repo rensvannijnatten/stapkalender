@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-24T09:53:23+01:00",
- "from": "2026-12-24",
- "until": "2027-02-22",
+ "generated": "2026-12-25T10:01:58+01:00",
+ "from": "2026-12-25",
+ "until": "2027-02-23",
  "sources": {
   "wsvl": {
    "ok": true,
-   "count": 171
+   "count": 172
   },
   "kwbn": {
    "ok": true,
@@ -17,32 +17,6 @@
   }
  },
  "tochten": [
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8612/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2026-12-24",
-   "name": "Euraudax Torhout",
-   "organizer": "Euraudax België",
-   "address": "Taverne Flandria, Stationsstraat 14, 8820 Torhout",
-   "city": "Torhout",
-   "lat": 51.06494379999999,
-   "lon": 3.1047397,
-   "distances": [
-    16,
-    25
-   ],
-   "start_time": "09:30",
-   "description": "Groepswandeling aan 6 km/u. Marche en groupe à 6 km/h. Bevoorrading in het startgeld inbegrepen. Ravitaillement inclus dans le prix. Mogelijkheid om 16 km mee te wandelen, die echter niet meetellen voor gouden arend of schelp.",
-   "website": "http://www.euraudaxbelgium.com",
-   "email": "ronny.debeuckelaere@telenet.be",
-   "phone1": "+32(0)50 21 66 62",
-   "phone2": "+32(0)485 79 25 89",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "2b11e27da2b1"
-  },
   {
    "source_url": "https://www.wandel.be/wandelkalender/8613/",
    "promoter": "Wandelsport Vlaanderen",
@@ -10577,6 +10551,68 @@
    "cancelled": false,
    "last_change": "2026-12-23T09:49:20+01:00",
    "id": "4ad1c082daa6"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8979/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-02-23",
+   "name": "Voorjaarswandeling",
+   "organizer": "W.S.V. Mol",
+   "address": "Gidsenlokaal Nele Achterbos, Zelm 48, 2400 Mol",
+   "city": "Mol",
+   "lat": 51.2001737,
+   "lon": 5.0848868,
+   "distances": [
+    4,
+    6,
+    9,
+    10,
+    12,
+    13,
+    18
+   ],
+   "start_time": "08:00-15:00",
+   "description": "Langs boswegeltjes en zandpaden ontdek je in de achtertuin van De Oude Bleken het studiecentrum voor kernenergie. Of kies voor de wandeling door de bossen met als blikvanger de vermaarde Vijftien Kapellekens. 10-12-13-18 km gecombineerde afstanden.",
+   "website": "https://www.wsvmol.be",
+   "email": "p-marien@telenet.be",
+   "phone1": "+32(0)74 94 58 74",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-25T10:01:58+01:00",
+   "id": "ac79748c595e"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8924/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-02-23",
+   "name": "Asdonktocht",
+   "organizer": "W.S.V. Blijf Jong Genebos vzw",
+   "address": "'t Goor, Engsbergseweg 107, 3980 Tessenderlo-Ham",
+   "city": "Tessenderlo-Ham",
+   "lat": 51.0295324,
+   "lon": 5.0442635,
+   "distances": [
+    5,
+    9,
+    12,
+    15,
+    17,
+    18,
+    20
+   ],
+   "start_time": "07:00-15:00",
+   "description": "Start 20 km tot 13.00u. Wandeling tussen winter en lente door het bosrijke wandelpark van Gerhagen, de groene long van Tessenderlo.",
+   "website": "https://www.blijfjonggenebos.be/",
+   "email": "vandeweyer.jos@telenet.be",
+   "phone1": "+32(0)13 66 81 20",
+   "phone2": "+32(0)499 74 80 55",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-25T10:01:58+01:00",
+   "id": "e36c9165d32c"
   }
  ]
 }
