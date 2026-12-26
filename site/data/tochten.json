@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-25T10:01:58+01:00",
- "from": "2026-12-25",
- "until": "2027-02-23",
+ "generated": "2026-12-26T09:40:42+01:00",
+ "from": "2026-12-26",
+ "until": "2027-02-24",
  "sources": {
   "wsvl": {
    "ok": true,
-   "count": 172
+   "count": 171
   },
   "kwbn": {
    "ok": true,
@@ -17,63 +17,6 @@
   }
  },
  "tochten": [
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8613/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2026-12-25",
-   "name": "Kerstwandeling",
-   "organizer": "Wandel Mee Brueghel vzw",
-   "address": "De Leemskuil, Hamonterweg 138b, 3950 Bocholt",
-   "city": "Bocholt",
-   "lat": 51.19544,
-   "lon": 5.636579999999999,
-   "distances": [
-    4,
-    6,
-    10,
-    16,
-    20
-   ],
-   "start_time": "07:00-14:30",
-   "description": "Kerstwandelen bij Wandel Mee Brueghel is een beetje thuiskomen en je thuis voelen, zeker voor de eenzamen met kerst. Langs het water en in de natuur langs Reigerpad, Lieveheersbeestjespad, Eekhoornkronkel en door het rustige centrum van Lozen.",
-   "website": "http://www.wandelmeebrueghel.be",
-   "email": "zjang.brouwers@gmail.com",
-   "phone1": "+32(0)497 85 62 91",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "c9fb7f50c954"
-  },
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8614/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2026-12-25",
-   "name": "34e Kersttocht",
-   "organizer": "WSV Horizon Opwijk",
-   "address": "Zaal De Boot, Heiveld 61, 1745 Opwijk",
-   "city": "Opwijk",
-   "lat": 50.97044959999999,
-   "lon": 4.1838108,
-   "distances": [
-    5,
-    10,
-    16,
-    21
-   ],
-   "start_time": "08:00-15:00",
-   "description": "Na de kerstnacht bekomen op een gezellige kerstwandeling. Korte afstand over goed begaanbare wegen, langere afstanden genieten van de natuur. De kerstman komt langs en verrast je met wat lekkers.",
-   "website": "https://www.facebook.com/HorizonOpwijk/",
-   "email": "gaston.van.de.voorde@telenet.be",
-   "phone1": "+32(0)478 61 06 08",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "6cae4516f358"
-  },
   {
    "source_url": "https://www.wandel.nl/evenementen/kerstwandelingbakkeveen/",
    "promoter": "KWbN",
@@ -3401,7 +3344,12 @@
    "city": "Genk",
    "lat": 50.9910346,
    "lon": 5.5389073,
-   "distances": [],
+   "distances": [
+    7,
+    13,
+    21,
+    28
+   ],
    "start_time": "08:00-11:00",
    "description": "Een winterse ontdekkingstocht langs de Genkse mijnterrils en door de omliggende bossen. Elke afstand volgt een eigen lus met een beklimming van de mijnterril.",
    "website": "https://vandersanden-limburgruns.be/coalminers-walk-winter-2027/",
@@ -3410,7 +3358,7 @@
    "phone2": "",
    "warning": "",
    "cancelled": false,
-   "last_change": "2026-12-18T09:18:37+01:00",
+   "last_change": "2026-12-26T09:40:42+01:00",
    "id": "fec46ee87db8"
   },
   {
@@ -10613,6 +10561,36 @@
    "cancelled": false,
    "last_change": "2026-12-25T10:01:58+01:00",
    "id": "e36c9165d32c"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8925/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-02-24",
+   "name": "Krakelingentocht",
+   "organizer": "Padstappers Geraardsbergen vzw",
+   "address": "Parochiezaal De Reep, Felicien Cauwelstraat 11, 9500 Nederboelare",
+   "city": "Nederboelare",
+   "lat": 50.7758837,
+   "lon": 3.8698525,
+   "distances": [
+    7,
+    10,
+    14,
+    18,
+    22,
+    26
+   ],
+   "start_time": "07:30-15:00",
+   "description": "Rustige wintertocht in landelijke omgeving met mooie vergezichten op de Oudenbergflank. Voor elk een krakeling bij inschrijving zolang de voorraad strekt. Bestel meeneempakket mattentaarten vóór je start.",
+   "website": "http://www.padstappers.be",
+   "email": "info@padstappers.be",
+   "phone1": "+32(0)479 41 09 20",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-26T09:40:42+01:00",
+   "id": "e0c183c8e00c"
   }
  ]
 }
