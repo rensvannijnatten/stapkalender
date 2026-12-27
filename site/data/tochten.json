@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-26T09:40:42+01:00",
- "from": "2026-12-26",
- "until": "2027-02-24",
+ "generated": "2026-12-27T09:51:06+01:00",
+ "from": "2026-12-27",
+ "until": "2027-02-25",
  "sources": {
   "wsvl": {
    "ok": true,
-   "count": 171
+   "count": 170
   },
   "kwbn": {
    "ok": true,
-   "count": 93
+   "count": 92
   },
   "adeps": {
    "ok": true,
@@ -17,143 +17,6 @@
   }
  },
  "tochten": [
-  {
-   "source_url": "https://www.wandel.nl/evenementen/kerstwandelingbakkeveen/",
-   "promoter": "KWbN",
-   "land": "NL",
-   "date": "2026-12-26",
-   "name": "Kerstwandeling Bakkeveen",
-   "organizer": "Stg. Toeristische Belangen V.V.V. Oost-Opsterland",
-   "address": "Recreatiecentrum Dúndelle, Mjûmster Wei 16, 9243SK Bakkeveen",
-   "city": "Bakkeveen",
-   "lat": 53.081357,
-   "lon": 6.264987,
-   "distances": [
-    5,
-    7,
-    10,
-    15
-   ],
-   "start_time": "09:00-14:30",
-   "description": "Traditiegetrouw op 2e kerstdag de benen strekken. Wandelen voor het hele gezin met keuze uit 4 afstanden (5, 7, 10 en 15 km). Routes gaan door de gevarieerde natuurlijke, omgeving van Bakkeveen.",
-   "website": "https://www.kerstwandeling.org/",
-   "email": "tip@bakkeveen.nl",
-   "phone1": "",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "5c97cec7a8b2"
-  },
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8620/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2026-12-26",
-   "name": "Eindejaarstocht",
-   "organizer": "Wandelclub Kwik Bornem",
-   "address": "Gemeenschapshuis Branst, Luipegem 160, 2880 Bornem",
-   "city": "Bornem",
-   "lat": 51.0814694,
-   "lon": 4.201922999999965,
-   "distances": [
-    6,
-    12,
-    18
-   ],
-   "start_time": "08:00-15:00",
-   "description": "Afwisselend natuurparcours.",
-   "website": "https://wandelclubkwik.be",
-   "email": "edwarddebruyn@wandelclubkwik.be",
-   "phone1": "+32(0)479 42 38 22",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "adef55119d04"
-  },
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8621/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2026-12-26",
-   "name": "Euraudax Charleroi",
-   "organizer": "Euraudax België",
-   "address": "Brasserie Le TGV, Rue des Guillemins 110, 4000 Liège",
-   "city": "Liège",
-   "lat": 50.6266726,
-   "lon": 5.566133799999999,
-   "distances": [
-    25
-   ],
-   "start_time": "11:00",
-   "description": "Groepswandeling aan 6 km/u. Marche en groupe à 6 km/h. Bevoorrading in het startgeld inbegrepen. Ravitaillement inclus dans le prix.",
-   "website": "http://www.euraudaxbelgium.com",
-   "email": "oaudiart@outlook.fr",
-   "phone1": "+32(0)486 10 01 39",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "df5ebf62c5ab"
-  },
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8616/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2026-12-26",
-   "name": "16e Damme in Kerstsfeer",
-   "organizer": "Levenslijnteam Damme vzw",
-   "address": "Zaal De Beuterblomme, Sint-Kwintensstraat 7, 8340 Oostkerke",
-   "city": "Oostkerke",
-   "lat": 51.2769977,
-   "lon": 3.2957705,
-   "distances": [
-    5,
-    9,
-    11,
-    17,
-    21
-   ],
-   "start_time": "08:00-15:00",
-   "description": "Flaneer in Damme, het boekendorp, maar ook de stad van Tijl en Nele met zijn prachtige stadhuis en statige molen. In vredige kerstsfeer langs de oevers van het Napoleonkanaal en de Haringmarkt. Spot de vele wintervogels in natuurgebied Romboutswerve.",
-   "website": "http://levenslijndamme.be",
-   "email": "roger.snauwaert@skynet.be",
-   "phone1": "+32(0)478 28 17 87",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "8f6fa8c6abd4"
-  },
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8615/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2026-12-26",
-   "name": "Oudenaarde in kerstsfeer",
-   "organizer": "Hanske de Krijger Oudenaarde vzw",
-   "address": "Bernardustechnicum Campus Hoogstraat, Hoogstraat 20, 9700 Oudenaarde",
-   "city": "Oudenaarde",
-   "lat": 50.8446063,
-   "lon": 3.6025712,
-   "distances": [
-    5,
-    10,
-    14,
-    18
-   ],
-   "start_time": "08:00-16:00",
-   "description": "Sfeervolle wandeling, waar natuur en cultuur centraal staan. Door het cultuurhistorisch stadscentrum met zijn monumentale gebouwen en door de groene long aan de rand van de stad. 3e tocht van de 4 Kunststeden.",
-   "website": "http://www.hanskedekrijger.be",
-   "email": "info@hanskedekrijger.be",
-   "phone1": "+32(0)478 64 28 86",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "fead8034cf64"
-  },
   {
    "source_url": "https://www.wandel.be/wandelkalender/10346/",
    "promoter": "Wandelsport Vlaanderen",
@@ -8394,6 +8257,29 @@
    "id": "cf6c8fdbbee7"
   },
   {
+   "source_url": "https://www.wandel.be/wandelkalender/10392/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-02-13",
+   "name": "Verborgen Parels Walk",
+   "organizer": "Go Dare Events",
+   "address": "Sentower Park, Leemkuilstraat 21, 3660 Oudsbergen",
+   "city": "Oudsbergen",
+   "lat": 51.0546528,
+   "lon": 5.5837852,
+   "distances": [],
+   "start_time": "08:00-11:00",
+   "description": "Ontdek de Duinengordel met verscholen vennen, kronkelende bospaadjes en zandhellingen. Van een toegankelijke korte wandeling tot een sportieve natuurtocht.",
+   "website": "https://vandersanden-limburgruns.be/verborgen-parels-walk/",
+   "email": "info@godare.events",
+   "phone1": "+32 498 11 95 36",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-27T09:51:06+01:00",
+   "id": "c1abc74f4e93"
+  },
+  {
    "source_url": "https://www.wandel.be/wandelkalender/8869/",
    "promoter": "Wandelsport Vlaanderen",
    "land": "BE",
@@ -10591,6 +10477,59 @@
    "cancelled": false,
    "last_change": "2026-12-26T09:40:42+01:00",
    "id": "e0c183c8e00c"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8898/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-02-25",
+   "name": "Legends Trail (GEEN CLUBKAMPIOENSCHAP)",
+   "organizer": "Legends Trails",
+   "address": "Bernardfagne, Allée de Bernardfagne 7, 4190 Ferrières",
+   "city": "Ferrières",
+   "lat": 50.4237033,
+   "lon": 5.6327714,
+   "distances": [
+    350
+   ],
+   "start_time": "19:00",
+   "description": "Een grote uitdagende lus van 350 km door de Ardennen, 90% onverhard. Ervaring op moeilijk terrein en in nachtelijke tochten vereist. Warme maaltijd elke 50 km en aan de aankomst. Laatste aankomst op maandag 01/03/2027 om 10.00u.",
+   "website": "https://www.legendstrail.be",
+   "email": "tim@legendstrails.com",
+   "phone1": "+32(0)494 89 49 64",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-27T09:51:06+01:00",
+   "id": "c05933fe623f"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8926/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-02-25",
+   "name": "Boswandeling",
+   "organizer": "Torenvrienden Oostham",
+   "address": "Kristoffelheem, Schoolstraat 10, 3945 Oostham",
+   "city": "Oostham",
+   "lat": 51.1024666,
+   "lon": 5.1765448,
+   "distances": [
+    4,
+    6,
+    10,
+    16
+   ],
+   "start_time": "07:00-15:00",
+   "description": "Alle parcours door bosrijk gebied in natuurgebied Veldhovenheide. Het 4 km-parcours enkel over verharde wegen.",
+   "website": "http://www.torenvriendenoostham.be",
+   "email": "vangeel.albert58@gmail.com",
+   "phone1": "+32(0)479 49 06 51",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2026-12-27T09:51:06+01:00",
+   "id": "4982eda8c17e"
   }
  ]
 }
