@@ -742,39 +742,6 @@
    "website": "https://www.de-zeemansloop.nl/"
   }
  },
- "https://www.wandel.nl/evenementen/28e-sfeervolle-winterwandeltocht-oude-ijselstreek-silvolde/": {
-  "date": "2026-12-27",
-  "lastmod": "2026-08-21T16:33:40.753Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "De Mulderije, Allee 1, 7071BJ Ulft",
-   "cancelled": false,
-   "city": "Ulft",
-   "date": "2026-12-27",
-   "description": "Het is weer zover: traditiegetrouw is er rond de kerstdagen de Winterwandeltocht Oude IJsselstreek vanuit Silvolde. Deze wandeling, die je niet mag missen, wordt georganiseerd door VVV Oude IJsselstreek. Een gezellige activiteit met midwinterhoornblazers en glühwein om het geheel nog meer sfeer te geven.",
-   "distances": [
-    6,
-    10,
-    15,
-    20
-   ],
-   "email": "info@vvvoude-ijsselstreek.nl",
-   "id": "35231dba980f",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "30e Sfeervolle Winterwandeltocht Oude IJsselstreek",
-   "organizer": "Stichting Toerisme en Recreatie Oude IJsselstreek",
-   "phone1": "",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/28e-sfeervolle-winterwandeltocht-oude-ijselstreek-silvolde/",
-   "start_time": "10:00-13:00",
-   "warning": "",
-   "website": "https://vvvoudeijsselstreek.nl/Winterwandeltocht"
-  }
- },
  "https://www.wandel.nl/evenementen/29e-friese-woud-wandelvierdaagse-2024-diever/": {
   "date": "2027-05-27",
   "lastmod": "2026-06-16T19:49:01.71Z",
@@ -13105,19 +13072,20 @@
  },
  "https://www.wandel.nl/evenementen/streek2daagse-nijmegen/": {
   "date": "2027-06-19",
-  "lastmod": "2026-09-06T08:56:14.217Z",
+  "lastmod": "2026-12-27T12:30:56.21Z",
   "multi_day": true,
   "tocht": {
    "address": "Sportpark Brakkenstein, Heemraadstraat 9, 6525TG Nijmegen",
    "cancelled": false,
    "city": "Nijmegen",
    "date": "2027-06-19",
-   "description": "Prachtige 2Daagse wandeltocht door de bossen van Nijmegen, Groesbeek, Berg en Dal, Alverna en Mook. Er kan ook per dag gelopen worden.\n\nEr is voldoende horeca onderweg voor een pauze. Onze vrienden van WIOS verzorgen ook een pauzeplek onderweg met hun bus.\n\nVoor meer informatie:www.wandelvereniginggelderland.nl",
+   "description": "Prachtige 2Daagse wandeltocht door de bossen van Nijmegen, Groesbeek, Berg en Dal, Alverna en Mook. Er kan ook per dag gelopen worden.\n\nEr is voldoende horeca onderweg voor een pauze. Onze vrienden van WIOS verzorgen ook een pauzeplek onderweg met hun bus.\n\nVoor meer informatie: www.wandelvereniginggelderland.nl",
    "distances": [
     10,
     15,
     20,
-    30
+    30,
+    40
    ],
    "email": "secretaris@wandelvereniginggelderland.nl",
    "id": "162f71b3aaa0",
@@ -13450,39 +13418,6 @@
    "start_time": "07:30-13:30",
    "warning": "",
    "website": "http://www.tukkerstocht.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/turvenloop-langeveen/": {
-  "date": "2026-12-27",
-  "lastmod": "2026-02-09T13:30:45.627Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "C.R. Waaijer, Hardenbergerweg 275, 7679VM Langeveen",
-   "cancelled": false,
-   "city": "Langeveen",
-   "date": "2026-12-27",
-   "description": "Wandelen vanaf 9:00 uur met de volgende afstanden; 2.5 - 5 – 10 en 15 km. Onderweg zijn er rustpunten ingericht met onder andere erwtensoep. Elk jaar worden nieuwe routes uitgezet door de mooie natuur rondom Langeveen en Bruinehaar.",
-   "distances": [
-    2.5,
-    5,
-    10,
-    15
-   ],
-   "email": "info@turvenloop.nl",
-   "id": "c37c1ba0079a",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Turvenloop",
-   "organizer": "Fysiotherapie Langeveen",
-   "phone1": "0651878101",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/turvenloop-langeveen/",
-   "start_time": "09:00-14:00",
-   "warning": "",
-   "website": "http://www.turvenloop.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/tweedaagse-bosbesjeswandeltocht-groesbeek/": {
