@@ -3273,15 +3273,16 @@
  },
  "https://www.wandel.nl/evenementen/berend-botjewandeltocht-zuidlaren/": {
   "date": "2027-03-06",
-  "lastmod": "2026-10-19T15:38:46.2Z",
+  "lastmod": "2026-12-28T19:38:43.383Z",
   "multi_day": false,
   "tocht": {
    "address": "Kantine FC Zuidlaren, Randweg 3, 9471TA Zuidlaren",
    "cancelled": false,
    "city": "Zuidlaren",
    "date": "2027-03-06",
-   "description": "",
+   "description": "Een heerlijke wandeltocht vanuit Zuidlaren, waarbij we kennismaken met de veelzijdigheid van het Drentse landschap. Een route vol natuur, historie, karakteristieke dorpen, kronkelende beekjes, bossen en uitgestrekte landerijen. Onderweg ontdekken we bijzondere plekjes en genieten we van de rust en ruimte die deze omgeving zo aantrekkelijk maken.\n\nEen wandelroute met veel afwisseling: water, weilanden, dorpsgezichten, bossen en een flinke dosis Drentse geschiedenis.\n\nEen dag heerlijk buiten zijn, kilometers maken, genieten van de natuur en onderweg steeds weer nieuwe plekjes ontdekken. Uiteindelijk gaat het niet alleen om de afstand, maar vooral om alles wat je onderweg tegenkomt.\n\nWat is Drenthe toch mooi!\n\nLet op: Informatie gaat hieronder verder!",
    "distances": [
+    25,
     40,
     60
    ],
@@ -3297,7 +3298,7 @@
    "phone2": "",
    "promoter": "KWbN",
    "source_url": "https://www.wandel.nl/evenementen/berend-botjewandeltocht-zuidlaren/",
-   "start_time": "08:00-08:45",
+   "start_time": "08:00-09:30",
    "warning": "",
    "website": "http://www.flal.nl/"
   }
@@ -4908,18 +4909,18 @@
  },
  "https://www.wandel.nl/evenementen/enclavewandeltocht-baarlenassau/": {
   "date": "2027-03-07",
-  "lastmod": "2026-07-15T18:33:50.78Z",
+  "lastmod": "2026-12-28T11:55:21.637Z",
   "multi_day": false,
   "tocht": {
    "address": "Cultuurcentrum Baarle, Loswal nnb, 5111CM Baarle-Nassau",
    "cancelled": false,
    "city": "Baarle-Nassau",
    "date": "2027-03-07",
-   "description": "Op 7 maart 2027 organiseert Gloria Atletiek haar 15e Enclavewandeltocht. Een schitterende (bosrijke) tocht in de grensomgeving van Nederland-België met keuze uit 4 afstanden: 6 km, 13 km, 19 km of 25 km.\n\nDe afstanden starten allemaal vanaf het Cultuurcentrum Baarle. Het betreft de nieuwbouwlocatie aan de Loswal (exacte adres op dit moment nog niet bekend).\n\nDeelnemen aan deze tocht? Schrijf je dan hier in via de groene pijl 'Inschrijven'. Online inschrijven is mogelijk vanaf 4 januari 09:00 uur tot en met 6 maart 2027 22:00 uur. Ook is het mogelijk je op de dag zelf op de startlocatie in te schrijven. Houd er a.u.b. rekening mee dat inschrijven op de dag zelf 2 of 3 euro duurder is!",
+   "description": "Op 7 maart 2027 organiseert Gloria Atletiek haar 15e Enclavewandeltocht. Een schitterende (bosrijke) tocht in de grensomgeving van Nederland-België met keuze uit 4 afstanden: 6 km, 12 km, 18 km of 25 km.\n\nDe afstanden starten allemaal vanaf het Cultuurcentrum Baarle (achterzijde). Adres: Pastoor de Katerstraat 7, Baarle-Nassau.\n\nDeelnemen aan deze tocht? Schrijf je dan hier in via de groene pijl 'Inschrijven'. Online inschrijven is mogelijk vanaf 4 januari 09:00 uur tot en met 6 maart 2027 22:00 uur. Ook is het mogelijk je op de dag zelf op de startlocatie in te schrijven. Houd er a.u.b. rekening mee dat inschrijven op de dag zelf 2 of 3 euro duurder is!",
    "distances": [
     6,
-    13,
-    19,
+    12,
+    18,
     25
    ],
    "email": "wandelen@gloria-atletiek.nl",
@@ -16331,40 +16332,6 @@
    "start_time": "08:00-14:00",
    "warning": "",
    "website": "http://www.doorwandelfitbelfeld.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/winterwandeling-castricum/": {
-  "date": "2026-12-28",
-  "lastmod": "2026-10-29T15:10:29.713Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Dorpshuis De Kern, Overtoom 15, 1901EW Castricum",
-   "cancelled": false,
-   "city": "Castricum",
-   "date": "2026-12-28",
-   "description": "",
-   "distances": [
-    5,
-    10,
-    15,
-    20,
-    25
-   ],
-   "email": "wsvnoordholland@gmail.com",
-   "id": "d9ee7cbe8ffd",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Winterwandeling",
-   "organizer": "WsV Noord-Holland",
-   "phone1": "06-44281570",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/winterwandeling-castricum/",
-   "start_time": "08:30-12:00",
-   "warning": "",
-   "website": "https://www.wsvnoordholland.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/winterwandeling-szg-2027-gieten/": {
