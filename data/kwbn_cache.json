@@ -5608,6 +5608,38 @@
    "website": "http://www.avr69.nl/"
   }
  },
+ "https://www.wandel.nl/evenementen/grensparkwandeling-valkenswaard-valkenswaard/": {
+  "date": "2027-08-24",
+  "lastmod": "2026-12-29T14:39:54.083Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Clublokaal Voetje voor Voetje, Pastoor Heerkensdreef 14, 5552BG Valkenswaard",
+   "cancelled": false,
+   "city": "Valkenswaard",
+   "date": "2027-08-24",
+   "description": "",
+   "distances": [
+    7,
+    12,
+    18
+   ],
+   "email": "secretaris@devoetjes.nl",
+   "id": "8eabcefc9ad0",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Grensparkwandeling - Valkenswaard",
+   "organizer": "Wandelsportvereniging \"De Grenslopers\"",
+   "phone1": "",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/grensparkwandeling-valkenswaard-valkenswaard/",
+   "start_time": "08:00-15:00",
+   "warning": "",
+   "website": "http://www.devoetjes.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/groene-stappentocht-made/": {
   "date": "2027-09-25",
   "lastmod": "2026-11-05T11:50:22.633Z",
@@ -10337,6 +10369,72 @@
    "website": "https://rijnwoude.lions.nl/Omloop"
   }
  },
+ "https://www.wandel.nl/evenementen/omloop-van-het-groene-hart-hazerswoudedorp-hazerswoude-dorp/": {
+  "date": "2027-05-17",
+  "lastmod": "2026-12-29T11:40:10.12Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Café De Egelantier, Raadhuisplein 1, 2391BJ Hazerswoude Dorp",
+   "cancelled": false,
+   "city": "Hazerswoude Dorp",
+   "date": "2027-05-17",
+   "description": "In het mooie Groene Hart zijn tijdens De Omloop van het Groene Hart weer diverse mooie routes uitgezet met voor elk wat wils. Wandelen of fietsen van korte of lange routes; er is veel mogelijk. Onderweg zijn er voldoende plekken om te stoppen en te genieten van de omgeving of een lekkere versnapering. De opbrengst van deze Omloop bestaande uit de startgelden en sponsorgeld stelt de Lions Club Rijnwoude beschikbaar aan een goed doel. Ook dit jaar zal dat weer de Zonnebloem zijn, met de plaatselijke afdelingen van Rijnwoude Noord- en Zuid zal er gezocht worden naar een leuke dagbesteding waarbij zoveel mogelijk Zonnebloem leden mee kunnen doen en een leuke dag kunnen hebben. Deelname is op eigen risico.\n\nLET OP: Informatietekst gaat hieronder verder.",
+   "distances": [
+    10,
+    15,
+    25,
+    40
+   ],
+   "email": "rijnwoude@lions.nl",
+   "id": "fb8a6814cfd4",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Omloop van het Groene Hart- Hazerswoude-Dorp",
+   "organizer": "Lionsclub Rijnwoude",
+   "phone1": "06-48127792",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/omloop-van-het-groene-hart-hazerswoudedorp-hazerswoude-dorp/",
+   "start_time": "07:00-12:30",
+   "warning": "",
+   "website": "https://rijnwoude.lions.nl/Omloop"
+  }
+ },
+ "https://www.wandel.nl/evenementen/omloop-van-het-groene-hartkoudekerk-aan-den-rijn-kouderkerk-aan-den-rijn/": {
+  "date": "2027-05-17",
+  "lastmod": "2026-12-29T11:40:10.073Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "Eetcafé De Hoek, Dorpsstraat 50, 2396HC Kouderkerk aan den Rijn",
+   "cancelled": false,
+   "city": "Kouderkerk aan den Rijn",
+   "date": "2027-05-17",
+   "description": "In het mooie Groene Hart zijn tijdens De Omloop van het Groene Hart weer diverse mooie routes uitgezet met voor elk wat wils. Wandelen of fietsen van korte of lange routes; er is veel mogelijk. Onderweg zijn er voldoende plekken om te stoppen en te genieten van de omgeving of een lekkere versnapering. De opbrengst van deze Omloop bestaande uit de startgelden en sponsorgeld stelt de Lions Club Rijnwoude beschikbaar aan een goed doel. Ook dit jaar zal dat weer de Zonnebloem zijn, met de plaatselijke afdelingen van Rijnwoude Noord- en Zuid zal er gezocht worden naar een leuke dagbesteding waarbij zoveel mogelijk Zonnebloem leden mee kunnen doen en een leuke dag kunnen hebben. Deelname is op eigen risico.\n\nLET OP: tekst gaat hieronder verder.",
+   "distances": [
+    10,
+    15,
+    25,
+    40
+   ],
+   "email": "rijnwoude@lions.nl",
+   "id": "4c14ab4b8f7a",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Omloop van het Groene Hart-Koudekerk aan den Rijn",
+   "organizer": "Lionsclub Rijnwoude",
+   "phone1": "06-48127792",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/omloop-van-het-groene-hartkoudekerk-aan-den-rijn-kouderkerk-aan-den-rijn/",
+   "start_time": "07:00-12:30",
+   "warning": "",
+   "website": "https://rijnwoude.lions.nl/Omloop"
+  }
+ },
  "https://www.wandel.nl/evenementen/omloopgoeree-overflakkeewandeltocht/": {
   "date": "2027-08-27",
   "lastmod": "2026-08-30T00:55:49.417Z",
@@ -11991,6 +12089,39 @@
    "website": "http://www.ijsclubstompwijk.nl/"
   }
  },
+ "https://www.wandel.nl/evenementen/rotanwandeltocht/": {
+  "date": "2027-10-09",
+  "lastmod": "2026-12-29T15:39:39.6Z",
+  "multi_day": false,
+  "tocht": {
+   "address": "De Duker, Dwarsvaartweg 2, 8391ML NOORDWOLDE FR",
+   "cancelled": false,
+   "city": "NOORDWOLDE FR",
+   "date": "2027-10-09",
+   "description": "Op de tweede zaterdag in oktober organiseert WSV De Blaren de Rotanwandeltocht als eerbetoon aan de vlechters van Noordwolde. Door gebruik te maken van natuurlijke grondstoffen die de omgeving bood, bouwden de vlechters in en rond Noordwolde een bestaan op. Ze gingen vlechten met wilgentenen. Eerst maakten ze mandjes, later stoelen. Dit groeide uit tot een industrie. Er kwam zelfs een Rietvlechtschool. Bezoek voor een duidelijker beeld het Nationaal Vlechtmuseum Mandehof 7 in Noordwolde.",
+   "distances": [
+    7.5,
+    15,
+    22.5,
+    30
+   ],
+   "email": "info@wsvdeblaren.nl",
+   "id": "d57a8de6d8b7",
+   "land": "NL",
+   "last_change": "",
+   "lat": null,
+   "lon": null,
+   "name": "Rotanwandeltocht",
+   "organizer": "Wandelsportvereniging De Blaren",
+   "phone1": "06-83241539",
+   "phone2": "",
+   "promoter": "KWbN",
+   "source_url": "https://www.wandel.nl/evenementen/rotanwandeltocht/",
+   "start_time": "08:30-13:00",
+   "warning": "Gewijzigd door de organisator, kijk op de website voor de laatste info.",
+   "website": "http://wsvdeblaren.nl/"
+  }
+ },
  "https://www.wandel.nl/evenementen/rwv-winterserie-rotterdam-feb/": {
   "date": "2027-02-07",
   "lastmod": "2026-06-20T11:45:32.99Z",
@@ -12420,39 +12551,6 @@
    "start_time": "08:00-09:30",
    "warning": "Gewijzigd door de organisator, kijk op de website voor de laatste info.",
    "website": "https://bonifatiusloop.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/slachometoer/": {
-  "date": "2026-12-29",
-  "lastmod": "2026-10-09T11:38:55.957Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "MFC De Delfeart, Bartemerwei 21a, 9283TR Surhuizum",
-   "cancelled": false,
-   "city": "Surhuizum",
-   "date": "2026-12-29",
-   "description": "Ook dit jaar wordt in Surhuizum de wandeltocht Slach om ‘e Toer georganiseerd. Wandelliefhebbers kunnen op dinsdag 29 december 2026 deelnemen aan deze tocht, die gaat over prachtige paden rond het dorp en de wijde omgeving.",
-   "distances": [
-    5,
-    12.5,
-    20,
-    25
-   ],
-   "email": "info@slachometoer.frl",
-   "id": "6e6342fe63e2",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Slach om 'e Toer",
-   "organizer": "Stichting Slach om 'e Toer",
-   "phone1": "06-29478324",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/slachometoer/",
-   "start_time": "08:30-12:00",
-   "warning": "Gewijzigd door de organisator, kijk op de website voor de laatste info.",
-   "website": "http://www.slachometoer.frl/"
   }
  },
  "https://www.wandel.nl/evenementen/snertkuier-mnein/": {
@@ -12938,36 +13036,6 @@
    "start_time": "13:00-13:01",
    "warning": "",
    "website": "http://www.prokwadraat.nl/evenementen"
-  }
- },
- "https://www.wandel.nl/evenementen/stamppot-tocht/": {
-  "date": "2026-12-29",
-  "lastmod": "2026-06-16T12:31:30.8Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "voormalig Café Hofsteenge, Hoofdstraat 37, 9342PB Een",
-   "cancelled": false,
-   "city": "Een",
-   "date": "2026-12-29",
-   "description": "Lekker naar buiten tussen Kerst en Oud & Nieuw!\n\nVoor iedereen die van wandelen houdt en behoefte heeft aan een frisse neus na de feestdagen organiseert Beweegdorp Norg, in samenwerking met Kokerij Suytvelde en Te Plek Catering, een heerlijke stamppottocht.",
-   "distances": [
-    8.5
-   ],
-   "email": "info@beweegdorpnorg.nl",
-   "id": "62f87336ece4",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Stamppot Tocht",
-   "organizer": "Stichting \"Beweegdorp Norg\"",
-   "phone1": "06-57133765",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/stamppot-tocht/",
-   "start_time": "10:30-12:00",
-   "warning": "",
-   "website": "http://www.beweegdorpnorg.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/stanmeeuwsentocht/": {
