@@ -4003,37 +4003,6 @@
    "website": "http://www.stichting-wandelsport-dordrecht.nl/"
   }
  },
- "https://www.wandel.nl/evenementen/chocolatewalk/": {
-  "date": "2026-12-30",
-  "lastmod": "2026-08-28T10:11:27.89Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Het Academiehuis - Grote Kerk, Grote Markt 18, 8011LW Zwolle",
-   "cancelled": false,
-   "city": "Zwolle",
-   "date": "2026-12-30",
-   "description": "Woensdagavond 30 december 2026 organiseren wij onze 5e ChocolateWalk door het historische centrum van Zwolle. Proeven van heerlijke chocolade tijdens het wandelen, maar ook nog genieten van de vele lichtbeelden en verlichte straten en stegen.\n\nDeelnemen aan de ChocolateWalk? Schrijf je dan hier online in via de groene pijl 'Inschrijven'. Online inschrijven is mogelijk vanaf 1 september 00:00 uur tot en met 28 december 22:00 uur. Ook is het mogelijk je op 30 december 's avonds op de startlocatie in te schrijven.\nHet inschrijfgeld bedraagt € 8,-. Een KWbN-lid betaalt € 7,-. Het inschrijfgeld voor een kind tot en met 14 jaar bedraagt € 7,-.\nHet inschrijfgeld wordt op 30 december verhoogd met € 1,- . Men betaalt dan € 9,- voor deelname en KWbN-leden betalen dan € 8,- per persoon. Het inschrijfgeld voor een kind tot en met 14 jaar bedraagt dan € 8,-.",
-   "distances": [
-    5,
-    10
-   ],
-   "email": "info@bonbonnerieborrel.nl",
-   "id": "de8622f98174",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "ChocolateWalk",
-   "organizer": "Bonbonnerie Borrel BV",
-   "phone1": "06-22964681",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/chocolatewalk/",
-   "start_time": "19:00-20:30",
-   "warning": "",
-   "website": "https://bonbonnerieborrel.nl/"
-  }
- },
  "https://www.wandel.nl/evenementen/de-kennedymars-van-de-langstraat-waalwijk/": {
   "date": "2027-09-11",
   "lastmod": "2026-10-02T08:38:33.217Z",
@@ -4159,36 +4128,6 @@
    "start_time": "08:45-10:00",
    "warning": "",
    "website": "http://www.theworldofwalking.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/de-oliebollensnerttocht-zaandam/": {
-  "date": "2026-12-30",
-  "lastmod": "2026-11-27T09:51:04.827Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Voetbalclub Hercules, Kuilpad 1F, 1509AS Zaandam",
-   "cancelled": false,
-   "city": "Zaandam",
-   "date": "2026-12-30",
-   "description": "",
-   "distances": [
-    12.5
-   ],
-   "email": "tochtcoordinator@wsvdelaatsteloodjes.nl",
-   "id": "849f3aec60ab",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "De Oliebollen-Snerttocht",
-   "organizer": "Wandelsportvereniging \"De Laatste Loodjes\"",
-   "phone1": "06-13555254",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/de-oliebollensnerttocht-zaandam/",
-   "start_time": "09:30-10:00",
-   "warning": "",
-   "website": "http://www.wsvdelaatsteloodjes.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/de-polderputtenwandeltocht-ter-apel/": {
@@ -4874,37 +4813,6 @@
    "start_time": "08:00-11:00",
    "warning": "",
    "website": "https://www.hotelinegmondwandelmarathon.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/eindejaarstocht/": {
-  "date": "2026-12-30",
-  "lastmod": "2026-09-23T19:38:27.74Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Gemeenschapshuis Cascade, Nachtegaalstraat 25, 6325AX Vilt (Gemeente Valkenburg aan de Geul)",
-   "cancelled": false,
-   "city": "Vilt (Gemeente Valkenburg aan de Geul)",
-   "date": "2026-12-30",
-   "description": "De routes van 14 en 21 km worden wel bepijld met onderweg rustplaatsen voor het bekende kopje koffie/thee met een stuk vlaai of belegd broodje of een kop soep en dit alles tegen redelijke prijzen.",
-   "distances": [
-    14,
-    21
-   ],
-   "email": "info@wandelverenigingvilt.nl",
-   "id": "e4e420cb2752",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Eindejaarstocht",
-   "organizer": "W.V. Vilt",
-   "phone1": "06-23747665",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/eindejaarstocht/",
-   "start_time": "08:00-11:00",
-   "warning": "Gewijzigd door de organisator, kijk op de website voor de laatste info.",
-   "website": "http://www.wvvilt.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/enclavewandeltocht-baarlenassau/": {
@@ -8613,7 +8521,7 @@
  },
  "https://www.wandel.nl/evenementen/meerdaagswandelevenementvenray/": {
   "date": "2027-06-04",
-  "lastmod": "2026-11-30T07:55:42.173Z",
+  "lastmod": "2026-12-31T09:20:48.577Z",
   "multi_day": true,
   "tocht": {
    "address": "Schouwburgplein Venray, Schouwburgplein 1, 5801BV Venray",
@@ -9402,14 +9310,14 @@
  },
  "https://www.wandel.nl/evenementen/mooi-noordholland-alkmaar/": {
   "date": "2027-02-13",
-  "lastmod": "2026-12-16T14:50:00.73Z",
+  "lastmod": "2026-12-30T09:49:49.04Z",
   "multi_day": false,
   "tocht": {
    "address": "Sportcity, Kees Boekestraat 2, 1817EZ Alkmaar",
    "cancelled": false,
    "city": "Alkmaar",
    "date": "2027-02-13",
-   "description": "",
+   "description": "Op zaterdag 13 februari 2027 organiseert Wsv Noord-Holland de wandeltocht Mooi Noord-Holland. Deze wintertocht neemt deelnemers mee op een afwisselende route door de Noord-Hollandse omgeving, met Alkmaar als vertrek- en eindpunt.\n\nOf je nu een doorgewinterde langeafstandsloper bent of gewoon zin hebt in een stevige ochtendwandeling in de frisse buitenlucht: deze tocht biedt een mooie gelegenheid om midden in de winter actief op pad te gaan.\n\nMeedoen aan deze wandeltocht? Schrijf je dan hier online in via de groene pijl 'Inschrijven'. Online inschrijven is mogelijk vanaf 1 januari 10:00 uur tot en met 11 februari 18:00 uur. Ook is het mogelijk je op de dag van de wandeltocht terplekke in te schrijven op de startlocatie.",
    "distances": [
     5,
     10,
@@ -9432,37 +9340,6 @@
    "start_time": "08:30-12:00",
    "warning": "",
    "website": "http://www.wsvnoordholland.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/mystery-walk-eindejaar-gronsveld/": {
-  "date": "2026-12-30",
-  "lastmod": "2026-09-23T19:38:28.207Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "Gemeenschapshuis Cascade, Nachtegaalstraat 25, 6325AX Vilt (Gemeente Valkenburg aan de Geul)",
-   "cancelled": false,
-   "city": "Vilt (Gemeente Valkenburg aan de Geul)",
-   "date": "2026-12-30",
-   "description": "De routes van de 5 en de 10 km worden ingericht als Mystery Walk Eindejaar met de mogelijkheid een hap-stap-tas vooraf te bestellen(niet bepijld, te lopen aan de hand van een GPX-route of met een routebeschrijving op papier).\nJe kunt het mysterie aan de hand van de vragen proberen op te lossen en zo kans maken op een leuke prijs. Je kunt de route ook lopen zonder de vragen op te lossen.\nVoor jong en oud een leuke afsluiting van het jaar.",
-   "distances": [
-    5,
-    10
-   ],
-   "email": "info@wandelverenigingvilt.nl",
-   "id": "842c05ed237e",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Mystery Walk Eindejaar",
-   "organizer": "W.V. Vilt",
-   "phone1": "0623747665",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/mystery-walk-eindejaar-gronsveld/",
-   "start_time": "09:00-12:00",
-   "warning": "Gewijzigd door de organisator, kijk op de website voor de laatste info.",
-   "website": "http://www.wandelverenigingvilt.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/naardebollen/": {
@@ -10202,39 +10079,6 @@
    "start_time": "10:00-11:00",
    "warning": "",
    "website": "http://www.stichting-wandelsport-dordrecht.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/oliebollentocht-ooltgensplaat/": {
-  "date": "2026-12-30",
-  "lastmod": "2026-09-23T22:19:42.243Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "MFC 't Centrum, Weesmolenstraat 12, 3257XM Ooltgensplaat",
-   "cancelled": false,
-   "city": "Ooltgensplaat",
-   "date": "2026-12-30",
-   "description": "Deze wandeltocht wordt georganiseerd door Stichting Omloop Goeree-Overflakkee, in samenwerking met Tamara’s Horeca.\n\nDe route is volledig bepijld, u krijgt geen\nroutebeschrijving mee.",
-   "distances": [
-    6,
-    10,
-    22,
-    30
-   ],
-   "email": "info@dewandeltocht.nl",
-   "id": "b678c872622d",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Oliebollentocht",
-   "organizer": "Stichting Omloop Goeree Overflakkee",
-   "phone1": "",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/oliebollentocht-ooltgensplaat/",
-   "start_time": "09:00-11:00",
-   "warning": "",
-   "website": "http://www.dewandeltocht.nl/"
   }
  },
  "https://www.wandel.nl/evenementen/oliebollentocht/": {
@@ -12648,36 +12492,6 @@
    "start_time": "08:45-10:00",
    "warning": "",
    "website": "http://www.theworldofwalking.nl/"
-  }
- },
- "https://www.wandel.nl/evenementen/snerttocht-wsc-vosmeer-oudvossemeer/": {
-  "date": "2026-12-30",
-  "lastmod": "2026-11-19T17:50:42.353Z",
-  "multi_day": false,
-  "tocht": {
-   "address": "dorpshuis de Vossenkuil, Bou Kooijmanstraat 48, 4698AM Oud-Vossemeer",
-   "cancelled": false,
-   "city": "Oud-Vossemeer",
-   "date": "2026-12-30",
-   "description": "Doe mee aan een gezellige winterwandeling van circa 4,5 km in Oud-Vossemeer.\nStart tussen 18 en 19 uur in dorpshuis de Vossenkuil te Oud-Vossemeer. Je geniet onderweg van een broodje worst, chocomel en na afloop van snert en poffertjes.\nVergeet je verlichting en hesje niet en puzzel mee tijdens de wandeling voor extra plezier.",
-   "distances": [
-    5
-   ],
-   "email": "wscvosmeer@gmail.com",
-   "id": "803f6bcb0b8f",
-   "land": "NL",
-   "last_change": "",
-   "lat": null,
-   "lon": null,
-   "name": "Snerttocht WSC Vosmeer",
-   "organizer": "Stichting Wandelsportcomité Vosmeer",
-   "phone1": "06-13108484",
-   "phone2": "",
-   "promoter": "KWbN",
-   "source_url": "https://www.wandel.nl/evenementen/snerttocht-wsc-vosmeer-oudvossemeer/",
-   "start_time": "18:00-19:00",
-   "warning": "",
-   "website": "http://zevendorpentocht.com/"
   }
  },
  "https://www.wandel.nl/evenementen/snerttochtambulare/": {
