@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-31T10:28:37+01:00",
- "from": "2026-12-31",
- "until": "2027-03-01",
+ "generated": "2027-01-01T10:48:25+01:00",
+ "from": "2027-01-01",
+ "until": "2027-03-02",
  "sources": {
   "wsvl": {
    "ok": true,
@@ -17,35 +17,6 @@
   }
  },
  "tochten": [
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8636/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2026-12-31",
-   "name": "Tis Tied Ta Tud Tis-tocht",
-   "organizer": "Kreketrekkers Kortemark",
-   "address": "OC De Kouter, Ichtegemstraat 2, 8610 Kortemark",
-   "city": "Kortemark",
-   "lat": 51.0315483,
-   "lon": 3.0415308000000323,
-   "distances": [
-    5,
-    10,
-    15,
-    20,
-    25
-   ],
-   "start_time": "07:00-14:00",
-   "description": "Wandeling richting Edewalle.",
-   "website": "http://www.kreketrekkers.be",
-   "email": "franckybeernaert@icloud.com",
-   "phone1": "+32(0)51 57 06 61",
-   "phone2": "+32(0)468 50 67 40",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "8b3400ed227d"
-  },
   {
    "source_url": "https://www.wandel.be/wandelkalender/8729/",
    "promoter": "Wandelsport Vlaanderen",
@@ -10698,6 +10669,37 @@
    "cancelled": false,
    "last_change": "2026-12-30T10:22:06+01:00",
    "id": "12d3dbf14860"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8949/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-03-02",
+   "name": "Watermolentocht",
+   "organizer": "De Pompoenstappers vzw",
+   "address": "Ontmoetingscentrum Tielen, Kasteeldreef 34, 2460 Tielen",
+   "city": "Tielen",
+   "lat": 51.2464364,
+   "lon": 4.8934923,
+   "distances": [
+    4,
+    6,
+    12,
+    16,
+    20,
+    25,
+    30
+   ],
+   "start_time": "07:30-15:00",
+   "description": "Je wandelt via de vistrap van de Aa, de Grote Kaliebeek, de watermolen van Tielen, het Tielens Broek, het Lichtaarts Broek en de achterliggende bossen.",
+   "website": "http://www.depompoenstappers.be",
+   "email": "paulpademar@depompoenstappers.be",
+   "phone1": "+32(0)497 13 29 64",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2027-01-01T10:48:25+01:00",
+   "id": "3e2398d19a2a"
   }
  ]
 }
