@@ -1,11 +1,11 @@
 {
- "generated": "2027-01-01T10:48:25+01:00",
- "from": "2027-01-01",
- "until": "2027-03-02",
+ "generated": "2027-01-02T10:11:28+01:00",
+ "from": "2027-01-02",
+ "until": "2027-03-03",
  "sources": {
   "wsvl": {
    "ok": true,
-   "count": 171
+   "count": 170
   },
   "kwbn": {
    "ok": true,
@@ -17,116 +17,6 @@
   }
  },
  "tochten": [
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8729/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2027-01-01",
-   "name": "We gingn en bluven goan",
-   "organizer": "Kreketrekkers Kortemark",
-   "address": "OC De Kouter, Ichtegemstraat 2, 8610 Kortemark",
-   "city": "Kortemark",
-   "lat": 51.0333533,
-   "lon": 3.0428091,
-   "distances": [
-    5,
-    10,
-    15,
-    20
-   ],
-   "start_time": "07:30-14:00",
-   "description": "Volledig ander parcours dan op Tis Tied Ta Tud Tis-tocht op 31/12/2026. Alle afstanden zijn onderling combineerbaar. Gratis een jenever en een boterlukke voor elke deelnemer.",
-   "website": "http://www.kreketrekkers.be",
-   "email": "franckybeernaert@icloud.com",
-   "phone1": "+32(0)51 57 06 61",
-   "phone2": "+32(0)468 50 67 40",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "34ec914c451c"
-  },
-  {
-   "source_url": "https://www.wandel.nl/evenementen/nieuwjaarswandeltocht-roosendaal/",
-   "promoter": "KWbN",
-   "land": "NL",
-   "date": "2027-01-01",
-   "name": "THOR Nieuwjaarswandeltocht",
-   "organizer": "Atletiek- en Recreatiesportvereniging Thor",
-   "address": "Sportpark Vierhoeven THOR-honk, Nispenseweg 5, 4707RA Roosendaal",
-   "city": "Roosendaal",
-   "lat": 51.512524,
-   "lon": 4.483006,
-   "distances": [
-    6,
-    8,
-    10
-   ],
-   "start_time": "09:00-11:00",
-   "description": "🥂 Proost op 2027, al wandelend!\n\nBegin het nieuwe jaar niet op de bank, maar buiten: frisse lucht, goed gezelschap en een drankje om samen op te proosten. Doet u mee?\n\nNieuwjaarswandeltocht THOR Roosendaal\n📅 Vrijdag 1 januari 2027, vanaf 09.00 uur\n📍 THOR-honk, Sportpark Vierhoeven, Nispenseweg 5, 4709 RA Roosendaal\n\n🚶 Kies uw eigen afstand\nDrie routes door bos en park, in een klaverblad:\n\n6 km: lekker ontspannen\n8 km: iets meer uitdaging\n10 km: de sportieve voornemens meteen waarmaken\nLoop één lus of combineer er twee, tot 13.30 uur. Tussen de lussen door warmt u op bij het gezellige THOR-honk.\n\n🥂 12.30 uur: Nieuwjaarsreceptie\nIedere deelnemer krijgt een consumptiebon voor een drankje, zodat we samen proosten op het nieuwe jaar. Een welverdiend moment van trots!\n\n💶 Inschrijfgeld (niet-THOR-leden)\n\nInschrijfgeld: € 5,-\nVoorinschrijving: € 4,- (www.wandel.nl)\nLeden van KWbN ontvangen € 1,- korting\nTHOR-leden lopen deze keer gratis mee en hoeven zich niet in te schrijven.\n\nAfmelden: tot 13.30 uur\n\nWij zien u graag op 1 januari! 🚶‍♀️",
-   "website": "http://thor-roosendaal.nl/",
-   "email": "wandelen@thor-roosendaal.nl",
-   "phone1": "",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-12-10T17:54:11+01:00",
-   "id": "689da61c7a8b"
-  },
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8730/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2027-01-01",
-   "name": "Euraudax Namur",
-   "organizer": "Euraudax België",
-   "address": "Maison Cabrera, Rue de Gembloux 240, 5002 Saint-Servais",
-   "city": "Saint-Servais",
-   "lat": 50.475665,
-   "lon": 4.8460693,
-   "distances": [
-    25
-   ],
-   "start_time": "11:00",
-   "description": "Groepswandeling aan 6 km/u. Marche en groupe à 6 km/h. Bevoorrading in het startgeld inbegrepen. Ravitaillement inclus dans le prix.",
-   "website": "http://www.euraudaxbelgium.be",
-   "email": "Conny.Van.Der.Meersch@telenet.be",
-   "phone1": "+32(0)471 86 67 49",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "7fbd7af13a76"
-  },
-  {
-   "source_url": "https://www.wandel.be/wandelkalender/8728/",
-   "promoter": "Wandelsport Vlaanderen",
-   "land": "BE",
-   "date": "2027-01-01",
-   "name": "Nieuwjaarstocht",
-   "organizer": "Wandel Mee Brueghel vzw",
-   "address": "Wuft, Hoogveld 26, 3990 Wijchmaal",
-   "city": "Wijchmaal",
-   "lat": 51.1365748,
-   "lon": 5.4195716,
-   "distances": [
-    4,
-    7,
-    10,
-    14,
-    17,
-    21
-   ],
-   "start_time": "07:00-13:00",
-   "description": "Tocht door natuurgebied de Begijnen vijvers.",
-   "website": "https://www.wandelmeebrueghelvzw.be/",
-   "email": "zjang.brouwers@gmail.com",
-   "phone1": "+32(0)497 85 62 91",
-   "phone2": "",
-   "warning": "",
-   "cancelled": false,
-   "last_change": "2026-11-14T20:22:25+01:00",
-   "id": "8c2354f9bdd2"
-  },
   {
    "source_url": "https://www.wandel.be/wandelkalender/8734/",
    "promoter": "Wandelsport Vlaanderen",
@@ -10700,6 +10590,90 @@
    "cancelled": false,
    "last_change": "2027-01-01T10:48:25+01:00",
    "id": "3e2398d19a2a"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8951/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-03-03",
+   "name": "12e Lenteklassieker",
+   "organizer": "De Randstappers",
+   "address": "Café ’t Hoekske Elst, Gentsestraat 59, 9660 Brakel",
+   "city": "Brakel",
+   "lat": 50.8298636,
+   "lon": 3.7320275,
+   "distances": [
+    6,
+    12,
+    18
+   ],
+   "start_time": "07:30-15:00",
+   "description": "None",
+   "website": "https://inderandgezinsbondcom.wordpress.com",
+   "email": "bert.broos@outlook.be",
+   "phone1": "+32(0)495 34 51 73",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2027-01-02T10:11:28+01:00",
+   "id": "ac77e5ebf267"
+  },
+  {
+   "source_url": "https://www.wandel.be/wandelkalender/8950/",
+   "promoter": "Wandelsport Vlaanderen",
+   "land": "BE",
+   "date": "2027-03-03",
+   "name": "3e Woensdagtocht",
+   "organizer": "Wandel Mee Brueghel vzw",
+   "address": "Chirolokaal Kaulille, Steenakerstraat, 3950 Kaulille",
+   "city": "Kaulille",
+   "lat": 51.1883203,
+   "lon": 5.5121138,
+   "distances": [
+    4,
+    7,
+    10,
+    14,
+    17,
+    21
+   ],
+   "start_time": "07:00-14:00",
+   "description": "Wandelen in de omgeving van Kaulille over rustige paden.",
+   "website": "http://www.wandelmeebrueghel.be",
+   "email": "zjang.brouwers@gmail.com",
+   "phone1": "+32(0)473 64 30 06",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2027-01-02T10:11:28+01:00",
+   "id": "87f424130685"
+  },
+  {
+   "source_url": "https://www.wandel.nl/evenementen/recreatietocht-vlissingen-mrt1/",
+   "promoter": "KWbN",
+   "land": "NL",
+   "date": "2027-03-03",
+   "name": "Recreatietocht 1e woensdag maart",
+   "organizer": "W.S.V. Willen Is Kunnen",
+   "address": "De Lammerenburg, Zuidbeekseweg 22, 4386ND Vlissingen",
+   "city": "Vlissingen",
+   "lat": 51.465049,
+   "lon": 3.560072,
+   "distances": [
+    5,
+    7.5,
+    10
+   ],
+   "start_time": "08:30-09:30",
+   "description": "Recreatietocht van 5, 7,5 of 10 km met duidelijke routebeschrijving.\nInschrijfgeld € 2,50 inclusief koffie/thee.",
+   "website": "http://www.wikvlissingen.nl/",
+   "email": "klankex2@zeelandnet.nl",
+   "phone1": "06-16712373",
+   "phone2": "",
+   "warning": "",
+   "cancelled": false,
+   "last_change": "2027-01-02T10:11:28+01:00",
+   "id": "e5ddcd25163d"
   }
  ]
 }
